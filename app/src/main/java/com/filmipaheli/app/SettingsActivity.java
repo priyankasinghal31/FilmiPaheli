@@ -1,6 +1,9 @@
 package com.filmipaheli.app;
 
 import android.Manifest;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+import android.net.Uri;
 import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
@@ -57,6 +60,15 @@ public class SettingsActivity extends AppCompatActivity {
                 askNotificationPermission();
             } else {
                 Reminder.cancel(this);
+            }
+        });
+
+        // ---- privacy policy ----
+        findViewById(R.id.privacyLink).setOnClickListener(v -> {
+            try {
+                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.privacy_url))));
+            } catch (ActivityNotFoundException ignored) {
+                // No browser installed.
             }
         });
 

@@ -67,6 +67,7 @@
     <string name="theme_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="theme_light">लाइट</string>
     <string name="theme_dark">डार्क</string>
+    <string name="settings_privacy">गोपनीयता नीति</string>
     <string name="settings_note">फ़िल्म के सुराग अभी अंग्रेज़ी में हैं।</string>
 
     <string name="settings_alerts">आवाज़ और अलर्ट</string>

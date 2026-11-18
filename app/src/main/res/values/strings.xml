@@ -72,6 +72,8 @@
     <string name="theme_system">System default</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
+    <string name="privacy_url" translatable="false">https://priyankasinghal31.github.io/FilmiPaheli/</string>
+    <string name="settings_privacy">Privacy policy</string>
     <string name="settings_note">Film clues are in English for now.</string>
 
     <!-- sound, reminder, share -->

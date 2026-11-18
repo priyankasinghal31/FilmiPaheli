@@ -183,5 +183,22 @@
                 android:textColor="@color/text"
                 android:textSize="16sp" />
         </LinearLayout>
+
+        <!-- privacy policy (Google Play requires a link inside the app) -->
+        <TextView
+            android:id="@+id/privacyLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:background="@drawable/bg_pill"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="56dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:text="@string/settings_privacy"
+            android:textColor="@color/text"
+            android:textSize="16sp" />
     </LinearLayout>
 </ScrollView>
