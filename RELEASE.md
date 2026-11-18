@@ -28,7 +28,7 @@ Ads: debug builds (the Run button) use Google's test ads. Release builds use you
 1. **You:** create a developer account at play.google.com/console (one-time fee, identity check).
 2. **Create app**: name `Filmi Paheli: Bollywood Quiz`, default language English (United States) or Hindi, type **Game**, **Free**.
 3. **Store listing**: paste the text from `store/listing.md`. Upload `store/icon-512.png` and `store/feature-graphic-1024x500.png`. Add the Hindi translation.
-4. **Screenshots (You):** take at least 4 on your phone. Suggested screens: home, a puzzle with a clue, the solved screen, the spin wheel, a Hindi puzzle. Screenshots must show the real app.
+4. **Screenshots (You):** take at least 4 on your phone, put them in `store/screens-raw/` and run `node tools/make_screenshots.js`. It adds captions in English and Hindi and writes the finished files to `store/screenshots/`. See `store/README.md`. Screenshots must show the real app.
 5. **App content** (Policy, App content), answer like this:
    - **Privacy policy:** your GitHub Pages link.
    - **Ads:** Yes, the app contains ads.
