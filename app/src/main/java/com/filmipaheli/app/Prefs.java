@@ -3,6 +3,7 @@ package com.filmipaheli.app;
 import android.content.Context;
 import android.content.SharedPreferences;
 
+import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.HashSet;
@@ -261,8 +262,32 @@ public final class Prefs {
         }
     }
 
+    /**
+     * Every day the app is opened counts towards the streak, so the streak and the login bonus agree.
+     * This also fills in earlier days of the current run for players who had the bonus before this rule.
+     */
+    private void syncLoginDays() {
+        String last = sp.getString("loginLast", "");
+        int run = sp.getInt("loginStreak", 0);
+        if (last.isEmpty() || run <= 0) return;
+        Calendar c = Calendar.getInstance();
+        try {
+            c.setTime(new SimpleDateFormat("yyyy-MM-dd", Locale.US).parse(last));
+        } catch (ParseException e) {
+            return;
+        }
+        Set<String> days = set("days");
+        boolean changed = false;
+        for (int i = 0; i < run; i++) {
+            changed |= days.add(dateKey(c.getTimeInMillis()));
+            c.add(Calendar.DAY_OF_YEAR, -1);
+        }
+        if (changed) sp.edit().putStringSet("days", days).apply();
+    }
+
     /** Returns today's bonus once per day, or null if it was already given. */
     public Bonus claimLoginBonus() {
+        syncLoginDays();
         String today = today();
         String last = sp.getString("loginLast", "");
         if (today.equals(last)) return null;
@@ -274,6 +299,7 @@ public final class Prefs {
         int base = 10;
         int milestone = streak % 30 == 0 ? 500 : streak % 7 == 0 ? 150 : streak == 3 ? 50 : 0;
         sp.edit().putString("loginLast", today).putInt("loginStreak", streak).apply();
+        markPlayedToday();
         addCoins(base + milestone);
         return new Bonus(base, milestone, streak);
     }
