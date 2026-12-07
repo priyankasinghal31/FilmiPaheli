@@ -1,0 +1,233 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=DM+Sans:wght@500;700;800&display=swap">
+<style>
+:root{--bg:#170E2B;--glow:#3B2272;--surface:#2E1B52;--outline:#44306F;--text:#FFF0D2;--dim:#B9ABDB;--accent:#FFB224;--rani:#F0386B;--teal:#19C3A6;--ink:#170E2B;--ink2:#21143B;--edge:#F2DDB2}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:'DM Sans','Noto Sans Devanagari',sans-serif;color:var(--text)}
+#stage{position:absolute;inset:0;background:radial-gradient(1300px 1000px at 50% -6%,var(--glow) 0%,var(--bg) 62%);overflow:hidden}
+.scene{position:absolute;inset:0;opacity:0}
+.serif{font-family:'Rozha One','Noto Serif Devanagari',serif;font-weight:400}
+.abs{position:absolute}
+.pill{display:flex;align-items:center;gap:14px;background:var(--surface);border:3px solid var(--outline);border-radius:60px}
+
+/* ---- A: hook ---- */
+#A .t1{left:60px;right:60px;top:520px;text-align:center;font-size:132px;line-height:1.08;color:var(--accent)}
+#A .t2{left:60px;right:60px;top:1000px;text-align:center;font-size:64px;font-weight:800}
+#A .float{font-size:120px}
+
+/* ---- B: game ---- */
+#B .bar{left:48px;right:48px;top:78px;height:104px}
+#B .back{left:0;top:0;width:104px;height:104px;border-radius:32px;background:var(--surface);border:3px solid var(--outline);display:grid;place-items:center}
+#B .title{left:0;right:0;top:2px;text-align:center}
+#B .title b{display:block;font-size:46px;color:var(--accent)}
+#B .title span{font-size:30px;font-weight:700;color:var(--dim)}
+#B .coins{right:0;top:10px;height:84px;padding:0 34px 0 22px;font-size:40px;font-weight:800}
+#B .hearts{left:0;right:0;top:214px;display:flex;justify-content:center;gap:18px}
+#B .ticket{left:48px;right:48px;top:330px;height:610px;border-radius:56px;background:var(--text);overflow:hidden;color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+#B .strip{height:218px;background:var(--ink2);display:flex;align-items:center;justify-content:center;font-size:118px;letter-spacing:18px}
+#B .tbody{padding:44px 52px}
+#B .chips{display:flex;gap:14px}
+#B .chip{font-size:30px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:8px 24px;border-radius:40px;background:var(--ink);color:var(--accent)}
+#B .chip.y{background:none;border:4px solid var(--ink);color:var(--ink)}
+#B .clue{margin-top:30px;font-size:56px;line-height:1.28}
+#B .tiles{left:0;right:0;top:1052px;display:flex;justify-content:center;gap:18px}
+.tile{width:130px;height:156px;border-radius:30px;position:relative;background:var(--edge)}
+.tile::before{content:"";position:absolute;inset:0 0 14px 0;border-radius:30px;background:var(--surface)}
+.tile.hint::before{background:var(--accent)}
+.tile i{position:absolute;inset:0 0 14px 0;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:86px;color:var(--ink);opacity:0}
+.tile.on{background:var(--edge)}
+.tile.on::before{background:var(--text)}
+.tile.on i{opacity:1}
+.tile:not(.on){background:var(--accent)}
+#B .hints{left:48px;right:48px;top:1290px;display:flex;gap:22px}
+#B .hint{flex:1;height:140px;border-radius:40px;display:flex;align-items:center;justify-content:center;gap:20px;padding:0 20px}
+#B .hint b{display:block;font-size:34px;line-height:1.1}
+#B .hint small{display:block;font-size:26px;font-weight:700;opacity:.8}
+#B .h1{background:var(--surface);border:3px solid var(--outline)}
+#B .h2{background:var(--teal);color:var(--ink);box-shadow:0 10px 0 #0c7f6b}
+#B .kb{left:0;right:0;top:1474px}
+#B .row{display:flex;justify-content:center;gap:12px;margin-bottom:20px}
+.key{width:88px;height:112px;border-radius:24px;background:var(--text);box-shadow:0 8px 0 var(--edge);display:grid;place-items:center;font-size:48px;font-weight:800;color:var(--ink);transform:translateY(0)}
+.key.ok{background:var(--teal);box-shadow:0 8px 0 #0c7f6b}
+.key.no{background:var(--ink2);color:var(--outline);box-shadow:none;border:3px solid var(--outline)}
+#finger{font-size:130px;left:0;top:0;opacity:0;z-index:20;filter:drop-shadow(0 12px 12px rgba(0,0,0,.5))}
+#ring{width:150px;height:150px;border-radius:50%;border:8px solid #fff;left:0;top:0;opacity:0;z-index:19}
+#flash{position:absolute;inset:0;background:radial-gradient(circle,rgba(240,56,107,0) 40%,rgba(240,56,107,.55) 100%);opacity:0;z-index:30}
+
+/* ---- C: result ---- */
+#rays{left:-600px;top:-200px;width:2280px;height:1400px;opacity:.28;background:repeating-conic-gradient(from 0deg at 50% 52%,var(--accent) 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(closest-side,#000 18%,transparent 100%);mask:radial-gradient(closest-side,#000 18%,transparent 100%)}
+#C .rt{left:40px;right:40px;top:260px;text-align:center;font-size:170px;color:var(--accent)}
+#C .stars{left:0;right:0;top:500px;display:flex;justify-content:center;gap:26px}
+#C .card{left:90px;right:90px;top:780px;border-radius:56px;background:var(--text);color:var(--ink);padding:56px 40px;text-align:center}
+#C .card small{font-size:30px;font-weight:800;letter-spacing:5px;opacity:.65}
+#C .card b{display:block;font-size:150px;line-height:1.1;margin-top:6px}
+#C .card span{font-size:38px;font-weight:700}
+#C .reward{left:0;right:0;top:1290px;display:flex;justify-content:center;align-items:center;gap:22px;font-size:84px;font-weight:800;color:var(--accent)}
+#C .btn{left:90px;right:90px;height:150px;border-radius:44px;display:grid;place-items:center;font-size:52px;font-weight:800}
+#confetti i{position:absolute;display:block;width:26px;height:40px;border-radius:6px;opacity:0}
+
+/* ---- D: end card ---- */
+#D .logo{left:360px;top:300px;width:360px;height:360px;border-radius:86px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+#D .name{left:0;right:0;top:720px;text-align:center;font-size:150px;color:var(--accent)}
+#D .hi{left:0;right:0;top:900px;text-align:center;font-size:62px;color:var(--dim)}
+#D .tag{left:80px;right:80px;top:1040px;text-align:center;font-size:62px;font-weight:800;line-height:1.25}
+#D .chips2{left:0;right:0;top:1250px;display:flex;justify-content:center;gap:16px}
+#D .chips2 span{font-size:36px;font-weight:800;padding:14px 28px;border-radius:60px;background:var(--surface);border:4px solid var(--outline)}
+#D .cta{left:140px;right:140px;top:1500px;height:170px;border-radius:60px;background:var(--teal);color:var(--ink);display:grid;place-items:center;font-size:62px;font-weight:800;box-shadow:0 14px 0 #0c7f6b}
+</style></head>
+<body><div id="stage">
+
+<!-- A: hook -->
+<div class="scene" id="A">
+  <div class="abs float" id="f0" style="left:70px;top:230px">🎬</div>
+  <div class="abs float" id="f1" style="right:90px;top:330px">🍿</div>
+  <div class="abs float" id="f2" style="left:120px;top:1300px">🎶</div>
+  <div class="abs float" id="f3" style="right:110px;top:1240px">🎭</div>
+  <div class="abs serif t1">Can you guess the Bollywood film?</div>
+  <div class="abs t2" id="hookSub">🐎🔫🏜️</div>
+</div>
+
+<!-- B: game -->
+<div class="scene" id="B">
+  <div class="abs bar">
+    <div class="abs back"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#FFF0D2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15,5l-7,7 7,7"/></svg></div>
+    <div class="abs title"><b class="serif">Amitabh Bachchan</b><span>Puzzle 3 of 34</span></div>
+    <div class="abs pill coins"><svg width="52" height="52" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#FFB224"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="#170E2B" stroke-opacity=".4" stroke-width="1.6"/></svg><span>120</span></div>
+  </div>
+  <div class="abs hearts" id="hearts"></div>
+  <div class="abs ticket" id="ticket">
+    <div class="strip">🐎🔫🏜️</div>
+    <div class="tbody">
+      <div class="chips"><span class="chip">Amitabh Bachchan</span><span class="chip y">1975</span></div>
+      <div class="clue serif">Gabbar Singh asks, "Kitne aadmi the?" in this blockbuster.</div>
+    </div>
+  </div>
+  <div class="abs tiles" id="tiles"></div>
+  <div class="abs hints" id="hints">
+    <div class="hint h1"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#FFB224" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9,18h6M10,21h4M12,3a6,6 0 0 0 -3.5,10.9c0.6,0.5 1,1.2 1,2.1h5c0,-0.9 0.4,-1.6 1,-2.1A6,6 0 0 0 12,3z"/></svg><div><b>Reveal a letter</b><small>20 coins</small></div></div>
+    <div class="hint h2"><svg width="56" height="56" viewBox="0 0 24 24" fill="#170E2B"><path d="M7,4.5v15l12.5,-7.5z"/></svg><div><b>Free letter</b><small>Watch a short ad</small></div></div>
+  </div>
+  <div class="abs kb" id="kb"></div>
+  <div class="abs" id="ring"></div>
+  <div class="abs" id="finger">👆</div>
+  <div id="flash"></div>
+</div>
+
+<!-- C: result -->
+<div class="scene" id="C">
+  <div class="abs" id="rays"></div>
+  <div class="abs serif rt" id="rt">Hit film!</div>
+  <div class="abs stars" id="stars"></div>
+  <div class="abs card" id="card"><small>THE FILM WAS</small><b class="serif">SHOLAY</b><span>Amitabh Bachchan, 1975</span></div>
+  <div class="abs reward" id="reward"><svg width="96" height="96" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#FFB224"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="#170E2B" stroke-opacity=".4" stroke-width="1.6"/></svg><span id="coinNum">+0</span></div>
+  <div class="abs btn" id="b1" style="top:1450px;background:var(--rani);color:var(--text);box-shadow:0 12px 0 #8f1c3e">Next puzzle</div>
+  <div class="abs btn" id="b2" style="top:1640px;background:var(--teal);color:var(--ink);box-shadow:0 12px 0 #0c7f6b">Share result</div>
+  <div id="confetti"></div>
+</div>
+
+<!-- D: end card -->
+<div class="scene" id="D">
+  <div class="abs logo" id="logo"><svg viewBox="0 0 108 108" width="360" height="360"><rect width="108" height="108" fill="#170E2B"/><path fill="#FFB224" d="M34,37h40a6,6 0 0 1 6,6v7a4,4 0 0 0 0,8v7a6,6 0 0 1 -6,6h-40a6,6 0 0 1 -6,-6v-7a4,4 0 0 0 0,-8v-7a6,6 0 0 1 6,-6z"/><g fill="#170E2B"><rect x="37" y="47" width="11" height="15" rx="2.5"/><rect x="51.5" y="47" width="11" height="15" rx="2.5"/><rect x="66" y="47" width="11" height="15" rx="2.5"/></g><g fill="#F0386B"><rect x="37" y="60" width="11" height="2"/><rect x="51.5" y="60" width="11" height="2"/><rect x="66" y="60" width="11" height="2"/></g></svg></div>
+  <div class="abs serif name" id="dname">Filmi Paheli</div>
+  <div class="abs serif hi" id="dhi">फ़िल्मी पहेली</div>
+  <div class="abs tag" id="dtag">Guess the Bollywood film from emoji clues</div>
+  <div class="abs chips2" id="dchips"><span>500+ films</span><span>Hindi &amp; English</span><span>Daily puzzle</span></div>
+  <div class="abs cta" id="dcta">Play free on Google Play</div>
+</div>
+
+</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c1=2.2,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+const win=(t,a0,a1,b0,b1)=>clamp((t-a0)/(a1-a0))*(1-clamp((t-b0)/(b1-b0)));
+
+// ---- build ----
+const heartPath='M12,21 L3.6,12.6 a5.2,5.2 0 0 1 7.4,-7.3 l1,1 l1,-1 a5.2,5.2 0 0 1 7.4,7.3 z';
+const hearts=[0,1,2].map(i=>{const d=document.createElement('div');d.innerHTML=`<svg width="84" height="84" viewBox="0 0 24 24"><path d="${heartPath}" fill="#F0386B"/></svg>`;$('hearts').appendChild(d);return d});
+const WORD='SHOLAY';
+const tiles=[...WORD].map(c=>{const d=document.createElement('div');d.className='tile';d.innerHTML=`<i>${c}</i>`;$('tiles').appendChild(d);return d});
+const rows=['QWERTYUIOP','ASDFGHJKL','ZXCVBNM'];const keys={};
+rows.forEach(r=>{const row=document.createElement('div');row.className='row';[...r].forEach(c=>{const k=document.createElement('div');k.className='key';k.textContent=c;row.appendChild(k);keys[c]=k});$('kb').appendChild(row)});
+const starEls=[1,1,0].map(on=>{const d=document.createElement('div');d.innerHTML=`<svg width="170" height="170" viewBox="0 0 24 24"><path d="m12,2.5 2.9,6 6.6,0.9 -4.8,4.6 1.2,6.5L12,17.3l-5.9,3.2 1.2,-6.5L2.5,9.4l6.6,-0.9z" fill="${on?'#FFB224':'#44306F'}"/></svg>`;$('stars').appendChild(d);return d});
+const colors=['#F0386B','#19C3A6','#FFB224','#6B4FD1','#FFF0D2'];
+const conf=[...Array(60)].map((_,i)=>{const e=document.createElement('i');e.style.background=colors[i%5];e.style.left=((i*173)%1040)+'px';$('confetti').appendChild(e);return {e,x:(i*173)%1040,v:380+(i*67)%520,d:(i%12)*0.07,r:(i*53)%360,rs:200+(i*37)%400}});
+
+// ---- timeline ----
+const TAPS=[{k:'S',t:4.0,ok:1,i:0},{k:'H',t:4.5,ok:1,i:1},{k:'Q',t:5.0,ok:0},{k:'O',t:5.5,ok:1,i:2},{k:'L',t:6.0,ok:1,i:3},{k:'A',t:6.5,ok:1,i:4},{k:'Y',t:7.0,ok:1,i:5}];
+const centre=el=>{const r=el.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2}};
+let kpos=null;
+function seek(t){
+  if(!kpos){kpos={};for(const k in keys)kpos[k]=centre(keys[k])}
+  // scene fades
+  $('A').style.opacity=win(t,0,0.25,2.0,2.4);
+  $('B').style.opacity=win(t,2.1,2.5,7.8,8.2);
+  $('C').style.opacity=win(t,7.9,8.3,11.3,11.7);
+  $('D').style.opacity=clamp((t-11.4)/0.4);
+
+  // A: hook
+  const pop=back((t-0.15)/0.5);
+  document.querySelector('#A .t1').style.transform=`scale(${0.7+0.3*pop})`;
+  document.querySelector('#A .t1').style.opacity=clamp(t/0.3);
+  $('hookSub').style.opacity=clamp((t-0.9)/0.4);$('hookSub').style.fontSize=(150+10*Math.sin(t*5))+'px';
+  [0,1,2,3].forEach(i=>{$('f'+i).style.transform=`translateY(${Math.sin(t*2.4+i*1.7)*26}px) rotate(${Math.sin(t*1.8+i)*12}deg)`;$('f'+i).style.opacity=clamp((t-0.2-i*0.12)/0.3)});
+
+  // B: entrance
+  $('ticket').style.transform=`translateY(${(1-ease((t-2.3)/0.7))*160}px)`;$('ticket').style.opacity=clamp((t-2.3)/0.5);
+  $('tiles').style.opacity=clamp((t-2.8)/0.4);$('hints').style.opacity=clamp((t-3.0)/0.4);
+  $('kb').style.transform=`translateY(${(1-ease((t-3.0)/0.6))*220}px)`;$('kb').style.opacity=clamp((t-3.0)/0.4);
+  // letters, keys
+  tiles.forEach(x=>{x.classList.remove('on');x.style.transform='none'});
+  for(const k in keys){keys[k].className='key';keys[k].style.transform='none'}
+  TAPS.forEach((p,n)=>{
+    const dt=t-p.t;
+    if(dt>=0){keys[p.k].classList.add(p.ok?'ok':'no')}
+    if(dt>=-0.1&&dt<0.12)keys[p.k].style.transform='translateY(8px)';
+    if(p.ok&&dt>=0){tiles[p.i].classList.add('on');tiles[p.i].style.transform=`scale(${0.55+0.45*back(dt/0.32)})`}
+  });
+  // win pulse
+  if(t>=7.0)tiles.forEach((x,i)=>{const d=t-7.15-i*0.06;if(d>0&&d<0.4)x.style.transform=`scale(${1+0.22*Math.sin(Math.PI*d/0.4)})`});
+  // hearts + shake + flash
+  const dw=t-5.0;
+  hearts[2].querySelector('path').setAttribute('fill',dw>=0?'#44306F':'#F0386B');
+  hearts[2].style.transform=(dw>=0&&dw<0.45)?`scale(${1+0.6*Math.sin(Math.PI*dw/0.45)})`:'none';
+  $('hearts').style.transform=(dw>=0&&dw<0.4)?`translateX(${Math.sin(dw*70)*14*(1-dw/0.4)}px)`:'none';
+  $('flash').style.opacity=(dw>=0&&dw<0.4)?(1-dw/0.4):0;
+  // finger and ring
+  let fx=null,fy=null,fo=0;
+  const first=kpos[TAPS[0].k];
+  if(t>=3.3&&t<7.45){
+    if(t<TAPS[0].t){const a=ease((t-3.3)/0.55);fx=first.x;fy=first.y+(1-a)*380;fo=a}
+    else{
+      let n=0;while(n<TAPS.length-1&&t>=TAPS[n+1].t)n++;
+      const a=kpos[TAPS[n].k],b=kpos[TAPS[Math.min(n+1,TAPS.length-1)].k];
+      const s=n<TAPS.length-1?ease((t-(TAPS[n].t+0.12))/(TAPS[n+1].t-TAPS[n].t-0.3)):0;
+      fx=a.x+(b.x-a.x)*s;fy=a.y+(b.y-a.y)*s;fo=1;
+      if(n===TAPS.length-1&&t>7.2)fo=1-(t-7.2)/0.25;
+    }
+  }
+  const f=$('finger');
+  if(fx!==null){f.style.opacity=fo;f.style.transform=`translate(${fx-45}px,${fy-20}px)`}else f.style.opacity=0;
+  let ro=0,rx=0,ry=0,rs=1;
+  TAPS.forEach(p=>{const d=t-p.t;if(d>=0&&d<0.4){const c=kpos[p.k];ro=0.85*(1-d/0.4);rx=c.x;ry=c.y;rs=0.4+1.4*d/0.4}});
+  const r=$('ring');r.style.opacity=ro;r.style.transform=`translate(${rx-75}px,${ry-75}px) scale(${rs})`;
+
+  // C: result
+  $('rays').style.transform=`rotate(${(t-8)*14}deg)`;
+  $('rt').style.transform=`scale(${0.5+0.5*back((t-8.1)/0.5)})`;$('rt').style.opacity=clamp((t-8.1)/0.2);
+  starEls.forEach((s,i)=>{const d=(t-8.5-i*0.22)/0.45;s.style.transform=`scale(${back(d)}) rotate(${(1-clamp(d))*-30}deg)`;s.style.opacity=clamp(d*3)});
+  $('card').style.transform=`translateY(${(1-ease((t-8.9)/0.55))*200}px)`;$('card').style.opacity=clamp((t-8.9)/0.4);
+  $('reward').style.opacity=clamp((t-9.6)/0.3);$('coinNum').textContent='+'+Math.round(20*clamp((t-9.7)/0.7));
+  $('b1').style.opacity=clamp((t-10.0)/0.3);$('b2').style.opacity=clamp((t-10.2)/0.3);
+  $('b1').style.transform=`scale(${1+0.03*Math.sin(t*6)})`;
+  conf.forEach(c=>{const d=t-8.1-c.d;if(d<0||d>3.4){c.e.style.opacity=0;return}c.e.style.opacity=1;c.e.style.transform=`translate(${Math.sin(d*3+c.x)*50}px,${-80+c.v*d}px) rotate(${c.r+c.rs*d}deg)`});
+
+  // D: end card
+  $('logo').style.transform=`scale(${back((t-11.6)/0.55)})`;$('logo').style.opacity=clamp((t-11.6)/0.2);
+  [['dname',12.0],['dhi',12.2],['dtag',12.4],['dchips',12.7],['dcta',13.0]].forEach(([id,s])=>{const e=$(id);const a=ease((t-s)/0.45);e.style.opacity=a;e.style.transform=`translateY(${(1-a)*50}px)`});
+  const pulse=1+0.035*Math.sin(Math.max(0,t-13.4)*7);$('dcta').style.transform+=` scale(${pulse})`;
+}
+window.seek=seek;
+</script></body></html>
