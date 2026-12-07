@@ -82,6 +82,7 @@ public class HomeActivity extends AppCompatActivity {
         Achievements.checkAndAnnounce(this);
         refresh();
         if (bonus != null) showLoginBonus(bonus);
+        CloudSave.sync(this, this::refresh);
     }
 
     private void showLoginBonus(Prefs.Bonus b) {

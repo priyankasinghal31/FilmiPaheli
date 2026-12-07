@@ -74,6 +74,13 @@
     <string name="theme_dark">Dark</string>
     <string name="privacy_url" translatable="false">https://priyankasinghal31.github.io/FilmiPaheli/</string>
     <string name="settings_privacy">Privacy policy</string>
+    <!-- Paste your Google Play Games project id here (digits only). Leave 0 to keep cloud save off. -->
+    <string name="game_services_project_id" translatable="false">0</string>
+    <string name="cloud_title">Cloud save</string>
+    <string name="cloud_signed_in">Signed in to Google Play Games. Your progress is saved to your Google account and follows you to a new phone.</string>
+    <string name="cloud_signed_out">Sign in to Google Play Games to keep your progress if you change phone.</string>
+    <string name="cloud_signin_btn">Sign in</string>
+    <string name="cloud_failed">Could not sign in. Try again later.</string>
     <string name="settings_note">Film clues are in English for now.</string>
 
     <!-- sound, reminder, share -->

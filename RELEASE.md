@@ -79,3 +79,20 @@ New personal developer accounts must run a **closed test with at least 12 tester
 - Share a result and use Ask a friend.
 - Turn on airplane mode: the game still works.
 - Rotate or use a tablet if you can: the game should still be usable.
+
+## Cloud save with Google Play Games (so progress follows the player to a new phone)
+
+The code is ready and stays switched off until you add your Play Games project id. Until then the Cloud save section in Settings is hidden and the game works as before.
+
+1. In Play Console open your app, then **Grow users, Play Games Services, Setup and management, Configuration**.
+2. **Create a new Play Games Services project** (give it the game name, a short description, category Trivia or Word). Follow the screens. The labels may look a little different from these notes.
+3. **Add a credential, Android**: link the package `com.filmipaheli.app`. Use the **app signing key** fingerprint from **Setup, App signing**. Add your **upload key** fingerprint too if you want to test with a locally built release.
+4. Switch **Saved games** on in the project settings.
+5. Copy the **numeric project id** (the Game ID, digits only). In `app/src/main/res/values/strings.xml` replace the `0` in `game_services_project_id` with it.
+6. Add yourself and your testers as **Play Games Services testers**. Until you publish the Play Games project, only testers can sign in.
+7. Build with a higher `versionCode`, upload, and test: sign in from Settings, play a film, install on a second phone, sign in, and check the progress arrives.
+8. When it works, **publish the Play Games Services changes** in the console so everyone can sign in.
+9. Update **Data safety** in Play Console: your app now also sends user IDs and game progress to Google Play Games (a Google service) when the player signs in. Answer the form to match.
+
+How the merge works: the game never replaces progress, it joins it. Solved films, unlocked packs and achievements from both phones are combined, and counters (coins earned, streak, stats) keep the larger value. Settings such as language and theme stay on each phone.
+

@@ -3,6 +3,10 @@ package com.filmipaheli.app;
 import android.content.Context;
 import android.content.SharedPreferences;
 
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
@@ -26,12 +30,29 @@ public final class Prefs {
     }
 
     // ---- coins ----
+    /**
+     * Coins are kept as "earned" and "spent", which both only ever go up.
+     * That lets progress from two phones merge without bringing back spent coins.
+     */
+    private void migrateCoins() {
+        if (sp.contains("earned") || !sp.contains("coins")) return;
+        int extra = sp.getInt("coins", START_COINS) - START_COINS;
+        sp.edit().putInt("earned", Math.max(0, extra)).putInt("spent", Math.max(0, -extra)).remove("coins").apply();
+    }
+
     public int coins() {
-        return sp.getInt("coins", START_COINS);
+        migrateCoins();
+        return Math.max(0, START_COINS + sp.getInt("earned", 0) - sp.getInt("spent", 0));
     }
 
     public void addCoins(int n) {
-        sp.edit().putInt("coins", Math.max(0, coins() + n)).apply();
+        migrateCoins();
+        if (n >= 0) {
+            sp.edit().putInt("earned", sp.getInt("earned", 0) + n).apply();
+        } else {
+            int amount = Math.min(-n, coins());
+            sp.edit().putInt("spent", sp.getInt("spent", 0) + amount).apply();
+        }
     }
 
     public boolean spendCoins(int n) {
@@ -340,5 +361,72 @@ public final class Prefs {
 
     public void setRateDone() {
         sp.edit().putBoolean("rateDone", true).apply();
+    }
+
+    // ---- cloud save: export and merge of the whole game progress ----
+    private static final String[] SETS = {"solved", "days", "unlocked", "ach"};
+    private static final String[] STATS = {"three", "daily", "spin", "share", "ask"};
+
+    /** The progress that follows the player to another phone. Settings stay on each phone. */
+    public JSONObject exportProgress() throws JSONException {
+        migrateCoins();
+        JSONObject o = new JSONObject();
+        o.put("v", 1);
+        o.put("earned", sp.getInt("earned", 0));
+        o.put("spent", sp.getInt("spent", 0));
+        for (String key : SETS) o.put(key, new JSONArray(set(key)));
+        JSONObject stats = new JSONObject();
+        for (String k : STATS) stats.put(k, stat(k));
+        o.put("stats", stats);
+        o.put("loginLast", sp.getString("loginLast", ""));
+        o.put("loginStreak", sp.getInt("loginStreak", 0));
+        o.put("dailyDone", sp.getString("dailyDone", ""));
+        o.put("dailyPlayed", sp.getString("dailyPlayed", ""));
+        o.put("spinFree", sp.getString("spinFree", ""));
+        o.put("spinAdDate", sp.getString("spinAdDate", ""));
+        o.put("spinAdCount", sp.getInt("spinAdCount", 0));
+        o.put("rateDone", sp.getBoolean("rateDone", false));
+        o.put("rateMark", sp.getInt("rateMark", 0));
+        return o;
+    }
+
+    private static String newer(String a, String b) {
+        return a.compareTo(b) >= 0 ? a : b;
+    }
+
+    /** Merges progress from another phone into this one. Nothing is ever lost: sets are joined, counters take the larger value. */
+    public void mergeProgress(JSONObject r) throws JSONException {
+        migrateCoins();
+        SharedPreferences.Editor e = sp.edit();
+        e.putInt("earned", Math.max(sp.getInt("earned", 0), r.optInt("earned", 0)));
+        e.putInt("spent", Math.max(sp.getInt("spent", 0), r.optInt("spent", 0)));
+        for (String key : SETS) {
+            Set<String> s = set(key);
+            JSONArray a = r.optJSONArray(key);
+            if (a != null) for (int i = 0; i < a.length(); i++) s.add(a.getString(i));
+            e.putStringSet(key, s);
+        }
+        JSONObject stats = r.optJSONObject("stats");
+        for (String k : STATS) {
+            e.putInt("stat_" + k, Math.max(stat(k), stats == null ? 0 : stats.optInt(k, 0)));
+        }
+        String ll = sp.getString("loginLast", ""), lr = r.optString("loginLast", "");
+        if (lr.compareTo(ll) > 0) {
+            e.putString("loginLast", lr).putInt("loginStreak", r.optInt("loginStreak", 0));
+        } else if (lr.equals(ll)) {
+            e.putInt("loginStreak", Math.max(sp.getInt("loginStreak", 0), r.optInt("loginStreak", 0)));
+        }
+        e.putString("dailyDone", newer(sp.getString("dailyDone", ""), r.optString("dailyDone", "")));
+        e.putString("dailyPlayed", newer(sp.getString("dailyPlayed", ""), r.optString("dailyPlayed", "")));
+        e.putString("spinFree", newer(sp.getString("spinFree", ""), r.optString("spinFree", "")));
+        String dl = sp.getString("spinAdDate", ""), dr = r.optString("spinAdDate", "");
+        if (dr.compareTo(dl) > 0) {
+            e.putString("spinAdDate", dr).putInt("spinAdCount", r.optInt("spinAdCount", 0));
+        } else if (dr.equals(dl)) {
+            e.putInt("spinAdCount", Math.max(sp.getInt("spinAdCount", 0), r.optInt("spinAdCount", 0)));
+        }
+        e.putBoolean("rateDone", sp.getBoolean("rateDone", false) || r.optBoolean("rateDone", false));
+        e.putInt("rateMark", Math.max(sp.getInt("rateMark", 0), r.optInt("rateMark", 0)));
+        e.apply();
     }
 }

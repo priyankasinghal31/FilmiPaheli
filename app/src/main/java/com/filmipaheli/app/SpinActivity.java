@@ -63,6 +63,7 @@ public class SpinActivity extends AppCompatActivity {
             refresh();
             Achievements.checkAndAnnounce(this);
             coinText.setText(String.valueOf(prefs.coins()));
+            CloudSave.sync(this, null);
         });
     }
 

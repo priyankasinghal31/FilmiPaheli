@@ -7,7 +7,11 @@ import android.net.Uri;
 import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
 import android.widget.RadioGroup;
+import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
@@ -62,6 +66,27 @@ public class SettingsActivity extends AppCompatActivity {
                 Reminder.cancel(this);
             }
         });
+
+        // ---- cloud save (Google Play Games) ----
+        View cloud = findViewById(R.id.cloudSection);
+        if (CloudSave.enabled(this)) {
+            cloud.setVisibility(View.VISIBLE);
+            TextView status = findViewById(R.id.cloudStatus);
+            Button signIn = findViewById(R.id.btnCloud);
+            Runnable show = () -> CloudSave.checkSignedIn(this, ok -> {
+                status.setText(ok ? R.string.cloud_signed_in : R.string.cloud_signed_out);
+                signIn.setVisibility(ok ? View.GONE : View.VISIBLE);
+            });
+            show.run();
+            signIn.setOnClickListener(v -> CloudSave.signIn(this, ok -> {
+                if (ok) {
+                    CloudSave.sync(this, null);
+                } else {
+                    Toast.makeText(this, R.string.cloud_failed, Toast.LENGTH_SHORT).show();
+                }
+                show.run();
+            }));
+        }
 
         // ---- privacy policy ----
         findViewById(R.id.privacyLink).setOnClickListener(v -> {

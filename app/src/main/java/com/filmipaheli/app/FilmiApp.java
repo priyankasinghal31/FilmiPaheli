@@ -9,6 +9,7 @@ public class FilmiApp extends Application {
         Prefs.get(this).applyTheme();
         if (Prefs.get(this).reminderOn()) Reminder.schedule(this);
         RemoteContent.refreshInBackground(this);
+        CloudSave.init(this);
         AdManager.get(this).init();
     }
 }

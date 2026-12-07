@@ -59,6 +59,7 @@ public class ResultActivity extends AppCompatActivity {
         drawStars(stars);
         Feedback.get(this).win();
         Achievements.checkAndAnnounce(this);
+        CloudSave.sync(this, null);
 
         // Happy moment, so ask for a rating (at 5, 25 and 75 solved films).
         if (stars >= 2 && prefs.shouldAskRating()) {

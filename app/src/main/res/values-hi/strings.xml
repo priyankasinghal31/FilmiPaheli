@@ -68,6 +68,11 @@
     <string name="theme_light">लाइट</string>
     <string name="theme_dark">डार्क</string>
     <string name="settings_privacy">गोपनीयता नीति</string>
+    <string name="cloud_title">क्लाउड सेव</string>
+    <string name="cloud_signed_in">Google Play Games में साइन इन हैं। आपकी प्रगति आपके Google खाते में सेव है और नए फ़ोन पर भी मिलेगी।</string>
+    <string name="cloud_signed_out">फ़ोन बदलने पर प्रगति बनाए रखने के लिए Google Play Games में साइन इन करें।</string>
+    <string name="cloud_signin_btn">साइन इन करें</string>
+    <string name="cloud_failed">साइन इन नहीं हो सका। बाद में फिर कोशिश करें।</string>
     <string name="settings_note">फ़िल्म के सुराग अभी अंग्रेज़ी में हैं।</string>
 
     <string name="settings_alerts">आवाज़ और अलर्ट</string>
