@@ -48,7 +48,7 @@ public class HomeActivity extends AppCompatActivity {
         weekRow = findViewById(R.id.weekRow);
         packList = findViewById(R.id.packList);
 
-        askNotificationPermissionOnce();
+        findViewById(android.R.id.content).post(this::askNotificationPermissionOnce);
 
         findViewById(R.id.cardSpin).setOnClickListener(v -> {
             Feedback.get(this).tap();

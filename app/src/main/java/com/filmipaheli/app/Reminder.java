@@ -2,15 +2,18 @@ package com.filmipaheli.app;
 
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
+import android.Manifest;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.content.res.Configuration;
 import android.os.Build;
 
 import androidx.annotation.NonNull;
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
+import androidx.core.content.ContextCompat;
 import androidx.work.ExistingPeriodicWorkPolicy;
 import androidx.work.PeriodicWorkRequest;
 import androidx.work.WorkManager;
@@ -44,6 +47,23 @@ public final class Reminder {
                 .build();
         WorkManager.getInstance(ctx).enqueueUniquePeriodicWork(
                 WORK_NAME, ExistingPeriodicWorkPolicy.KEEP, request);
+    }
+
+    /** True when Android lets the app show notifications. Older Android versions need no permission. */
+    public static boolean permissionGranted(Context ctx) {
+        boolean runtime = Build.VERSION.SDK_INT < 33
+                || ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS)
+                == PackageManager.PERMISSION_GRANTED;
+        return runtime && NotificationManagerCompat.from(ctx).areNotificationsEnabled();
+    }
+
+    /** Creates the reminder channel early, so Android is ready to show the permission question. */
+    public static void ensureChannel(Context ctx) {
+        if (Build.VERSION.SDK_INT >= 26) {
+            NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+            nm.createNotificationChannel(new NotificationChannel(
+                    CHANNEL_ID, ctx.getString(R.string.reminder_channel), NotificationManager.IMPORTANCE_DEFAULT));
+        }
     }
 
     public static void cancel(Context ctx) {

@@ -88,6 +88,7 @@
     <string name="setting_sound">Sound effects</string>
     <string name="setting_vibration">Vibration</string>
     <string name="setting_reminder">Daily reminder at 7 pm</string>
+    <string name="reminder_blocked">Allow notifications for Filmi Paheli in Android settings to get the daily reminder.</string>
     <string name="reminder_channel">Daily reminder</string>
     <string name="reminder_title">Today\'s film is waiting</string>
     <string name="reminder_body">One film, one clue. Can you guess it?</string>

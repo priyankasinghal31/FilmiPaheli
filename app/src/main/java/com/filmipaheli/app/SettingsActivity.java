@@ -23,6 +23,8 @@ import androidx.core.os.LocaleListCompat;
 /** Language (English or Hindi) and theme (system, light or dark). */
 public class SettingsActivity extends AppCompatActivity {
 
+    private SwitchCompat reminderSwitch;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -55,15 +57,18 @@ public class SettingsActivity extends AppCompatActivity {
         vibration.setChecked(prefs.vibrateOn());
         vibration.setOnCheckedChangeListener((b, on) -> prefs.setVibrateOn(on));
 
-        SwitchCompat reminder = findViewById(R.id.switchReminder);
-        reminder.setChecked(prefs.reminderOn());
-        reminder.setOnCheckedChangeListener((b, on) -> {
-            prefs.setReminderOn(on);
-            if (on) {
-                Reminder.schedule(this);
-                askNotificationPermission();
-            } else {
+        reminderSwitch = findViewById(R.id.switchReminder);
+        // Shows ON only if reminders can really be shown, so it never says ON while Android blocks them.
+        reminderSwitch.setChecked(prefs.reminderOn() && Reminder.permissionGranted(this));
+        reminderSwitch.setOnCheckedChangeListener((b, on) -> {
+            if (!on) {
+                prefs.setReminderOn(false);
                 Reminder.cancel(this);
+            } else if (Reminder.permissionGranted(this)) {
+                prefs.setReminderOn(true);
+                Reminder.schedule(this);
+            } else {
+                askNotificationPermission(); // the answer arrives in onRequestPermissionsResult
             }
         });
 
@@ -113,6 +118,20 @@ public class SettingsActivity extends AppCompatActivity {
             prefs.setTheme(id == R.id.themeLight ? "light" : id == R.id.themeDark ? "dark" : "system");
             prefs.applyTheme(); // restarts open screens in the new theme
         });
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if (reminderSwitch == null) return;
+        if (Reminder.permissionGranted(this)) {
+            Prefs.get(this).setReminderOn(true);
+            Reminder.schedule(this);
+            reminderSwitch.setChecked(true);
+        } else {
+            reminderSwitch.setChecked(false);
+            Toast.makeText(this, R.string.reminder_blocked, Toast.LENGTH_LONG).show();
+        }
     }
 
     /** Android 13 and newer ask the player before showing notifications. */

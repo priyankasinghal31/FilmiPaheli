@@ -7,6 +7,7 @@ public class FilmiApp extends Application {
     public void onCreate() {
         super.onCreate();
         Prefs.get(this).applyTheme();
+        Reminder.ensureChannel(this);
         if (Prefs.get(this).reminderOn()) Reminder.schedule(this);
         RemoteContent.refreshInBackground(this);
         CloudSave.init(this);

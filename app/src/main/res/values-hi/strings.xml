@@ -79,6 +79,7 @@
     <string name="setting_sound">आवाज़</string>
     <string name="setting_vibration">वाइब्रेशन</string>
     <string name="setting_reminder">रोज़ शाम 7 बजे याद दिलाएँ</string>
+    <string name="reminder_blocked">रोज़ की याद पाने के लिए Android सेटिंग्स में फ़िल्मी पहेली के नोटिफ़िकेशन की अनुमति दें।</string>
     <string name="reminder_channel">रोज़ की याद</string>
     <string name="reminder_title">आज की फ़िल्म आपका इंतज़ार कर रही है</string>
     <string name="reminder_body">एक फ़िल्म, एक सुराग। क्या आप पहचान पाएँगे?</string>
