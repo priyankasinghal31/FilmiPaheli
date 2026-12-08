@@ -73,7 +73,7 @@
     <string name="cloud_signed_out">फ़ोन बदलने पर प्रगति बनाए रखने के लिए Google Play Games में साइन इन करें।</string>
     <string name="cloud_signin_btn">साइन इन करें</string>
     <string name="cloud_failed">साइन इन नहीं हो सका। बाद में फिर कोशिश करें।</string>
-    <string name="settings_note">फ़िल्म के सुराग अभी अंग्रेज़ी में हैं।</string>
+    <string name="settings_note">फ़िल्म के सुराग आपकी भाषा में दिखेंगे। जवाब हमेशा अंग्रेज़ी अक्षरों में लिखे जाते हैं।</string>
 
     <string name="settings_alerts">आवाज़ और अलर्ट</string>
     <string name="setting_sound">आवाज़</string>

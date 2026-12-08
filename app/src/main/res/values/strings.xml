@@ -81,7 +81,7 @@
     <string name="cloud_signed_out">Sign in to Google Play Games to keep your progress if you change phone.</string>
     <string name="cloud_signin_btn">Sign in</string>
     <string name="cloud_failed">Could not sign in. Try again later.</string>
-    <string name="settings_note">Film clues are in English for now.</string>
+    <string name="settings_note">Film clues follow your language. Answers are always typed with English letters.</string>
 
     <!-- sound, reminder, share -->
     <string name="settings_alerts">Sound and alerts</string>
