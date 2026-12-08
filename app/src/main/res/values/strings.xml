@@ -53,6 +53,9 @@
     <string name="hint_free">Free letter</string>
     <string name="hint_free_sub">Watch a short ad</string>
     <string name="toast_no_coins">Not enough coins. Watch an ad for a free letter.</string>
+    <string name="hint_free_no_ads">Ads are not available right now, so here is a free letter.</string>
+    <string name="hint_wait">Next free letter in a few seconds.</string>
+    <string name="ad_not_ready_use_coins">The ad is not ready. You can use 20 coins for a letter, or try again in a moment.</string>
     <string name="ad_not_ready">Ad is not ready yet. Try again in a moment.</string>
     <string name="ad_failed">Could not show the ad. Try again.</string>
 

@@ -50,6 +50,9 @@
     <string name="hint_free">मुफ़्त अक्षर</string>
     <string name="hint_free_sub">छोटा विज्ञापन देखें</string>
     <string name="toast_no_coins">सिक्के कम हैं। मुफ़्त अक्षर के लिए विज्ञापन देखें।</string>
+    <string name="hint_free_no_ads">अभी विज्ञापन उपलब्ध नहीं हैं, इसलिए यह एक मुफ़्त अक्षर है।</string>
+    <string name="hint_wait">अगला मुफ़्त अक्षर कुछ सेकंड में।</string>
+    <string name="ad_not_ready_use_coins">विज्ञापन तैयार नहीं है। अक्षर के लिए 20 सिक्के इस्तेमाल करें, या थोड़ी देर में फिर कोशिश करें।</string>
     <string name="ad_not_ready">विज्ञापन अभी तैयार नहीं है। थोड़ी देर बाद फिर कोशिश करें।</string>
     <string name="ad_failed">विज्ञापन नहीं दिखा सके। फिर कोशिश करें।</string>
 

@@ -57,6 +57,16 @@ public final class AdManager {
         });
     }
 
+    /** True when a rewarded ad is loaded and can be shown right now. */
+    public boolean isReady() {
+        return rewarded != null;
+    }
+
+    /** Starts loading an ad now, for when the player asked for one and none was ready. */
+    public void preload() {
+        loadRewarded();
+    }
+
     /**
      * Out of hearts: shows an ad, then gives the player another chance.
      * 'onGrant' runs when the ad was watched. 'onDeclined' runs if it was closed early.

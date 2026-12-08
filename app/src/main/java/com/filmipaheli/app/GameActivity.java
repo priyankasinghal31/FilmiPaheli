@@ -6,6 +6,7 @@ import android.graphics.Typeface;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.SystemClock;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.Button;
@@ -46,6 +47,7 @@ public class GameActivity extends AppCompatActivity {
     private boolean daily;
     private boolean locked;
     private int lives = MAX_LIVES;
+    private long lastFreeHint;
 
     private LinearLayout livesBox, answerBox, keyboard;
     private TextView coinText;
@@ -181,18 +183,47 @@ public class GameActivity extends AppCompatActivity {
 
     private void onCoinHint() {
         if (locked) return;
-        if (!prefs.spendCoins(HINT_COST)) {
+        if (prefs.coins() < HINT_COST) {
+            // Not enough coins. If ads are down too, the player gets a free letter instead of being stuck.
+            if (!AdManager.get(this).isReady()) {
+                AdManager.get(this).preload();
+                giveFreeLetter();
+                return;
+            }
             Toast.makeText(this, R.string.toast_no_coins, Toast.LENGTH_SHORT).show();
             shake(coinText);
             return;
         }
+        prefs.spendCoins(HINT_COST);
         coinText.setText(String.valueOf(prefs.coins()));
         revealRandomLetter();
     }
 
     private void onAdHint() {
         if (locked) return;
-        AdManager.get(this).showRewarded(this, this::revealRandomLetter);
+        AdManager ads = AdManager.get(this);
+        if (ads.isReady()) {
+            ads.showRewarded(this, this::revealRandomLetter);
+            return;
+        }
+        ads.preload();
+        if (prefs.coins() < HINT_COST) {
+            giveFreeLetter(); // no ad and no coins: do not block the player
+        } else {
+            Toast.makeText(this, R.string.ad_not_ready_use_coins, Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    /** A free letter for a player with no ad and no coins. Limited to one every 20 seconds. */
+    private void giveFreeLetter() {
+        long now = SystemClock.elapsedRealtime();
+        if (lastFreeHint != 0 && now - lastFreeHint < 20000) {
+            Toast.makeText(this, R.string.hint_wait, Toast.LENGTH_SHORT).show();
+            return;
+        }
+        lastFreeHint = now;
+        Toast.makeText(this, R.string.hint_free_no_ads, Toast.LENGTH_SHORT).show();
+        revealRandomLetter();
     }
 
     private void revealRandomLetter() {
