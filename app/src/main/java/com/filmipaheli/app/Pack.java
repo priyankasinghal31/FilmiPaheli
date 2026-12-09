@@ -40,8 +40,8 @@ public class Pack {
             new Pack("akshay", R.string.pack_akshay, "खिलाड़ी", B, 0),
             new Pack("heroines", R.string.pack_heroines, "नायिका", C, 0),
             new Pack("emoji", R.string.pack_emoji, "🎬", D, 0),
-            new Pack("dialogues", R.string.pack_dialogues, "संवाद", R.drawable.bg_pack_lock, 300),
-            new Pack("directors", R.string.pack_directors, "निर्देशक", R.drawable.bg_pack_lock, 300)
+            new Pack("dialogues", R.string.pack_dialogues, "संवाद", R.drawable.bg_pack_5, 300),
+            new Pack("directors", R.string.pack_directors, "निर्देशक", R.drawable.bg_pack_6, 300)
     );
 
     public static Pack byId(String id) {

@@ -29,6 +29,7 @@ public class HomeActivity extends AppCompatActivity {
     private TextView coinText, streakText, dailyStatus, streakTitle, dailyBadge;
     private Button btnDaily;
     private LinearLayout dailyTiles, weekRow, packList;
+    private String justUnlocked;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -218,6 +219,8 @@ public class HomeActivity extends AppCompatActivity {
             meta.setTextColor(getColor(R.color.dim));
             card.setOnClickListener(v -> {
                 if (prefs.unlock(pack)) {
+                    justUnlocked = pack.id;
+                    Feedback.get(this).win();
                     Toast.makeText(this, getString(R.string.pack_unlocked_toast, getString(pack.nameRes)),
                             Toast.LENGTH_SHORT).show();
                     refresh();
@@ -238,6 +241,14 @@ public class HomeActivity extends AppCompatActivity {
         meta.setText(solved == 0
                 ? getString(R.string.pack_new, list.size())
                 : getString(R.string.pack_progress, solved, list.size()));
+        if (pack.id.equals(justUnlocked)) {
+            // Celebrate the unlock: the card pops in with its new colour.
+            justUnlocked = null;
+            card.setScaleX(0.7f);
+            card.setScaleY(0.7f);
+            card.animate().scaleX(1f).scaleY(1f).setDuration(450)
+                    .setInterpolator(new android.view.animation.OvershootInterpolator(2.5f)).start();
+        }
         card.setOnClickListener(v -> {
             Feedback.get(this).tap();
             Intent i = new Intent(this, GameActivity.class);

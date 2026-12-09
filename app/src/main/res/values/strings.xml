@@ -114,6 +114,7 @@
     <string name="spin_free_btn">Spin free</string>
     <string name="spin_ad_btn">Spin again · watch ad (%1$d left)</string>
     <string name="spin_prompt">Spin the wheel for coins</string>
+    <string name="spin_jackpot">Jackpot! You won %1$d coins!</string>
     <string name="spin_won">You won %1$d coins!</string>
     <string name="ach_title">Achievements</string>
     <string name="ach_progress">%1$d / %2$d</string>

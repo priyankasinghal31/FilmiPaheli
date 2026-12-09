@@ -104,6 +104,7 @@
     <string name="spin_free_btn">मुफ़्त घुमाएँ</string>
     <string name="spin_ad_btn">फिर घुमाएँ · विज्ञापन देखें (%1$d बचे)</string>
     <string name="spin_prompt">सिक्के पाने के लिए चक्र घुमाएँ</string>
+    <string name="spin_jackpot">जैकपॉट! आपने %1$d सिक्के जीते!</string>
     <string name="spin_won">आपने %1$d सिक्के जीते!</string>
     <string name="ach_title">उपलब्धियाँ</string>
     <string name="ach_progress">%1$d / %2$d</string>
