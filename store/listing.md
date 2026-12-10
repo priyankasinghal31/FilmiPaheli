@@ -6,12 +6,12 @@ Copy each part into Play Console: Grow, Store presence, Main store listing.
 Filmi Paheli: Bollywood Quiz
 
 ## Short description (max 80 characters)
-Guess Bollywood films from emoji and clues. 500+ films, daily puzzle, Hindi too.
+Filmi Paheli: guess Bollywood films from emoji clues. 500+ films, Hindi too.
 
 ## Full description (English, max 4000 characters)
-Love Bollywood? Prove it.
+Filmi Paheli is the Bollywood quiz for true film lovers. Guess the movie from emoji clues across 500+ films, with a new daily puzzle and clues in English or Hindi. Free to play, with no sign-up needed.
 
-Filmi Paheli is a guess-the-film puzzle for people who know their cinema. Every puzzle gives you emojis and a clue. Tap the letters to fill in the blanks and name the film before you run out of hearts.
+Every puzzle gives you emojis and a clue. Tap the letters to fill in the blanks and name the film before you run out of hearts.
 
 WHAT YOU GET
 • 500+ Bollywood films, from black and white classics to the latest hits
@@ -40,12 +40,12 @@ Filmi Paheli is an independent fan quiz game. It is not affiliated with or endor
 फ़िल्मी पहेली: बॉलीवुड क्विज़
 
 ### Short description
-इमोजी और सुराग से बॉलीवुड फ़िल्में पहचानें। 500+ फ़िल्में, रोज़ नई पहेली।
+फ़िल्मी पहेली: इमोजी सुराग से बॉलीवुड फ़िल्में पहचानें। 500+ फ़िल्में।
 
 ### Full description
-बॉलीवुड के दीवाने हैं? तो साबित कीजिए।
+फ़िल्मी पहेली बॉलीवुड के सच्चे दीवानों का क्विज़ है। 500+ फ़िल्मों में इमोजी सुराग से फ़िल्म पहचानिए, रोज़ नई पहेली के साथ, हिंदी या अंग्रेज़ी सुरागों में। बिल्कुल फ़्री, साइन-अप की ज़रूरत नहीं।
 
-फ़िल्मी पहेली उन लोगों के लिए फ़िल्म पहचानने वाला खेल है जो सिनेमा को जानते हैं। हर पहेली में इमोजी और एक सुराग मिलता है। अक्षर चुनकर खाली जगह भरिए और दिल ख़त्म होने से पहले फ़िल्म का नाम बताइए।
+हर पहेली में इमोजी और एक सुराग मिलता है। अक्षर चुनकर खाली जगह भरिए और दिल ख़त्म होने से पहले फ़िल्म का नाम बताइए।
 
 क्या-क्या मिलेगा
 • 500 से ज़्यादा बॉलीवुड फ़िल्में, ब्लैक एंड व्हाइट क्लासिक्स से लेकर नई हिट्स तक
