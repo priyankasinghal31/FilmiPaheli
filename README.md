@@ -5,8 +5,8 @@ A Bollywood guess-the-film puzzle game for Android, written in Java. Each puzzle
 ## Features
 
 - Emoji and text clues on a movie-ticket card
-- 500+ Bollywood films in 15 packs: Black & White Classics, 70s & 80s, 90s, 2000s, 2010s, Latest Hits, star packs (Shah Rukh, Aamir, Salman, Amitabh, Akshay), Leading Ladies and an Emoji Round
-- Dialogues and Directors packs unlock with 300 coins
+- 570+ Bollywood films in 37 packs, grouped by era, theme, star, special and festival: Comedy, Romance, Horror & Thrillers, Sequels, Biopics & Sports, Patriotic & War, 16 star packs, Emoji, Dialogues, Songs, Directors, Villains & Characters, Diwali, Holi, Weddings and Valentine's. A film in several ordinary packs counts as solved in all of them.
+- Dialogues, Directors, Songs, Villains and Horror packs unlock with 300 coins
 - Daily puzzle with a +50 coin bonus, and a seven day streak
 - Coins, stars (1 to 3 by hearts left) and saved progress
 - Hindi or English app language, with Hindi clues for every film (answers are typed in English letters)
@@ -55,7 +55,9 @@ Answers use capital letters A to Z and single spaces only (write "PK", "MUGHAL E
 python3 tools/build_puzzles.py
 ```
 
-Pack ids must match a `Pack` in `Pack.java`. Add a new `Pack` there to add a new pack.
+A line with only two fields, `pack|ANSWER`, reuses a film that is already defined, with its emoji, clue and Hindi clue, so one film can sit in several packs.
+
+Packs are listed in `app/src/main/assets/packs.json` (id, section, English and Hindi name, glyph, colour 1 to 12, coin cost, and `variant`). Packs marked `variant` ask about films a different way (dialogues, songs, directors, villains, Holi songs), so their progress is separate. A new pack is just a new entry in `packs.json` plus films with that pack id. The game also downloads `packs.json`, so new packs appear without an app update.
 
 ## Publish to Google Play
 

@@ -6,16 +6,16 @@ Copy each part into Play Console: Grow, Store presence, Main store listing.
 Filmi Paheli: Bollywood Quiz
 
 ## Short description (max 80 characters)
-Filmi Paheli: guess Bollywood films from emoji clues. 500+ films, Hindi too.
+Filmi Paheli: guess Bollywood films from emoji clues. 570+ films, Hindi too.
 
 ## Full description (English, max 4000 characters)
-Filmi Paheli is the Bollywood quiz for true film lovers. Guess the movie from emoji clues across 500+ films, with a new daily puzzle and clues in English or Hindi. Free to play, with no sign-up needed.
+Filmi Paheli is the Bollywood quiz for true film lovers. Guess the movie from emoji clues across 570+ films, with a new daily puzzle and clues in English or Hindi. Free to play, with no sign-up needed.
 
 Every puzzle gives you emojis and a clue. Tap the letters to fill in the blanks and name the film before you run out of hearts.
 
 WHAT YOU GET
-• 500+ Bollywood films, from black and white classics to the latest hits
-• 15 packs: Classics, 70s and 80s, 90s, 2000s, 2010s, Latest Hits, Shah Rukh Khan, Aamir Khan, Salman Khan, Amitabh Bachchan, Akshay Kumar, Leading Ladies, Emoji Round, and the Dialogues and Directors packs that you unlock with coins
+• 570+ Bollywood films, from black and white classics to the latest hits
+• 35+ packs: classics, every decade, comedy, romance, horror, biopics, patriotic films, sequels, star packs (Shah Rukh, Aamir, Salman, Amitabh, Akshay, Govinda, Hrithik, Ranveer, Ranbir, Deepika, Madhuri, Sridevi, Sanjay Dutt, Dharmendra, Rajesh Khanna and more), emoji round, songs, dialogues, directors, villains, and festival packs. Some packs unlock with coins
 • Clues in English or Hindi. Switch any time in Settings
 • A new daily puzzle, with a streak to keep alive
 • Spin the wheel every day for free coins
@@ -40,16 +40,16 @@ Filmi Paheli is an independent fan quiz game. It is not affiliated with or endor
 फ़िल्मी पहेली: बॉलीवुड क्विज़
 
 ### Short description
-फ़िल्मी पहेली: इमोजी सुराग से बॉलीवुड फ़िल्में पहचानें। 500+ फ़िल्में।
+फ़िल्मी पहेली: इमोजी सुराग से बॉलीवुड फ़िल्में पहचानें। 570+ फ़िल्में।
 
 ### Full description
-फ़िल्मी पहेली बॉलीवुड के सच्चे दीवानों का क्विज़ है। 500+ फ़िल्मों में इमोजी सुराग से फ़िल्म पहचानिए, रोज़ नई पहेली के साथ, हिंदी या अंग्रेज़ी सुरागों में। बिल्कुल फ़्री, साइन-अप की ज़रूरत नहीं।
+फ़िल्मी पहेली बॉलीवुड के सच्चे दीवानों का क्विज़ है। 570+ फ़िल्मों में इमोजी सुराग से फ़िल्म पहचानिए, रोज़ नई पहेली के साथ, हिंदी या अंग्रेज़ी सुरागों में। बिल्कुल फ़्री, साइन-अप की ज़रूरत नहीं।
 
 हर पहेली में इमोजी और एक सुराग मिलता है। अक्षर चुनकर खाली जगह भरिए और दिल ख़त्म होने से पहले फ़िल्म का नाम बताइए।
 
 क्या-क्या मिलेगा
-• 500 से ज़्यादा बॉलीवुड फ़िल्में, ब्लैक एंड व्हाइट क्लासिक्स से लेकर नई हिट्स तक
-• 15 पैक: क्लासिक्स, 70 और 80 का दशक, 90 के हिट्स, 2000 और 2010 का दशक, नई हिट्स, शाहरुख़ ख़ान, आमिर ख़ान, सलमान ख़ान, अमिताभ बच्चन, अक्षय कुमार, नायिकाएँ, इमोजी राउंड, और सिक्कों से खुलने वाले संवाद व निर्देशक पैक
+• 570 से ज़्यादा बॉलीवुड फ़िल्में, ब्लैक एंड व्हाइट क्लासिक्स से लेकर नई हिट्स तक
+• 35 से ज़्यादा पैक: क्लासिक्स, हर दशक, कॉमेडी, रोमांस, डर, बायोपिक, देशभक्ति, सीक्वल, सितारों के पैक, इमोजी राउंड, गाने, संवाद, निर्देशक, खलनायक और त्योहारों के पैक। कुछ पैक सिक्कों से खुलते हैं
 • सुराग हिंदी या अंग्रेज़ी में। सेटिंग्स में कभी भी बदलें
 • रोज़ नई पहेली और बनाए रखने के लिए लगातार जीत की लड़ी
 • रोज़ मुफ़्त सिक्कों के लिए चक्र घुमाएँ

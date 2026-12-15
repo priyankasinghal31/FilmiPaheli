@@ -18,6 +18,11 @@
         <item>सो</item><item>मं</item><item>बु</item><item>गु</item><item>शु</item><item>श</item><item>र</item>
     </string-array>
     <string name="streak_title_placeholder">आपकी लगातार जीत</string>
+    <string name="sec_eras">दशक के अनुसार</string>
+    <string name="sec_themes">विषय के अनुसार</string>
+    <string name="sec_stars">सितारों के अनुसार</string>
+    <string name="sec_special">ख़ास</string>
+    <string name="sec_festival">त्योहार</string>
     <string name="packs_title">फ़िल्म पैक</string>
     <string name="pack_new">नया · %1$d फ़िल्में</string>
     <string name="pack_progress">%1$d / %2$d हल किए</string>

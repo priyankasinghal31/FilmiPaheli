@@ -32,23 +32,23 @@ public final class Achievements {
 
     public static final List<Item> ALL = Arrays.asList(
             new Item("first_film", R.string.ach_first_film_t, R.string.ach_first_film_d, 20,
-                    (p, r) -> p.solvedTotal() >= 1),
+                    (p, r) -> r.solvedFilmCount(p) >= 1),
             new Item("films_10", R.string.ach_films_10_t, R.string.ach_films_10_d, 50,
-                    (p, r) -> p.solvedTotal() >= 10),
+                    (p, r) -> r.solvedFilmCount(p) >= 10),
             new Item("films_50", R.string.ach_films_50_t, R.string.ach_films_50_d, 150,
-                    (p, r) -> p.solvedTotal() >= 50),
+                    (p, r) -> r.solvedFilmCount(p) >= 50),
             new Item("films_100", R.string.ach_films_100_t, R.string.ach_films_100_d, 300,
-                    (p, r) -> p.solvedTotal() >= 100),
+                    (p, r) -> r.solvedFilmCount(p) >= 100),
             new Item("films_250", R.string.ach_films_250_t, R.string.ach_films_250_d, 600,
-                    (p, r) -> p.solvedTotal() >= 250),
+                    (p, r) -> r.solvedFilmCount(p) >= 250),
             new Item("films_500", R.string.ach_films_500_t, R.string.ach_films_500_d, 1000,
-                    (p, r) -> p.solvedTotal() >= 500),
+                    (p, r) -> r.solvedFilmCount(p) >= 500),
             new Item("pack_done", R.string.ach_pack_done_t, R.string.ach_pack_done_d, 100,
                     (p, r) -> {
-                        for (Pack pack : Pack.ALL) {
+                        for (Pack pack : r.packs()) {
                             if (!p.isUnlocked(pack)) continue;
                             List<Puzzle> list = r.inPack(pack.id);
-                            if (!list.isEmpty() && p.solvedCount(list) == list.size()) return true;
+                            if (!list.isEmpty() && r.solvedCount(p, list) == list.size()) return true;
                         }
                         return false;
                     }),

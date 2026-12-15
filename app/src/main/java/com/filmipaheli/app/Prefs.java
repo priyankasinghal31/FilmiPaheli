@@ -67,7 +67,8 @@ public final class Prefs {
     }
 
     public boolean isSolved(String puzzleId) {
-        return set("solved").contains(puzzleId);
+        // Read only, so no copy of the set is needed.
+        return sp.getStringSet("solved", java.util.Collections.<String>emptySet()).contains(puzzleId);
     }
 
     public int solvedCount(Iterable<Puzzle> puzzles) {
@@ -346,9 +347,8 @@ public final class Prefs {
     }
 
     // ---- rating prompt: asked at 5, 25 and 75 solved films, never again after "Rate now" ----
-    public boolean shouldAskRating() {
+    public boolean shouldAskRating(int solved) {
         if (sp.getBoolean("rateDone", false)) return false;
-        int solved = solvedTotal();
         int lastMark = sp.getInt("rateMark", 0);
         for (int mark : new int[]{5, 25, 75}) {
             if (mark > lastMark && solved >= mark) {

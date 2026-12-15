@@ -1,0 +1,125 @@
+# ===== SPECIAL AND FESTIVAL PACKS =====
+# ---- songs: guess the film from a famous song (variant pack) ----
+songs|DIL SE|🎵🚂⛰️|"Chaiyya Chaiyya", sung on top of a moving train.|Song|1998
+songs|SHOLAY|🎵🏍️👬|"Yeh Dosti Hum Nahin Todenge", sung by two friends on a motorbike.|Song|1975
+songs|DILWALE DULHANIA LE JAYENGE|🎵🌼🌾|"Tujhe Dekha To Yeh Jaana Sanam", sung in a field of yellow flowers.|Song|1995
+songs|KUCH KUCH HOTA HAI|🎵🏀🎓|"Yeh Ladka Hai Allah, Yeh Ladki Hai Deewani."|Song|1998
+songs|OM SHANTI OM|🎵🌟🎬|"Deewangi Deewangi", with dozens of stars in a cameo.|Song|2007
+songs|KABHI KHUSHI KABHIE GHAM|🎵🇮🇳🎶|"Suraj Hua Maddham", a love song that travels from London to India.|Song|2001
+songs|MUGHAL E AZAM|🎵🪞💃|"Pyar Kiya To Darna Kya", sung in a hall of mirrors.|Song|1960
+songs|MOTHER INDIA|🎵🌾🎨|"Holi Aayi Re Kanhai", a famous Holi song from the 1950s.|Song|1957
+songs|ANAND|🎵🎈😊|"Zindagi Kaisi Hai Paheli", sung by Manna Dey.|Song|1971
+songs|PAKEEZAH|🎵💃🕌|"Chalte Chalte Yunhi Koi Mil Gaya Tha."|Song|1972
+songs|LAGAAN|🎵☀️🏏|"Radha Kaise Na Jale", a song of jealousy in a village.|Song|2001
+songs|DANGAL|🎵🤼‍♀️👨‍👧|"Haanikaarak Bapu", a daughter's complaint against her father.|Song|2016
+songs|KAL HO NAA HO|🎵🗽🎉|"It's the Time to Disco."|Song|2003
+songs|ROCKSTAR|🎵🎸🔥|"Sadda Haq", a song about fighting for your own space.|Song|2011
+songs|JAB WE MET|🎵🚂💃|"Ye Ishq Haaye", a love song from a journey.|Song|2007
+songs|YEH JAWAANI HAI DEEWANI|🎵🏔️🚂|"Badtameez Dil", a party song on a trek.|Song|2013
+songs|DABANGG|🎵👮💃|"Munni Badnaam Hui", a famous item number.|Song|2010
+songs|THREE IDIOTS|🎵🎓✨|"Aal Izz Well", a song about hope.|Song|2009
+songs|TEZAAB|🎵💃🕺|"Ek Do Teen", the song that made Madhuri Dixit a star.|Song|1988
+songs|RANGEELA|🎵🎨🌆|"Tanha Tanha", a song for a girl with big dreams.|Song|1995
+songs|KHALNAYAK|🎵👗🔫|"Choli Ke Peeche Kya Hai", a hit song that sparked a big debate.|Song|1993
+songs|MR INDIA|🎵⌚👗|"Hawa Hawai", sung by Sridevi.|Song|1987
+songs|SILSILA|🎵🌷🏔️|"Dekha Ek Khwaab", a love song set among tulips.|Song|1981
+songs|QAYAMAT SE QAYAMAT TAK|🎵🏔️💔|"Papa Kehte Hain Bada Naam Karega."|Song|1988
+songs|HUM AAPKE HAIN KAUN|🎵💍👨‍👩‍👧‍👦|"Didi Tera Devar Deewana", a wedding song.|Song|1994
+songs|AASHIQUI|🎵💔🎤|"Dheere Dheere Se Meri Zindagi Mein Aana."|Song|1990
+songs|AASHIQUI TWO|🎵🌧️💔|"Tum Hi Ho", the sad love song of a generation.|Song|2013
+songs|BAJIRAO MASTANI|🎵💃🏰|"Deewani Mastani", a grand dance number.|Song|2015
+songs|CHENNAI EXPRESS|🎵🚂💃|"Lungi Dance", a very loud and fun dance number.|Song|2013
+songs|DIL CHAHTA HAI|🎵🚗🌴|"Koi Kahe Kehta Rahe", a song about living your own way.|Song|2001
+# ---- villains and characters: guess the film from a famous character (variant pack) ----
+villains|SHOLAY|🔫🏜️|He is the most feared dacoit of Ramgarh, and his name is Gabbar Singh.|Villain|1975
+villains|MR INDIA|🧛‍♂️⌚|The villain Mogambo rules from a secret base. Which film is he in?|Villain|1987
+villains|AGNEEPATH|🔥💀|Kancha Cheena rules an island. Danny Denzongpa plays this villain.|Villain|1990
+villains|KARMA|🧪💉|Dr. Dang leads a gang of terrorists. Anupam Kher plays him.|Villain|1986
+villains|KALICHARAN|🕶️🔥|"Sara shehar mujhe Lion ke naam se jaanta hai." Ajit plays this villain.|Villain|1976
+villains|DARR|😨📞|Rahul stalks Kiran and stammers her name. Shah Rukh Khan plays him.|Villain|1993
+villains|KHALNAYAK|🔫👨‍🦱|Ballu is known as the villain. Sanjay Dutt plays this role.|Character|1993
+villains|DON|🎲🕶️|Don, the most wanted man in many countries, has a lookalike. Which film?|Character|1978
+villains|BAAZIGAR|🏢😈|Ajay Sharma has a secret plan for revenge. Shah Rukh Khan plays him.|Character|1993
+villains|ZANJEER|⛓️🕶️|Inspector Vijay Khanna, an angry young cop. Amitabh Bachchan plays him.|Character|1973
+villains|DEEWAAR|🧱🏙️|Vijay and Ravi, two brothers on opposite sides of the law.|Character|1975
+villains|ANDAZ APNA APNA|🤹💰|Crime Master Gogo and his famous laugh.|Character|1994
+villains|HERA PHERI|🧓📞|Baburao Ganpatrao Apte, a landlord who loses his glasses and his mind. Paresh Rawal plays him.|Character|2000
+villains|MUNNA BHAI MBBS|🩺🤗|Munna Bhai and his sidekick Circuit.|Character|2003
+villains|THREE IDIOTS|🎓🛵|Rancho, Farhan and Raju, three friends at an engineering college.|Character|2009
+villains|DEVDAS|🍷💔|Devdas, Paro and Chandramukhi. A tragic love triangle.|Character|2002
+villains|DABANGG|👮🕶️|Chulbul Pandey, a cop who is part hero, part rogue.|Character|2010
+villains|RAEES|🍺🚛|Raees Alam, a smuggler with the line "Baniye ka dimaag, miyabhai ki daring."|Character|2017
+villains|GHAJINI|🔪🧠|Sanjay Singhania hunts the man who killed his love and tattoos clues on his body.|Character|2008
+villains|KOI MIL GAYA|👽🧒|Jadoo, a friendly alien who bonds with a boy named Rohit.|Character|2003
+villains|KRRISH|🦸‍♂️🕶️|A young man called Krishna becomes a masked hero.|Character|2006
+villains|SINGHAM|🦁👮|Bajirao Singham is an honest cop in Goa who fights Jaykant Shikre.|Character|2011
+villains|BADLAPUR|🚗🔪|Raghu waits fifteen years for revenge. Varun Dhawan plays him.|Character|2015
+villains|KAHAANI|🤰🚇|Vidya Bagchi searches Kolkata for her missing husband.|Character|2012
+villains|PK|👽📻|PK, an alien who asks everyone about a missing remote.|Character|2014
+# ---- Holi songs (variant pack) ----
+holi|SILSILA|🎵🎨🌷|"Rang Barse Bheege Chunar Wali", sung by Amitabh Bachchan.|Song|1981
+holi|YEH JAWAANI HAI DEEWANI|🎵🎨🏔️|"Balam Pichkari", a big Holi party song.|Song|2013
+holi|SHOLAY|🎵🎨🏜️|"Holi Ke Din Dil Khil Jaate Hain", a village Holi scene.|Song|1975
+holi|KATI PATANG|🎵🎨🪁|"Aaj Na Chhodenge Bas Humjoli", a Holi duet.|Song|1971
+holi|MOTHER INDIA|🎵🎨🌾|"Holi Aayi Re Kanhai", a village Holi song.|Song|1957
+holi|BAGHBAAN|🎵🎨👴|"Holi Khele Raghuveera Avadh Mein", with Amitabh Bachchan and Hema Malini.|Song|2003
+holi|WAQT|🎵🎨🕶️|"Do Me a Favour, Let's Play Holi."|Song|2005
+holi|DARR|🎵🎨😨|"Ang Se Ang Lagana", a Holi song in a film about an obsessed lover.|Song|1993
+holi|MANGAL PANDEY|🎵🎨🔥|"Holi Re Holi", a colourful song in a 1857 story.|Song|2005
+# ---- Diwali family films ----
+diwali|HUM AAPKE HAIN KAUN
+diwali|HUM SAATH SAATH HAIN
+diwali|KABHI KHUSHI KABHIE GHAM
+diwali|BAGHBAAN
+diwali|VIVAH
+diwali|PREM RATAN DHAN PAYO
+diwali|MOHABBATEIN
+diwali|DILWALE DULHANIA LE JAYENGE
+diwali|BADHAAI HO
+diwali|PIKU
+diwali|KAPOOR AND SONS
+diwali|DIL TO PAGAL HAI
+diwali|MAINE PYAR KIYA
+diwali|KUCH KUCH HOTA HAI
+diwali|ROCKY AUR RANI KI PREM KAHANI
+diwali|JUGJUGG JEEYO
+diwali|HAPPY NEW YEAR
+# ---- Wedding films ----
+wedding|HUM AAPKE HAIN KAUN
+wedding|DILWALE DULHANIA LE JAYENGE
+wedding|KABHI KHUSHI KABHIE GHAM
+wedding|VIVAH
+wedding|VEERE DI WEDDING
+wedding|BAND BAAJA BARAAT
+wedding|SHUBH MANGAL SAVDHAN
+wedding|SHUBH MANGAL ZYADA SAAVDHAN
+wedding|BADRINATH KI DULHANIA
+wedding|HUMPTY SHARMA KI DULHANIA
+wedding|TANU WEDS MANU
+wedding|DUM LAGA KE HAISHA
+wedding|RAB NE BANA DI JODI
+wedding|JUGJUGG JEEYO
+wedding|ROCKY AUR RANI KI PREM KAHANI
+wedding|MONSOON WEDDING|🌧️💍🌼|A big Punjabi family prepares for a wedding in Delhi during the rains. Naseeruddin Shah and Shefali Shah.|Mira Nair|2001
+# ---- Valentine's romance ----
+valentine|QAYAMAT SE QAYAMAT TAK
+valentine|MAINE PYAR KIYA
+valentine|DILWALE DULHANIA LE JAYENGE
+valentine|DIL TO PAGAL HAI
+valentine|KUCH KUCH HOTA HAI
+valentine|VEER ZAARA
+valentine|JAB WE MET
+valentine|TAMASHA
+valentine|AASHIQUI
+valentine|AASHIQUI TWO
+valentine|SANAM TERI KASAM
+valentine|LAILA MAJNU
+valentine|KAL HO NAA HO
+valentine|YEH JAWAANI HAI DEEWANI
+valentine|ROCKSTAR
+valentine|BARFI
+valentine|HUMPTY SHARMA KI DULHANIA
+valentine|SALAAM NAMASTE
+valentine|LOVE AAJ KAL
+valentine|TWO STATES
+valentine|HALF GIRLFRIEND

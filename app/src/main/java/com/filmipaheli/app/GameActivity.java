@@ -77,7 +77,7 @@ public class GameActivity extends AppCompatActivity {
         keyboard = findViewById(R.id.keyboard);
         coinText = findViewById(R.id.coinText);
 
-        ((TextView) findViewById(R.id.packTitle)).setText(daily ? getString(R.string.daily_puzzle) : getString(Pack.byId(puzzle.pack).nameRes));
+        ((TextView) findViewById(R.id.packTitle)).setText(daily ? getString(R.string.daily_puzzle) : Pack.byId(this, puzzle.pack).name(this));
         List<Puzzle> inPack = repo.inPack(puzzle.pack);
         int index = 0;
         for (int i = 0; i < inPack.size(); i++) if (inPack.get(i).id.equals(puzzle.id)) index = i;
@@ -239,7 +239,7 @@ public class GameActivity extends AppCompatActivity {
         // Stars follow the hearts left. Needing an ad for another chance leaves one heart at most.
         int stars = lives >= 3 ? 3 : lives == 2 ? 2 : 1;
         int gain = 0;
-        if (!prefs.isSolved(puzzle.id)) gain += 10 * stars;
+        if (!repo.isSolved(prefs, puzzle)) gain += 10 * stars;
         if (stars == 3) prefs.addStat("three");
         if (daily) prefs.markDailyPlayed();
         if (daily && !prefs.dailyDone()) {

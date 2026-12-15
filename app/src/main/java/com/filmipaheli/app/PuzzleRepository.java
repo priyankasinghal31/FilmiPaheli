@@ -16,6 +16,9 @@ public final class PuzzleRepository {
 
     private static PuzzleRepository instance;
     private final List<Puzzle> all = new ArrayList<>();
+    private final List<Pack> packs;
+    private final java.util.Set<String> variantPacks = new java.util.HashSet<>();
+    private final java.util.Map<String, List<Puzzle>> byAnswer = new java.util.HashMap<>();
 
     public static synchronized PuzzleRepository get(Context ctx) {
         if (instance == null) instance = new PuzzleRepository(ctx.getApplicationContext());
@@ -39,6 +42,50 @@ public final class PuzzleRepository {
             }
         }
         all.addAll(byId.values());
+
+        packs = Pack.all(ctx);
+        for (Pack p : packs) if (p.variant) variantPacks.add(p.id);
+        for (Puzzle p : all) {
+            List<Puzzle> same = byAnswer.get(p.answer);
+            if (same == null) {
+                same = new ArrayList<>();
+                byAnswer.put(p.answer, same);
+            }
+            same.add(p);
+        }
+    }
+
+    public List<Pack> packs() {
+        return packs;
+    }
+
+    /**
+     * True if the player has solved this puzzle. A film that appears in several ordinary packs
+     * counts as solved in all of them. Packs that ask in a different way (songs, dialogues...) keep their own progress.
+     */
+    public boolean isSolved(Prefs prefs, Puzzle puzzle) {
+        if (prefs.isSolved(puzzle.id)) return true;
+        if (variantPacks.contains(puzzle.pack)) return false;
+        List<Puzzle> same = byAnswer.get(puzzle.answer);
+        if (same != null) {
+            for (Puzzle q : same) {
+                if (!q.id.equals(puzzle.id) && !variantPacks.contains(q.pack) && prefs.isSolved(q.id)) return true;
+            }
+        }
+        return false;
+    }
+
+    public int solvedCount(Prefs prefs, List<Puzzle> list) {
+        int n = 0;
+        for (Puzzle p : list) if (isSolved(prefs, p)) n++;
+        return n;
+    }
+
+    /** Number of different films the player has solved, counting each film once. */
+    public int solvedFilmCount(Prefs prefs) {
+        java.util.Set<String> films = new java.util.HashSet<>();
+        for (Puzzle p : all) if (prefs.isSolved(p.id)) films.add(p.answer);
+        return films.size();
     }
 
     private static byte[] readAll(InputStream in) throws java.io.IOException {
@@ -86,14 +133,14 @@ public final class PuzzleRepository {
     /** First puzzle in the pack that is not solved yet, or the first one if all are solved. */
     public Puzzle firstToPlay(String packId, Prefs prefs) {
         List<Puzzle> list = inPack(packId);
-        for (Puzzle p : list) if (!prefs.isSolved(p.id)) return p;
+        for (Puzzle p : list) if (!isSolved(prefs, p)) return p;
         return list.get(0);
     }
 
     /** The puzzle to show after 'current': next unsolved one, else the next one in order. */
     public Puzzle next(String packId, String currentId, Prefs prefs) {
         List<Puzzle> list = inPack(packId);
-        for (Puzzle p : list) if (!p.id.equals(currentId) && !prefs.isSolved(p.id)) return p;
+        for (Puzzle p : list) if (!p.id.equals(currentId) && !isSolved(prefs, p)) return p;
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i).id.equals(currentId)) return list.get((i + 1) % list.size());
         }

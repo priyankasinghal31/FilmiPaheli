@@ -62,7 +62,7 @@ public class ResultActivity extends AppCompatActivity {
         CloudSave.sync(this, null);
 
         // Happy moment, so ask for a rating (at 5, 25 and 75 solved films).
-        if (stars >= 2 && prefs.shouldAskRating()) {
+        if (stars >= 2 && prefs.shouldAskRating(repo.solvedFilmCount(prefs))) {
             new Handler(Looper.getMainLooper()).postDelayed(this::askForRating, 1600);
         }
 
@@ -124,7 +124,7 @@ public class ResultActivity extends AppCompatActivity {
         String link = "https://play.google.com/store/apps/details?id=" + getPackageName();
         String text = daily
                 ? getString(R.string.share_daily, h, link)
-                : getString(R.string.share_pack, getString(Pack.byId(packId).nameRes), h, link);
+                : getString(R.string.share_pack, Pack.byId(this, packId).name(this), h, link);
         Intent send = new Intent(Intent.ACTION_SEND);
         send.setType("text/plain");
         send.putExtra(Intent.EXTRA_TEXT, text);

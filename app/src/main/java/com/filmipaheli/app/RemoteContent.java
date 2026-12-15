@@ -27,6 +27,10 @@ public final class RemoteContent {
     private RemoteContent() {
     }
 
+    static File packsFile(Context ctx) {
+        return new File(ctx.getFilesDir(), "packs_remote.json");
+    }
+
     static File file(Context ctx) {
         return new File(ctx.getFilesDir(), "puzzles_remote.json");
     }
@@ -47,6 +51,15 @@ public final class RemoteContent {
                         out.write(json.getBytes("UTF-8"));
                     }
                     if (!tmp.renameTo(file(app))) tmp.delete();
+                }
+                // The pack list, so new packs can appear without an app update.
+                String packs = download(BuildConfig.PACKS_URL);
+                if (packs != null && validPacks(packs)) {
+                    File tmp = new File(app.getFilesDir(), "packs_remote.tmp");
+                    try (FileOutputStream out = new FileOutputStream(tmp)) {
+                        out.write(packs.getBytes("UTF-8"));
+                    }
+                    if (!tmp.renameTo(packsFile(app))) tmp.delete();
                 }
             } catch (Exception ignored) {
                 // Offline or bad link. Try again later.
@@ -70,6 +83,22 @@ public final class RemoteContent {
             return out.toString("UTF-8");
         } finally {
             c.disconnect();
+        }
+    }
+
+    /** Only accepts a pack list that is shaped like packs.json. */
+    private static boolean validPacks(String json) {
+        try {
+            JSONArray arr = new JSONArray(json);
+            if (arr.length() == 0) return false;
+            for (int i = 0; i < arr.length(); i++) {
+                JSONObject o = arr.getJSONObject(i);
+                if (o.optString("id", "").isEmpty() || o.optString("en", "").isEmpty()) return false;
+                if (o.optInt("cost", 0) < 0) return false;
+            }
+            return true;
+        } catch (Exception e) {
+            return false;
         }
     }
 

@@ -1,0 +1,372 @@
+[
+ {
+  "id": "classics",
+  "section": "eras",
+  "en": "Black & White Classics",
+  "hi": "ब्लैक एंड व्हाइट क्लासिक्स",
+  "glyph": "क्लासिक",
+  "bg": 4,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "retro",
+  "section": "eras",
+  "en": "70s & 80s",
+  "hi": "70 और 80 का दशक",
+  "glyph": "७०",
+  "bg": 1,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "90s",
+  "section": "eras",
+  "en": "90s Hits",
+  "hi": "90 के हिट्स",
+  "glyph": "९०",
+  "bg": 2,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "2000s",
+  "section": "eras",
+  "en": "2000s",
+  "hi": "2000 का दशक",
+  "glyph": "२०००",
+  "bg": 3,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "2010s",
+  "section": "eras",
+  "en": "2010s",
+  "hi": "2010 का दशक",
+  "glyph": "२०१०",
+  "bg": 4,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "new",
+  "section": "eras",
+  "en": "Latest Hits",
+  "hi": "नई हिट्स",
+  "glyph": "नई",
+  "bg": 1,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "comedy",
+  "section": "themes",
+  "en": "Comedy",
+  "hi": "कॉमेडी",
+  "glyph": "हँसी",
+  "bg": 7,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "romance",
+  "section": "themes",
+  "en": "Romance",
+  "hi": "रोमांस",
+  "glyph": "प्यार",
+  "bg": 11,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "horror",
+  "section": "themes",
+  "en": "Horror & Thrillers",
+  "hi": "डर और थ्रिलर",
+  "glyph": "डर",
+  "bg": 10,
+  "cost": 300,
+  "variant": false
+ },
+ {
+  "id": "franchises",
+  "section": "themes",
+  "en": "Sequels & Franchises",
+  "hi": "सीक्वल और सीरीज़",
+  "glyph": "भाग २",
+  "bg": 8,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "biopics",
+  "section": "themes",
+  "en": "Biopics & Sports",
+  "hi": "बायोपिक और खेल",
+  "glyph": "खेल",
+  "bg": 12,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "patriotic",
+  "section": "themes",
+  "en": "Patriotic & War",
+  "hi": "देशभक्ति और जंग",
+  "glyph": "भारत",
+  "bg": 9,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "srk",
+  "section": "stars",
+  "en": "Shah Rukh Khan",
+  "hi": "शाहरुख़ ख़ान",
+  "glyph": "SRK",
+  "bg": 2,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "aamir",
+  "section": "stars",
+  "en": "Aamir Khan",
+  "hi": "आमिर ख़ान",
+  "glyph": "आमिर",
+  "bg": 3,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "salman",
+  "section": "stars",
+  "en": "Salman Khan",
+  "hi": "सलमान ख़ान",
+  "glyph": "भाई",
+  "bg": 4,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "bigb",
+  "section": "stars",
+  "en": "Amitabh Bachchan",
+  "hi": "अमिताभ बच्चन",
+  "glyph": "बिग B",
+  "bg": 1,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "akshay",
+  "section": "stars",
+  "en": "Akshay Kumar",
+  "hi": "अक्षय कुमार",
+  "glyph": "खिलाड़ी",
+  "bg": 2,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "heroines",
+  "section": "stars",
+  "en": "Leading Ladies",
+  "hi": "नायिकाएँ",
+  "glyph": "नायिका",
+  "bg": 3,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "govinda",
+  "section": "stars",
+  "en": "Govinda",
+  "hi": "गोविंदा",
+  "glyph": "गोविंदा",
+  "bg": 7,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "hrithik",
+  "section": "stars",
+  "en": "Hrithik Roshan",
+  "hi": "ऋतिक रोशन",
+  "glyph": "ऋतिक",
+  "bg": 5,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "ranveer",
+  "section": "stars",
+  "en": "Ranveer Singh",
+  "hi": "रणवीर सिंह",
+  "glyph": "रणवीर",
+  "bg": 6,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "ranbir",
+  "section": "stars",
+  "en": "Ranbir Kapoor",
+  "hi": "रणबीर कपूर",
+  "glyph": "रणबीर",
+  "bg": 8,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "deepika",
+  "section": "stars",
+  "en": "Deepika Padukone",
+  "hi": "दीपिका पादुकोण",
+  "glyph": "दीपिका",
+  "bg": 11,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "madhuri",
+  "section": "stars",
+  "en": "Madhuri Dixit",
+  "hi": "माधुरी दीक्षित",
+  "glyph": "माधुरी",
+  "bg": 9,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "sridevi",
+  "section": "stars",
+  "en": "Sridevi",
+  "hi": "श्रीदेवी",
+  "glyph": "श्री",
+  "bg": 10,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "sanjay",
+  "section": "stars",
+  "en": "Sanjay Dutt",
+  "hi": "संजय दत्त",
+  "glyph": "बाबा",
+  "bg": 12,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "dharmendra",
+  "section": "stars",
+  "en": "Dharmendra",
+  "hi": "धर्मेंद्र",
+  "glyph": "धरम",
+  "bg": 2,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "rajesh",
+  "section": "stars",
+  "en": "Rajesh Khanna",
+  "hi": "राजेश खन्ना",
+  "glyph": "काका",
+  "bg": 3,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "emoji",
+  "section": "special",
+  "en": "Emoji Round",
+  "hi": "इमोजी राउंड",
+  "glyph": "🎬",
+  "bg": 4,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "dialogues",
+  "section": "special",
+  "en": "Dialogues",
+  "hi": "संवाद",
+  "glyph": "संवाद",
+  "bg": 5,
+  "cost": 300,
+  "variant": true
+ },
+ {
+  "id": "directors",
+  "section": "special",
+  "en": "Directors",
+  "hi": "निर्देशक",
+  "glyph": "निर्देशक",
+  "bg": 6,
+  "cost": 300,
+  "variant": true
+ },
+ {
+  "id": "songs",
+  "section": "special",
+  "en": "Guess from the Song",
+  "hi": "गाने से फ़िल्म",
+  "glyph": "गाने",
+  "bg": 7,
+  "cost": 300,
+  "variant": true
+ },
+ {
+  "id": "villains",
+  "section": "special",
+  "en": "Villains & Characters",
+  "hi": "खलनायक और किरदार",
+  "glyph": "खलनायक",
+  "bg": 10,
+  "cost": 300,
+  "variant": true
+ },
+ {
+  "id": "diwali",
+  "section": "festival",
+  "en": "Diwali Family Films",
+  "hi": "दिवाली की पारिवारिक फ़िल्में",
+  "glyph": "दिवाली",
+  "bg": 9,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "holi",
+  "section": "festival",
+  "en": "Holi Songs",
+  "hi": "होली के गाने",
+  "glyph": "होली",
+  "bg": 11,
+  "cost": 0,
+  "variant": true
+ },
+ {
+  "id": "wedding",
+  "section": "festival",
+  "en": "Wedding Films",
+  "hi": "शादी की फ़िल्में",
+  "glyph": "शादी",
+  "bg": 7,
+  "cost": 0,
+  "variant": false
+ },
+ {
+  "id": "valentine",
+  "section": "festival",
+  "en": "Valentine's Romance",
+  "hi": "वैलेंटाइन रोमांस",
+  "glyph": "इश्क़",
+  "bg": 11,
+  "cost": 0,
+  "variant": false
+ }
+]

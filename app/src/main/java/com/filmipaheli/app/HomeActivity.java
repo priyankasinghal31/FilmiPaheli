@@ -4,6 +4,7 @@ import android.Manifest;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.os.Build;
+import android.graphics.Typeface;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -177,24 +178,62 @@ public class HomeActivity extends AppCompatActivity {
         }
     }
 
-    /** Shows every pack, two per row. Built by hand so none can be cut off. */
+    /** Shows every pack under its section heading, two per row. Built by hand so none can be cut off. */
     private void buildPacks() {
         packList.removeAllViews();
-        List<Pack> all = Pack.ALL;
-        for (int i = 0; i < all.size(); i += 2) {
-            LinearLayout row = new LinearLayout(this);
-            row.setOrientation(LinearLayout.HORIZONTAL);
-            for (int j = i; j < i + 2; j++) {
-                LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, dp(124), 1f);
-                lp.setMargins(dp(6), dp(6), dp(6), dp(6));
-                if (j < all.size()) {
-                    row.addView(makePackCard(all.get(j), row), lp);
-                } else {
-                    row.addView(new View(this), lp); // keeps the last card the same width
-                }
+        java.util.LinkedHashMap<String, List<Pack>> groups = new java.util.LinkedHashMap<>();
+        for (Pack p : Pack.all(this)) {
+            List<Pack> g = groups.get(p.section);
+            if (g == null) {
+                g = new java.util.ArrayList<>();
+                groups.put(p.section, g);
             }
-            packList.addView(row, new LinearLayout.LayoutParams(
-                    LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+            g.add(p);
+        }
+        for (java.util.Map.Entry<String, List<Pack>> entry : groups.entrySet()) {
+            TextView head = new TextView(this);
+            head.setText(sectionTitle(entry.getKey()));
+            head.setTypeface(Typeface.SERIF, Typeface.BOLD);
+            head.setTextSize(17);
+            head.setTextColor(getColor(R.color.accent));
+            LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            hp.setMargins(dp(6), dp(18), dp(6), dp(2));
+            packList.addView(head, hp);
+
+            List<Pack> all = entry.getValue();
+            for (int i = 0; i < all.size(); i += 2) {
+                LinearLayout row = new LinearLayout(this);
+                row.setOrientation(LinearLayout.HORIZONTAL);
+                for (int j = i; j < i + 2; j++) {
+                    LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, dp(124), 1f);
+                    lp.setMargins(dp(6), dp(6), dp(6), dp(6));
+                    if (j < all.size()) {
+                        row.addView(makePackCard(all.get(j), row), lp);
+                    } else {
+                        row.addView(new View(this), lp); // keeps the last card the same width
+                    }
+                }
+                packList.addView(row, new LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+            }
+        }
+    }
+
+    private String sectionTitle(String section) {
+        switch (section) {
+            case "eras":
+                return getString(R.string.sec_eras);
+            case "themes":
+                return getString(R.string.sec_themes);
+            case "stars":
+                return getString(R.string.sec_stars);
+            case "special":
+                return getString(R.string.sec_special);
+            case "festival":
+                return getString(R.string.sec_festival);
+            default:
+                return section;
         }
     }
 
@@ -206,8 +245,8 @@ public class HomeActivity extends AppCompatActivity {
         ProgressBar bar = card.findViewById(R.id.packBar);
         View lock = card.findViewById(R.id.packLock);
 
-        card.setBackgroundResource(pack.background);
-        name.setText(pack.nameRes);
+        card.setBackgroundResource(pack.background());
+        name.setText(pack.name(this));
         glyph.setText(pack.glyph);
 
         if (!prefs.isUnlocked(pack)) {
@@ -221,7 +260,7 @@ public class HomeActivity extends AppCompatActivity {
                 if (prefs.unlock(pack)) {
                     justUnlocked = pack.id;
                     Feedback.get(this).win();
-                    Toast.makeText(this, getString(R.string.pack_unlocked_toast, getString(pack.nameRes)),
+                    Toast.makeText(this, getString(R.string.pack_unlocked_toast, pack.name(this)),
                             Toast.LENGTH_SHORT).show();
                     refresh();
                 } else {
@@ -233,7 +272,7 @@ public class HomeActivity extends AppCompatActivity {
         }
 
         List<Puzzle> list = repo.inPack(pack.id);
-        int solved = prefs.solvedCount(list);
+        int solved = repo.solvedCount(prefs, list);
         lock.setVisibility(View.GONE);
         bar.setVisibility(View.VISIBLE);
         bar.setMax(Math.max(1, list.size()));
