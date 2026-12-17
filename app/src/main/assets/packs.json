@@ -197,7 +197,8 @@
   "glyph": "ऋतिक",
   "bg": 5,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "ranveer",
@@ -207,7 +208,8 @@
   "glyph": "रणवीर",
   "bg": 6,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "ranbir",
@@ -217,7 +219,8 @@
   "glyph": "रणबीर",
   "bg": 8,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "deepika",
@@ -227,7 +230,8 @@
   "glyph": "दीपिका",
   "bg": 11,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "madhuri",
@@ -237,7 +241,8 @@
   "glyph": "माधुरी",
   "bg": 9,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "sridevi",
@@ -247,7 +252,8 @@
   "glyph": "श्री",
   "bg": 10,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "sanjay",
@@ -257,7 +263,8 @@
   "glyph": "बाबा",
   "bg": 12,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "dharmendra",
@@ -267,7 +274,8 @@
   "glyph": "धरम",
   "bg": 2,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "rajesh",
@@ -277,7 +285,8 @@
   "glyph": "काका",
   "bg": 3,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "emoji",
@@ -337,7 +346,8 @@
   "glyph": "दिवाली",
   "bg": 9,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "holi",
@@ -357,7 +367,8 @@
   "glyph": "शादी",
   "bg": 7,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  },
  {
   "id": "valentine",
@@ -367,6 +378,7 @@
   "glyph": "इश्क़",
   "bg": 11,
   "cost": 0,
-  "variant": false
+  "variant": false,
+  "reuse": true
  }
 ]

@@ -1,44 +1,5 @@
 # ===== THEME PACKS =====  (2 fields = reuse an existing film, 6 fields = new film)
 # ---- comedy ----
-comedy|MUNNA BHAI MBBS
-comedy|THREE IDIOTS
-comedy|HERA PHERI
-comedy|GOLMAAL
-comedy|CHUPKE CHUPKE
-comedy|ANDAZ APNA APNA
-comedy|WELCOME
-comedy|HOUSEFULL
-comedy|DHAMAAL
-comedy|PK
-comedy|BHOOL BHULAIYAA
-comedy|DULHE RAJA
-comedy|JAANE BHI DO YAARON
-comedy|CHASHME BADDOOR
-comedy|PADOSAN
-comedy|CHALTI KA NAAM GAADI
-comedy|NAMAK HALAAL
-comedy|JUDWAA
-comedy|BUNTY AUR BABLI
-comedy|HUNGAMA
-comedy|PHIR HERA PHERI
-comedy|NO ENTRY
-comedy|PARTNER
-comedy|ALL THE BEST
-comedy|BHAGAM BHAG
-comedy|KHOSLA KA GHOSLA
-comedy|OYE LUCKY LUCKY OYE
-comedy|LAGE RAHO MUNNA BHAI
-comedy|BADHAAI HO
-comedy|DREAM GIRL
-comedy|BALA
-comedy|FUKREY
-comedy|VICKY DONOR
-comedy|LUKA CHUPPI
-comedy|SONU KE TITU KI SWEETY
-comedy|GARAM MASALA
-comedy|KHATTA MEETHA
-comedy|BLUFFMASTER
-comedy|SINGH IS KINNG
 comedy|ANGOOR|👯‍♂️🔁🤪|Two pairs of identical twins get mixed up in a comedy of errors. Sanjeev Kumar and Deven Verma star.|Gulzar|1982
 comedy|BOL BACHCHAN|🗣️🤥👨‍👦|A small lie about a name grows bigger and bigger in a village. Ajay Devgn and Abhishek Bachchan star.|Rohit Shetty|2012
 comedy|JOLLY LLB|⚖️🚗🧑‍⚖️|A struggling lawyer takes on a rich man in a hit-and-run case. Arshad Warsi stars.|Subhash Kapoor|2013
@@ -55,44 +16,6 @@ comedy|SHUBH MANGAL ZYADA SAAVDHAN|💍🌈😄|A gay love story and a very unpr
 comedy|CHALO DILLI|🛫🚆😅|A journey from Mumbai to Delhi turns into a series of mishaps. Lara Dutta and Vinay Pathak.|Shashant Shah|2011
 comedy|PHAS GAYE RE OBAMA|💰📞🤝|An NRI hit by the 2008 recession comes home and gets kidnapped.|Subhash Kapoor|2010
 # ---- romance ----
-romance|DILWALE DULHANIA LE JAYENGE
-romance|KUCH KUCH HOTA HAI
-romance|QAYAMAT SE QAYAMAT TAK
-romance|MAINE PYAR KIYA
-romance|HUM AAPKE HAIN KAUN
-romance|JAB WE MET
-romance|YEH JAWAANI HAI DEEWANI
-romance|AASHIQUI
-romance|KAL HO NAA HO
-romance|VEER ZAARA
-romance|DIL TO PAGAL HAI
-romance|CHANDNI
-romance|LAMHE
-romance|BOBBY
-romance|SADMA
-romance|EK DUUJE KE LIYE
-romance|LOVE STORY
-romance|AMAR PREM
-romance|KABHI KABHIE
-romance|SILSILA
-romance|DEVDAS
-romance|JODHAA AKBAR
-romance|TAMASHA
-romance|ROCKSTAR
-romance|BARFI
-romance|KABIR SINGH
-romance|AE DIL HAI MUSHKIL
-romance|HASEE TOH PHASEE
-romance|HUMPTY SHARMA KI DULHANIA
-romance|RAANJHANAA
-romance|LOVE AAJ KAL
-romance|MOHABBATEIN
-romance|SAWARIYA
-romance|FANAA
-romance|HUM TUM
-romance|SALAAM NAMASTE
-romance|JAB TAK HAI JAAN
-romance|RAM LEELA
 romance|AASHIQUI TWO|🎤🥀💔|A rising singer and a self-destructive star in a musical love story. Aditya Roy Kapur and Shraddha Kapoor.|Mohit Suri|2013
 romance|TWO STATES|💍🏫👪|A Punjabi boy and a Tamil girl try to win over each other's families. Arjun Kapoor and Alia Bhatt.|Abhishek Varman|2014
 romance|HALF GIRLFRIEND|🏀💞🏫|A boy from Bihar falls for a rich girl from Delhi who plays basketball. Arjun Kapoor and Shraddha Kapoor.|Mohit Suri|2017
@@ -106,28 +29,6 @@ romance|MAIN PREM KI DIWANI HOON|🎶🔥👩|Hrithik Roshan, Kareena Kapoor and
 romance|HUM HAIN RAHI PYAR KE|🚗👶💞|Aamir Khan looks after three children and finds love with Juhi Chawla.|Mahesh Bhatt|1993
 romance|ANJAANA ANJAANI|🗽💔🎶|Two strangers meet on a bridge, planning to end their lives, and find each other. Ranbir Kapoor and Priyanka Chopra.|Siddharth Anand|2010
 # ---- horror and thrillers (locked) ----
-horror|RAAZ
-horror|BHOOT
-horror|MAHAL
-horror|WOH KAUN THI
-horror|MERA SAAYA
-horror|GUPT
-horror|DARR
-horror|BAAZIGAR
-horror|DUSHMAN
-horror|KAHAANI
-horror|A WEDNESDAY
-horror|DRISHYAM
-horror|ANDHADHUN
-horror|BADLAPUR
-horror|BADLA
-horror|TEESRI MANZIL
-horror|STREE
-horror|STREE TWO
-horror|TUMBBAD
-horror|MURDER
-horror|DRISHYAM TWO
-horror|KAHAANI TWO
 horror|EK VILLAIN|🔪😈🎶|A killer's story, a love story and a twist. Sidharth Malhotra, Shraddha Kapoor and Riteish Deshmukh.|Mohit Suri|2014
 horror|TALAASH|🚗🌊🕵️|A police officer investigates a car that drove into the sea. Aamir Khan, Rani Mukerji and Kareena Kapoor.|Reema Kagti|2012
 horror|PARI|👻🌲👩|A man finds a woman chained in a forest and a dark secret follows. Anushka Sharma stars.|Prosit Roy|2018
@@ -136,33 +37,6 @@ horror|PHOONK|🕯️🏠😱|A family is plagued by black magic in this horror 
 horror|KAUN|🌧️🏠🔪|One woman, one stranger at the door, one rainy night. Urmila Matondkar and Manoj Bajpayee.|Ram Gopal Varma|1999
 horror|BHOOT POLICE|👻🚔🌲|Two brothers who chase ghosts for a living. Saif Ali Khan, Arjun Kapoor, Jacqueline Fernandez and Yami Gautam.|Pavan Kirpalani|2021
 # ---- sequels and franchises ----
-franchises|DHOOM
-franchises|DHOOM TWO
-franchises|DHOOM THREE
-franchises|KOI MIL GAYA
-franchises|KRRISH
-franchises|SINGHAM
-franchises|SINGHAM RETURNS
-franchises|HERA PHERI
-franchises|PHIR HERA PHERI
-franchises|MUNNA BHAI MBBS
-franchises|LAGE RAHO MUNNA BHAI
-franchises|DRISHYAM
-franchises|DRISHYAM TWO
-franchises|STREE
-franchises|STREE TWO
-franchises|KAHAANI
-franchises|KAHAANI TWO
-franchises|EK THA TIGER
-franchises|TIGER ZINDA HAI
-franchises|DON
-franchises|GOLMAAL
-franchises|HOUSEFULL
-franchises|DHAMAAL
-franchises|RACE
-franchises|DABANGG
-franchises|GADAR
-franchises|FUKREY
 franchises|KRRISH THREE|🦸‍♂️🦠🧪|The masked hero returns to face a deadly virus and a dangerous rival. Hrithik Roshan stars.|Rakesh Roshan|2013
 franchises|GOLMAAL RETURNS|🏠🕵️😂|Ajay Devgn, Arshad Warsi, Tusshar Kapoor and Shreyas Talpade return for the second Golmaal.|Rohit Shetty|2008
 franchises|GOLMAAL THREE|🤝😂🚗|The gang returns for the third Golmaal. Kareena Kapoor and Mithun Chakraborty join.|Rohit Shetty|2010
@@ -188,28 +62,6 @@ franchises|OMG TWO|🙏🏫📚|Pankaj Tripathi and Akshay Kumar return for a st
 franchises|GADAR TWO|🚜🪖🇮🇳|Tara Singh returns, now in the 1971 war. Sunny Deol and Ameesha Patel.|Anil Sharma|2023
 franchises|SINGHAM AGAIN|🦁🪖💥|A huge cop-universe film with Ajay Devgn, Akshay Kumar, Ranveer Singh, Deepika Padukone and Tiger Shroff.|Rohit Shetty|2024
 # ---- biopics and sports ----
-biopics|DANGAL
-biopics|MARY KOM
-biopics|M S DHONI
-biopics|BHAAG MILKHA BHAAG
-biopics|CHAK DE INDIA
-biopics|LAGAAN
-biopics|SULTAN
-biopics|SANJU
-biopics|NEERJA
-biopics|SHAKUNTALA DEVI
-biopics|GUNJAN SAXENA
-biopics|GOLD
-biopics|THE DIRTY PICTURE
-biopics|CHANDU CHAMPION
-biopics|BANDIT QUEEN
-biopics|GANGUBAI KATHIAWADI
-biopics|MANGAL PANDEY
-biopics|SAM BAHADUR
-biopics|NO ONE KILLED JESSICA
-biopics|AIRLIFT
-biopics|RUSTOM
-biopics|MISSION MANGAL
 biopics|SAAND KI AANKH|🎯👵👩‍🦳|Two elderly women from Haryana become sharpshooters. Taapsee Pannu and Bhumi Pednekar.|Tushar Hiranandani|2019
 biopics|SUPER THIRTY|📐🧮🏫|A maths teacher trains poor students for the IIT exam. Hrithik Roshan stars.|Vikas Bahl|2019
 biopics|MANJHI THE MOUNTAIN MAN|⛏️⛰️❤️|A man carves a road through a mountain after his wife's death. Nawazuddin Siddiqui stars.|Ketan Mehta|2015
@@ -220,24 +72,6 @@ biopics|SHABASH MITHU|🏏👩‍🦱🇮🇳|The story of cricketer Mithali Raj
 biopics|AZHAR|🏏⚖️🎭|The rise and fall of cricketer Mohammad Azharuddin. Emraan Hashmi stars.|Tony D'Souza|2016
 biopics|PANGA|🤼‍♀️🏆👩‍👧|A former kabaddi captain returns to the game as a mother. Kangana Ranaut stars.|Ashwiny Iyer Tiwari|2020
 # ---- patriotic and war ----
-patriotic|BORDER
-patriotic|LAKSHYA
-patriotic|URI
-patriotic|KESARI
-patriotic|SHERSHAAH
-patriotic|RAAZI
-patriotic|SARFAROSH
-patriotic|SWADES
-patriotic|RANG DE BASANTI
-patriotic|UPKAR
-patriotic|AIRLIFT
-patriotic|BABY
-patriotic|HOLIDAY
-patriotic|SAMRAT PRITHVIRAJ
-patriotic|FIGHTER
-patriotic|BELL BOTTOM
-patriotic|SAM BAHADUR
-patriotic|MISSION MANGAL
 patriotic|HAQEEQAT|🏔️🪖🇮🇳|Indian soldiers fight in the 1962 war in this classic war film. Balraj Sahni and Dharmendra.|Chetan Anand|1964
 patriotic|SHAHEED|⛓️🇮🇳🔥|The story of the freedom fighter Bhagat Singh. Manoj Kumar stars.|S. Ram Sharma|1965
 patriotic|THE LEGEND OF BHAGAT SINGH|⛓️🇮🇳✊|Ajay Devgn plays the freedom fighter who was hanged at 23.|Rajkumar Santoshi|2002

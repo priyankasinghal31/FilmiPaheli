@@ -59,20 +59,9 @@ public final class PuzzleRepository {
         return packs;
     }
 
-    /**
-     * True if the player has solved this puzzle. A film that appears in several ordinary packs
-     * counts as solved in all of them. Packs that ask in a different way (songs, dialogues...) keep their own progress.
-     */
+    /** True if the player has solved this puzzle. Every puzzle keeps its own progress, in every pack. */
     public boolean isSolved(Prefs prefs, Puzzle puzzle) {
-        if (prefs.isSolved(puzzle.id)) return true;
-        if (variantPacks.contains(puzzle.pack)) return false;
-        List<Puzzle> same = byAnswer.get(puzzle.answer);
-        if (same != null) {
-            for (Puzzle q : same) {
-                if (!q.id.equals(puzzle.id) && !variantPacks.contains(q.pack) && prefs.isSolved(q.id)) return true;
-            }
-        }
-        return false;
+        return prefs.isSolved(puzzle.id);
     }
 
     public int solvedCount(Prefs prefs, List<Puzzle> list) {

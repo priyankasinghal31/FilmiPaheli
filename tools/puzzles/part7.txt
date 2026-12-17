@@ -67,59 +67,6 @@ holi|WAQT|🎵🎨🕶️|"Do Me a Favour, Let's Play Holi."|Song|2005
 holi|DARR|🎵🎨😨|"Ang Se Ang Lagana", a Holi song in a film about an obsessed lover.|Song|1993
 holi|MANGAL PANDEY|🎵🎨🔥|"Holi Re Holi", a colourful song in a 1857 story.|Song|2005
 # ---- Diwali family films ----
-diwali|HUM AAPKE HAIN KAUN
-diwali|HUM SAATH SAATH HAIN
-diwali|KABHI KHUSHI KABHIE GHAM
-diwali|BAGHBAAN
-diwali|VIVAH
-diwali|PREM RATAN DHAN PAYO
-diwali|MOHABBATEIN
-diwali|DILWALE DULHANIA LE JAYENGE
-diwali|BADHAAI HO
-diwali|PIKU
-diwali|KAPOOR AND SONS
-diwali|DIL TO PAGAL HAI
-diwali|MAINE PYAR KIYA
-diwali|KUCH KUCH HOTA HAI
-diwali|ROCKY AUR RANI KI PREM KAHANI
-diwali|JUGJUGG JEEYO
-diwali|HAPPY NEW YEAR
 # ---- Wedding films ----
-wedding|HUM AAPKE HAIN KAUN
-wedding|DILWALE DULHANIA LE JAYENGE
-wedding|KABHI KHUSHI KABHIE GHAM
-wedding|VIVAH
-wedding|VEERE DI WEDDING
-wedding|BAND BAAJA BARAAT
-wedding|SHUBH MANGAL SAVDHAN
-wedding|SHUBH MANGAL ZYADA SAAVDHAN
-wedding|BADRINATH KI DULHANIA
-wedding|HUMPTY SHARMA KI DULHANIA
-wedding|TANU WEDS MANU
-wedding|DUM LAGA KE HAISHA
-wedding|RAB NE BANA DI JODI
-wedding|JUGJUGG JEEYO
-wedding|ROCKY AUR RANI KI PREM KAHANI
 wedding|MONSOON WEDDING|🌧️💍🌼|A big Punjabi family prepares for a wedding in Delhi during the rains. Naseeruddin Shah and Shefali Shah.|Mira Nair|2001
 # ---- Valentine's romance ----
-valentine|QAYAMAT SE QAYAMAT TAK
-valentine|MAINE PYAR KIYA
-valentine|DILWALE DULHANIA LE JAYENGE
-valentine|DIL TO PAGAL HAI
-valentine|KUCH KUCH HOTA HAI
-valentine|VEER ZAARA
-valentine|JAB WE MET
-valentine|TAMASHA
-valentine|AASHIQUI
-valentine|AASHIQUI TWO
-valentine|SANAM TERI KASAM
-valentine|LAILA MAJNU
-valentine|KAL HO NAA HO
-valentine|YEH JAWAANI HAI DEEWANI
-valentine|ROCKSTAR
-valentine|BARFI
-valentine|HUMPTY SHARMA KI DULHANIA
-valentine|SALAAM NAMASTE
-valentine|LOVE AAJ KAL
-valentine|TWO STATES
-valentine|HALF GIRLFRIEND

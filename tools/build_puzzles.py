@@ -8,7 +8,8 @@ Two kinds of lines in tools/puzzles/*.txt:
 
 Answers use A-Z and single spaces only. The pack id must exist in app/src/main/assets/packs.json.
 A film with its own clue may appear only once, except in "variant" packs (dialogues, songs, directors, villains, holi),
-which ask about a film in a different way. A line with year 0 is ignored.
+which ask about a film in a different way, and in "reuse" packs (star and festival packs), where a film may come back
+with a new emoji and a new clue. Every puzzle keeps its own progress. A line with year 0 is ignored.
 IDs come from the pack and the title, so never rename a film's answer after release.
 
 Hindi clues: tools/puzzles_hi/*.txt, one per line:  puzzle-id|हिन्दी सुराग
@@ -19,6 +20,7 @@ import glob, json, re, sys, collections
 packs = json.load(open("app/src/main/assets/packs.json", encoding="utf-8"))
 PACK_IDS = {p["id"] for p in packs}
 VARIANT = {p["id"] for p in packs if p.get("variant")}
+REUSE = {p["id"] for p in packs if p.get("reuse")}   # packs that may repeat a film with a new clue
 
 def slug(answer):
     return answer.lower().replace(" ", "-")
@@ -64,7 +66,7 @@ for path in sorted(glob.glob("tools/puzzles_hi/*.txt")):
 source = {}
 for it in items:
     kind, pack, answer = it[0], it[1], it[2]
-    if kind == "full" and pack not in VARIANT:
+    if kind == "full" and pack not in VARIANT and pack not in REUSE:
         if answer in source:
             errors.append(f"{it[3]}: duplicate {answer} (already in {source[answer][1]}). Use a 2-field reference line instead.")
         else:

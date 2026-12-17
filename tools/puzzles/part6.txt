@@ -1,12 +1,5 @@
 # ===== STAR PACKS =====
 # ---- govinda ----
-govinda|DULHE RAJA
-govinda|SAJAN CHALE SASURAL
-govinda|RAAJA BABU
-govinda|HASEENA MAAN JAYEGI
-govinda|PARTNER
-govinda|BHAGAM BHAG
-govinda|HUM
 govinda|COOLIE NUMBER ONE|🧳🤥👑|A coolie pretends to be a rich man to win a bride. Govinda and Karisma Kapoor.|Govinda|1995
 govinda|HERO NUMBER ONE|🕶️😂💃|Govinda and Karisma Kapoor in a loud romance.|Govinda|1997
 govinda|ANARI NUMBER ONE|🤹💰😂|Govinda in a double role. Raveena Tandon and Karisma Kapoor co-star.|Govinda|1999
@@ -16,20 +9,6 @@ govinda|SHOLA AUR SHABNAM|🔥🌹🕺|Govinda and Divya Bharti in a romance wit
 govinda|ILZAAM|🕺💥🎬|Govinda's first film, where his dancing got him noticed.|Govinda|1986
 govinda|LIFE PARTNER|💍👬😂|Govinda, Fardeen Khan and Tusshar Kapoor deal with marriage in this comedy.|Govinda|2009
 # ---- hrithik ----
-hrithik|KAHO NAA PYAAR HAI
-hrithik|KOI MIL GAYA
-hrithik|KRRISH
-hrithik|KRRISH THREE
-hrithik|DHOOM TWO
-hrithik|JODHAA AKBAR
-hrithik|ZINDAGI NA MILEGI DOBARA
-hrithik|LAKSHYA
-hrithik|BANG BANG
-hrithik|WAR
-hrithik|FIGHTER
-hrithik|KABHI KHUSHI KABHIE GHAM
-hrithik|SUPER THIRTY
-hrithik|MAIN PREM KI DIWANI HOON
 hrithik|FIZAA|🕌💔🪖|A woman searches for her brother who went missing after riots. Karisma Kapoor, Jaya Bachchan and Hrithik Roshan.|Hrithik Roshan|2000
 hrithik|MISSION KASHMIR|🏔️🔫💔|A police officer, an adopted son and a terror plot in Kashmir. Sanjay Dutt, Hrithik Roshan and Preity Zinta.|Vidhu Vinod Chopra|2000
 hrithik|YAADEIN|🏫💑🎶|Two families and two sisters in love. Hrithik Roshan and Kareena Kapoor.|Subhash Ghai|2001
@@ -39,14 +18,6 @@ hrithik|KITES|🪁💞🇲🇽|An Indian man and a Mexican woman run away togeth
 hrithik|MOHENJO DARO|🏺⚔️🌾|A farmer travels to an ancient city and takes on its ruler. Hrithik Roshan and Pooja Hegde.|Ashutosh Gowariker|2016
 hrithik|KAABIL|🎹🌹⚖️|A blind man and a blind woman fall in love, and he takes revenge. Hrithik Roshan and Yami Gautam.|Sanjay Gupta|2017
 # ---- ranveer ----
-ranveer|RAM LEELA
-ranveer|BAJIRAO MASTANI
-ranveer|PADMAAVAT
-ranveer|GULLY BOY
-ranveer|SIMMBA
-ranveer|ROCKY AUR RANI KI PREM KAHANI
-ranveer|BEFIKRE
-ranveer|SINGHAM AGAIN
 ranveer|BAND BAAJA BARAAT|🥁💍🎉|Two young wedding planners in Delhi fall in love. Ranveer Singh's first film.|Maneesh Sharma|2010
 ranveer|LADIES VS RICKY BAHL|🤹💘🕶️|A conman is hunted down by three women he cheated. Ranveer Singh and Anushka Sharma.|Maneesh Sharma|2011
 ranveer|LOOTERA|🌨️💔🏚️|A love story in 1950s Bengal that ends with a leaf on a tree. Ranveer Singh and Sonakshi Sinha.|Vikramaditya Motwane|2013
@@ -54,40 +25,11 @@ ranveer|GUNDAY|🚂🔫🌃|Two friends from Calcutta become gangsters. Ranveer 
 ranveer|DIL DHADAKNE DO|🚢💞👨‍👩‍👧‍👦|A rich family goes on a cruise to hide their troubles. Ranveer Singh, Priyanka Chopra and Anushka Sharma.|Zoya Akhtar|2015
 ranveer|JAYESHBHAI JORDAAR|👶🧔🌾|A gentle man in Gujarat protects his unborn daughter. Ranveer Singh stars.|Divyang Thakkar|2022
 # ---- ranbir ----
-ranbir|SAWARIYA
-ranbir|WAKE UP SID
-ranbir|AJAB PREM KI GHAZAB KAHANI
-ranbir|ROCKET SINGH
-ranbir|ROCKSTAR
-ranbir|YEH JAWAANI HAI DEEWANI
-ranbir|BARFI
-ranbir|TAMASHA
-ranbir|AE DIL HAI MUSHKIL
-ranbir|SANJU
-ranbir|BRAHMASTRA
-ranbir|TU JHOOTHI MAIN MAKKAR
-ranbir|ANIMAL
-ranbir|ANJAANA ANJAANI
 ranbir|RAAJNEETI|🗳️♟️🔥|Two political families fight for power, in a modern take on the Mahabharata. Ranbir Kapoor and Arjun Rampal.|Prakash Jha|2010
 ranbir|JAGGA JASOOS|🕵️🎶🧒|A teenage detective hunts for his missing father in a musical adventure. Ranbir Kapoor and Katrina Kaif.|Anurag Basu|2017
 ranbir|BOMBAY VELVET|🎷🌃🔫|A street fighter and a jazz singer in 1960s Bombay. Ranbir Kapoor and Anushka Sharma.|Anurag Kashyap|2015
 ranbir|BESHARAM|🚗🕶️😎|A car thief and a cop in a masala film. Ranbir Kapoor and Pallavi Sharda.|Abhinav Kashyap|2013
 # ---- deepika ----
-deepika|PIKU
-deepika|CHENNAI EXPRESS
-deepika|OM SHANTI OM
-deepika|LOVE AAJ KAL
-deepika|RAM LEELA
-deepika|BAJIRAO MASTANI
-deepika|PADMAAVAT
-deepika|YEH JAWAANI HAI DEEWANI
-deepika|CHHAPAAK
-deepika|FIGHTER
-deepika|TAMASHA
-deepika|HAPPY NEW YEAR
-deepika|CHANDNI CHOWK TO CHINA
-deepika|PATHAAN
-deepika|RACE TWO
 deepika|FINDING FANNY|🚗🌅🌴|A road trip in Goa to find a lost love. Deepika Padukone, Arjun Kapoor and Naseeruddin Shah.|Homi Adajania|2014
 deepika|COCKTAIL|🍸💔🇬🇧|A love triangle in London. Saif Ali Khan, Deepika Padukone and Diana Penty.|Homi Adajania|2012
 deepika|KHELEIN HUM JEE JAAN SE|🪖🔥🇮🇳|A story of the 1930 Chittagong armoury raid. Abhishek Bachchan and Deepika Padukone.|Ashutosh Gowariker|2010
@@ -95,77 +37,27 @@ deepika|BACHNA AE HASEENO|💃💘🌍|Ranbir Kapoor's character loves and leave
 deepika|GEHRAIYAAN|⛵💔🌊|Complicated relationships in modern city life. Deepika Padukone, Siddhant Chaturvedi and Ananya Panday.|Shakun Batra|2022
 deepika|KARTHIK CALLING KARTHIK|📞😟🎬|A shy man keeps getting calls from himself. Farhan Akhtar and Deepika Padukone.|Vijay Lalwani|2010
 # ---- madhuri ----
-madhuri|HUM AAPKE HAIN KAUN
-madhuri|DIL TO PAGAL HAI
-madhuri|TEZAAB
-madhuri|BETA
-madhuri|KHALNAYAK
-madhuri|DEVDAS
-madhuri|ANJAAM
-madhuri|KOYLA
-madhuri|DIL
-madhuri|RAJA
-madhuri|SAAJAN
-madhuri|PARINDA
-madhuri|GULAAB GANG
-madhuri|DEDH ISHQIYA
-madhuri|KALANK
-madhuri|TOTAL DHAMAAL
 madhuri|RAM LAKHAN|👬🔫🎶|Two brothers, played by Jackie Shroff and Anil Kapoor, and a hit song called My Name Is Lakhan. Madhuri Dixit co-stars.|Subhash Ghai|1989
 madhuri|MRITYUDAND|⚔️🌾👩|A woman fights oppression in a village. Madhuri Dixit stars.|Prakash Jha|1997
 madhuri|PUKAR|🪖⚔️💔|A soldier is jailed and framed. Anil Kapoor and Madhuri Dixit.|Rajkumar Santoshi|2000
 madhuri|LAJJA|🌿👰⚖️|Four women face injustice. Madhuri Dixit, Manisha Koirala and Mahima Chaudhry.|Rajkumar Santoshi|2001
 madhuri|AAJA NACHLE|💃🏛️🎶|A dancer returns to her hometown to save an old theatre. Madhuri Dixit's comeback.|Anil Mehta|2007
 # ---- sridevi ----
-sridevi|MR INDIA
-sridevi|CHANDNI
-sridevi|LAMHE
-sridevi|CHAALBAAZ
-sridevi|NAGINA
-sridevi|SADMA
-sridevi|ENGLISH VINGLISH
-sridevi|JUDAAI
-sridevi|KHUDA GAWAH
-sridevi|LAADLA
 sridevi|GUMRAH|🚔⛓️🌴|Sridevi plays a woman fighting a drug case in this thriller. Sanjay Dutt co-stars.|Mahesh Bhatt|1993
 sridevi|MOM|👩‍👧🔪⚖️|A mother seeks justice for her daughter. Sridevi's last lead role.|Ravi Udyawar|2017
 # ---- sanjay dutt ----
-sanjay|MUNNA BHAI MBBS
-sanjay|LAGE RAHO MUNNA BHAI
-sanjay|KHALNAYAK
-sanjay|SAAJAN
-sanjay|NAAM
-sanjay|DUSHMAN
-sanjay|HASEENA MAAN JAYEGI
-sanjay|MISSION KASHMIR
-sanjay|PARINEETA
-sanjay|ALL THE BEST
-sanjay|KALANK
-sanjay|DOUBLE DHAMAAL
 sanjay|ROCKY|🥊🎸👦|Sanjay Dutt's first film, directed by his father Sunil Dutt.|Sunil Dutt|1981
 sanjay|SADAK|🚕❤️🕶️|A taxi driver rescues a woman from a dangerous trap. Sanjay Dutt and Pooja Bhatt.|Mahesh Bhatt|1991
 sanjay|VAASTAV|🔫🌆🧑‍🤝‍🧑|A man's rise in Mumbai's underworld. Sanjay Dutt and Mahesh Manjrekar.|Mahesh Manjrekar|1999
 sanjay|KAANTE|💎🔫🎭|Six men plan to rob a bank in Los Angeles. Amitabh Bachchan, Sanjay Dutt, Sunil Shetty and Kumar Gaurav.|Sanjay Gupta|2002
 sanjay|PANIPAT|⚔️🏇🇮🇳|The Third Battle of Panipat. Arjun Kapoor, Kriti Sanon and Sanjay Dutt as Ahmad Shah Abdali.|Ashutosh Gowariker|2019
 # ---- dharmendra ----
-dharmendra|SHOLAY
-dharmendra|CHUPKE CHUPKE
-dharmendra|SEETA AUR GEETA
-dharmendra|YAADON KI BAARAAT
-dharmendra|LIFE IN A METRO
-dharmendra|ROCKY AUR RANI KI PREM KAHANI
-dharmendra|HAQEEQAT
 dharmendra|PHOOL AUR PATTHAR|🥊🌹🪨|A tough man with a soft heart. Dharmendra became a star. Meena Kumari co-stars.|O. P. Ralhan|1966
 dharmendra|ANUPAMA|🎶🌿💞|A quiet, gentle romance. Dharmendra and Sharmila Tagore.|Hrishikesh Mukherjee|1966
 dharmendra|SATYAKAM|⚖️🕊️🧱|A man pays a heavy price for refusing to lie. Dharmendra and Sharmila Tagore.|Hrishikesh Mukherjee|1969
 dharmendra|DHARAM VEER|⚔️🏰🎭|A sword-and-sorcery adventure with Dharmendra and Jeetendra.|Manmohan Desai|1977
 dharmendra|APNE|🥊👨‍👦👨‍👦|Dharmendra, Sunny Deol and Bobby Deol play a boxing father and his sons.|Anil Sharma|2007
 # ---- rajesh khanna ----
-rajesh|ANAND
-rajesh|AARADHANA
-rajesh|HAATHI MERE SAATHI
-rajesh|KATI PATANG
-rajesh|AMAR PREM
 rajesh|NAMAK HARAAM|🏭👬💔|Two friends, one rich and one poor, and a bitter fight. Rajesh Khanna and Amitabh Bachchan.|Hrishikesh Mukherjee|1973
 rajesh|SAFAR|🛤️💔🩺|A dying man's story of love and loss. Rajesh Khanna and Sharmila Tagore.|Asit Sen|1970
 rajesh|BAWARCHI|👨‍🍳🏠😊|A cook changes an unhappy family. Rajesh Khanna stars.|Hrishikesh Mukherjee|1972

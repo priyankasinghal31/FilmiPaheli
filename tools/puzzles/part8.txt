@@ -1,0 +1,203 @@
+comedy|KHICHDI THE MOVIE|🍲👨‍👩‍👧‍👦🤪|A mad joint family, a pushy neighbour and a very silly plan, based on a popular TV show.|Aatish Kapadia|2010
+comedy|DELHI BELLY|🤢🚽😂|Three flatmates, a mix-up of packages and a gangster on their tail. Loud and rude comedy with Imran Khan.|Abhinay Deo|2011
+comedy|BHEJA FRY|🍽️🤯😅|A rich man invites an annoying stranger for dinner, to laugh at him. It goes wrong. Vinay Pathak stars.|Sagar Ballary|2007
+comedy|CHUP CHUP KE|🤫🏝️🤪|A man who cannot speak, a girl and a lot of mix-ups. Shahid Kapoor and Kareena Kapoor star.|Priyadarshan|2006
+comedy|HULCHUL|💍👴🏠|Two families, two lovers and one very stubborn old man. Akshaye Khanna and Kareena Kapoor.|Priyadarshan|2004
+comedy|YAMLA PAGLA DEEWANA|🚜👨‍👦🥊|Father and two sons in a village in Punjab with a con man. Dharmendra, Sunny and Bobby Deol.|Samir Karnik|2011
+comedy|GO GOA GONE|🧟🏝️🍺|Three friends on a Goa party island meet a zombie problem. A horror comedy with Saif Ali Khan.|Krishna DK|2013
+comedy|HAPPY BHAG JAYEGI|👰🏃🇵🇰|A bride runs away on her wedding day and ends up in Lahore. Diana Penty and Abhay Deol.|Mudassar Aziz|2016
+comedy|KISS KISKO PYAAR KAROON|💑👰🤫|A man hides three wives in the same house. Kapil Sharma plays the lead.|Abbas-Mustan|2015
+comedy|TEES MAAR KHAN|🎬💎🚂|A thief plans to steal a train full of treasure, with a film crew as cover. Akshay Kumar and Katrina Kaif.|Farah Khan|2010
+comedy|STANLEY KA DABBA|🍱🏫😋|A schoolboy has no lunchbox, and a teacher always eats from others'. A sweet film about children.|Amole Gupte|2011
+romance|PYAAR TO HONA HI THA|💍🛬🎶|A runaway groom, a girl and a jealous mix-up in Mumbai. Ajay Devgn and Kajol.|Anees Bazmee|1998
+romance|SAATHIYA|🌆🎶💔|A young couple who elope face the real world of bills and quarrels. Vivek Oberoi and Rani Mukerji.|Shaad Ali|2002
+romance|RAHNA HAI TERE DIL MEIN|☕💘🎸|A man pretends to be a boyfriend and then falls in love for real. R. Madhavan and Dia Mirza.|Gautham Menon|2001
+romance|ISHAQZAADE|🔫💘🏘️|Two young people from rival political families fall in love. Arjun Kapoor and Parineeti Chopra debut.|Habib Faisal|2012
+romance|ZARA HATKE ZARA BACHKE|🏠💍⚖️|A married couple fake a divorce to win a government flat. Vicky Kaushal and Sara Ali Khan.|Laxman Utekar|2023
+romance|SAIYAARA|🎤💞🧠|A singer and a lyric writer fall in love in a musical drama. Ahaan Panday and Aneet Padda debut.|Mohit Suri|2025
+romance|TUM BIN|🎶🚁💞|A love story, a tragic accident and a second chance. Priyanshu Chatterjee and Sandali Sinha.|Anubhav Sinha|2001
+romance|CHALTE CHALTE|🛣️💍😢|A truck-driver-turned-businessman and his wife struggle in marriage. Shah Rukh Khan and Rani Mukerji.|Aziz Mirza|2003
+romance|CHHALIYA|👶🎶💔|A woman, a child who is not hers and a husband who returns. Raj Kapoor and Nutan star in a classic.|Manmohan Desai|1960
+romance|DIL TO BACCHA HAI JI|🏙️💘😅|Three friends in Mumbai and their love problems. Ajay Devgn, Emraan Hashmi and Omi Vaidya.|Madhur Bhandarkar|2011
+romance|PYAAR IMPOSSIBLE|🎓👶💞|A college geek, a pretty girl and a child who changes both their lives. Uday Chopra and Priyanka Chopra.|Jugal Hansraj|2010
+romance|SHAADI MEIN ZAROOR AANA|💍🚪😢|A groom is left at the altar, and a love story begins over the next years. Rajkummar Rao and Kriti Kharbanda.|Ratna Sinha|2017
+romance|WO LAMHE|🎶🍷💔|A film star, her mind and a man who loves her. Kangana Ranaut and Shiney Ahuja.|Mohit Suri|2006
+horror|NINETEEN TWENTY|👻🏰🙏|A newly married man and his wife in an old haunted mansion. Rajneesh Duggal and Adah Sharma.|Vikram Bhatt|2008
+horror|EK HASINA THI|💍🔪🕵️|A woman is cheated by her lover and plans a cold revenge. Saif Ali Khan and Urmila Matondkar.|Sriram Raghavan|2004
+horror|JOHNNY GADDAAR|💰🃏🔫|A gang of five and a plan that falls apart because of a traitor. Neil Nitin Mukesh stars.|Sriram Raghavan|2007
+horror|SPECIAL TWENTY SIX|🎩💼🕵️|A group of conmen pose as officers to raid the rich. Akshay Kumar and Anupam Kher.|Neeraj Pandey|2013
+horror|NH TEN|🚗🌙🔪|A couple on a late-night drive is chased on a highway. Anushka Sharma stars.|Navdeep Singh|2015
+horror|RAMAN RAGHAV TWO|🔨🌃🚓|A killer on the streets of Mumbai and a cop who is almost the same. Nawazuddin Siddiqui and Vicky Kaushal.|Anurag Kashyap|2016
+horror|SHAITAAN|🧿🏡🕯️|A stranger takes over a family's daughter with black magic. Ajay Devgn, R. Madhavan and Jyotika.|Vikas Bahl|2024
+horror|MUNJYA|🌳👻💍|A village boy who died young returns from a tree and wants a bride. Sharvari and Abhay Verma.|Aditya Sarpotdar|2024
+horror|ROOHI|👻👰🏚️|A ghost keeps stealing brides before the wedding night. Rajkummar Rao, Janhvi Kapoor and Varun Sharma.|Hardik Mehta|2021
+horror|BHOOL BHULAIYAA THREE|🏰👻🎭|Two ghosts and a crowd of relatives in a palace. Kartik Aaryan, Madhuri Dixit and Vidya Balan.|Anees Bazmee|2024
+horror|BEES SAAL BAAD|🌫️🏰🔦|A detective explores a haunted mansion and an old curse. Biswajit and Waheeda Rehman star.|Biren Nag|1962
+horror|GUMNAAM|🏝️🕵️🎶|Seven strangers are stranded on an island with a killer. A classic mystery.|Raja Nawathe|1965
+horror|JEWEL THIEF|💎🕵️🌍|A mystery about a master thief and a priceless jewel. Dev Anand and Vyjayanthimala.|Vijay Anand|1967
+horror|JAANE JAAN|🌫️🔪🏔️|A mother whose neighbour is a maths teacher and a missing body. Kareena Kapoor, Vijay Varma and Jaideep Ahlawat.|Sujoy Ghosh|2023
+horror|DARNA MANA HAI|🏠🌩️😱|Friends on a rainy night tell each other scary stories in a collection of tales.|Prawaal Raman|2003
+biopics|EIGHTY THREE|🏏🏆🇮🇳|India's first World Cup win under Kapil Dev. Ranveer Singh plays him.|Kabir Khan|2021
+biopics|SARDAR UDHAM|🔫🇬🇧⏳|A freedom fighter's long wait for revenge after Jallianwala Bagh. Vicky Kaushal stars.|Shoojit Sircar|2021
+biopics|MAIDAAN|⚽🏟️🇮🇳|A coach builds India's golden football team in the 1950s. Ajay Devgn stars.|Amit Sharma|2024
+biopics|SHAHID|⚖️📚🕊️|A lawyer fights for those held without trial, and pays a price. Rajkummar Rao stars.|Hansal Mehta|2013
+biopics|ALIGARH|🎓💡⚖️|A professor is suspended for who he loves, and fights back. Manoj Bajpayee stars.|Hansal Mehta|2015
+biopics|HASEENA PARKAR|🏙️💼🔥|A woman in 1980s Mumbai and the underworld family she belongs to. Shraddha Kapoor stars.|Apoorva Lakhia|2017
+biopics|MANTO|✍️📖🇮🇳|A great Urdu writer in the years before and after Partition. Nawazuddin Siddiqui stars.|Nandita Das|2018
+biopics|TANHAJI|⚔️🏰🛡️|A Maratha warrior and the capture of a fort for Shivaji. Ajay Devgn and Saif Ali Khan.|Om Raut|2020
+biopics|MAIN ATAL HOON|🎤🇮🇳📜|The life of a poet, a politician and a former Prime Minister. Pankaj Tripathi plays him.|Ravi Jadhav|2024
+biopics|THE SKY IS PINK|💞👨‍👩‍👧🌅|A family's story of love, loss and a daughter who lived with a lung disease. Priyanka Chopra and Farhan Akhtar.|Shonali Bose|2019
+biopics|BUDHIA SINGH BORN TO RUN|🏃👦🇮🇳|A coach discovers a small boy who can run for hours. Manoj Bajpayee stars.|Soumendra Padhi|2016
+biopics|SAINA|🏸🥇🇮🇳|The journey of an Indian badminton star who won an Olympic medal. Parineeti Chopra stars.|Amole Gupte|2021
+biopics|JHUND|⚽🏘️📣|A retired professor trains slum children to play football. Amitabh Bachchan stars.|Nagraj Manjule|2022
+biopics|MISSION RANIGANJ|⛏️🆘🇮🇳|A rescue of trapped miners in an Indian coal mine. Akshay Kumar stars.|Tinu Suresh Desai|2023
+patriotic|MAA TUJHHE SALAAM|🇮🇳🔫💞|An Indian soldier faces a spy and a terror plot. Sunny Deol and Tabu star.|Tinnu Anand|2002
+patriotic|NINETEEN SEVENTY ONE|🇮🇳⛓️🏃|Six Indian prisoners of war try to escape from a Pakistani camp. Manoj Bajpayee stars.|Amrit Sagar|2007
+patriotic|D DAY|🕵️🇮🇳💣|Four agents plan to capture a most-wanted man in Karachi. Irrfan Khan and Arjun Rampal.|Nikkhil Advani|2013
+patriotic|MADRAS CAFE|🕵️🌴💣|An intelligence officer tries to stop a plot during a civil war in a neighbouring country. John Abraham stars.|Shoojit Sircar|2013
+patriotic|MISSION MAJNU|🕵️🇮🇳🇵🇰|An Indian spy undercover in Pakistan to stop a secret plan. Sidharth Malhotra and Rashmika Mandanna.|Shantanu Bagchi|2023
+patriotic|BHUJ THE PRIDE OF INDIA|✈️🛣️👩|Villagers help rebuild an airstrip overnight during a war. Ajay Devgn and Sanjay Dutt.|Abhishek Dudhaiya|2021
+patriotic|ZAMEEN|✈️🇮🇳💥|An air-force man and a hijack with a deadly threat. Ajay Devgn and Abhishek Bachchan.|Rohit Shetty|2003
+patriotic|SHAHEED E AZAM|🇮🇳⛓️🔥|The story of a freedom fighter who is hanged for his beliefs. Sonu Sood stars.|Sukumar Nair|2002
+patriotic|CHITTAGONG|📚🔥🇮🇳|Young boys and girls rise against the British in the armoury raid. Manoj Bajpayee and Nawazuddin.|Bedabrata Pain|2012
+patriotic|ATTACK|🤖🛡️🏛️|A super soldier takes on terrorists who hold hostages in Parliament. John Abraham stars.|Lakshya Raj Anand|2022
+patriotic|TEJAS|✈️🇮🇳🔥|A woman fighter pilot on a rescue mission. Kangana Ranaut stars.|Sarvesh Mewara|2023
+patriotic|YODHA|✈️🇮🇳💣|A commando team and a hijacked plane. Sidharth Malhotra, Disha Patani and Raashii Khanna.|Sagar Ambre|2024
+govinda|LOVE EIGHTY SIX|💘🎶🕺|A young Govinda in an early romantic hit with Neelam.|Govinda|1986
+govinda|KHUDGARZ|🤝🔫💥|Jeetendra and Govinda in a big action drama about friendship and revenge.|Govinda|1987
+govinda|SWARG|👨‍👩‍👧🏠🎶|Rajesh Khanna and Govinda in a family drama with Juhi Chawla.|Govinda|1990
+govinda|AAWARGI|🎸🚬🎶|Govinda as a wild young man whose life changes through love. Meenakshi Seshadri stars with him.|Govinda|1990
+govinda|KHUDDAR|🔫🌹🎶|Govinda and Karisma Kapoor in a story of love, honour and revenge.|Govinda|1994
+govinda|HADH KAR DI AAPNE|🤪🏠💍|A tangle of lies and mix-ups in a comedy. Govinda and Rani Mukerji.|Govinda|2000
+govinda|JODI NUMBER ONE|🎭🤪🏠|Govinda and Sanjay Dutt in a double mix-up comedy with Twinkle Khanna.|Govinda|2001
+govinda|AKHIYON SE GOLI MAARE|🎶👀💥|A loud comedy with fights, songs and a big mix-up. Govinda and Raveena Tandon.|Govinda|2002
+govinda|CHALO ISHQ LADAYE|💘🎬🤪|A film-star dream and a love story. Govinda and Rani Mukerji.|Govinda|2002
+govinda|SANDWICH|🥪💍🤪|Govinda in a comedy about a husband caught between two women.|Govinda|2006
+hrithik|AAP MUJHE ACHHE LAGNE LAGE|🎵💞🏔️|A young musician and the girl who inspires his songs. Hrithik Roshan and Amisha Patel.|Hrithik Roshan|2002
+hrithik|NA TUM JAAO NA HUM|🎶🏙️💞|Hrithik Roshan, Saif Ali Khan and Sushmita Sen in a love story set in London.|Hrithik Roshan|2002
+hrithik|VIKRAM VEDHA|🕵️📖🔫|A tough cop and a clever gangster tell each other stories. Saif Ali Khan and Hrithik Roshan.|Hrithik Roshan|2022
+ranveer|KILL DIL|🔫👬💘|Two orphans raised by a gangster fall for the same girl. Ranveer Singh, Ali Zafar and Parineeti Chopra.|Ranveer Singh|2014
+ranveer|CIRCUS|🎪👬🔁|Two sets of twins, a comedy of errors and a circus of confusion. Ranveer Singh in a double role.|Ranveer Singh|2022
+ranbir|SHAMSHERA|⚔️🔥🏰|A tribe fights to be free from an evil ruler in an action epic. Ranbir Kapoor and Sanjay Dutt.|Ranbir Kapoor|2022
+deepika|BREAK KE BAAD|💔✈️🚲|A young couple's long-distance love story. Deepika Padukone and Imran Khan.|Deepika Padukone|2010
+deepika|LAFANGEY PARINDEY|🥊🕶️🌃|A street fighter and a blind roller-skater in Mumbai. Deepika Padukone and Neil Nitin Mukesh.|Deepika Padukone|2010
+madhuri|PRAHAAR|🎖️🔫🇮🇳|A tough army commando training and a love story. Nana Patekar and Madhuri Dixit.|Madhuri Dixit|1991
+madhuri|TRIDEV|🔱💥🔫|Three heroes, one cause. A star-studded action film with Madhuri Dixit.|Madhuri Dixit|1989
+madhuri|KISHEN KANHAIYA|👬🎭🔁|Two brothers separated and meeting again, with Anil Kapoor in a double role and Madhuri Dixit.|Madhuri Dixit|1990
+madhuri|THANEDAAR|👮💥💞|An honest cop faces a mob. Sanjay Dutt, Jaya Prada and Madhuri Dixit.|Madhuri Dixit|1990
+madhuri|SANGEET|🎶🎻💞|A musical love triangle with Jackie Shroff, Jaya Prada and Madhuri Dixit.|Madhuri Dixit|1992
+madhuri|YAARANA|🎶💃👴|A musical drama whose songs became big hits. Rishi Kapoor and Madhuri Dixit star.|Madhuri Dixit|1995
+madhuri|DAYAVAN|🔫🌆🕶️|An underworld drama with Vinod Khanna and Madhuri Dixit.|Madhuri Dixit|1988
+sridevi|HIMMATWALA|💪🏘️🎶|A son returns to fight a greedy landlord. Jeetendra and Sridevi star, with a famous song.|Sridevi|1983
+sridevi|TOHFA|🎁💍🎶|A comedy of marriage and misunderstandings. Jeetendra and Sridevi star.|Sridevi|1984
+sridevi|MAWALI|🏘️🥊🎶|A strong village man and his fights. Jeetendra and Sridevi.|Sridevi|1983
+sridevi|JAANBAAZ|🤝🔫🎶|Feroz Khan, Anil Kapoor and Sridevi in a story of love and friendship.|Sridevi|1986
+sridevi|WATAN KE RAKHWALE|🇮🇳💥🎶|A big action film with Sridevi and Anil Kapoor.|Sridevi|1987
+sridevi|ROOP KI RANI CHORON KA RAJA|💎🎩💃|A glamorous caper with Anil Kapoor and Sridevi.|Sridevi|1993
+sridevi|AAKHREE RASTA|⚖️👨‍👦🔥|Amitabh Bachchan in a double role as father and son. Sridevi and Jaya Prada.|Sridevi|1986
+sridevi|GURUDEV|🔱🎶💥|Rishi Kapoor, Anil Kapoor and Sridevi in a story of revenge and love.|Sridevi|1993
+sanjay|DUS|✈️💣🕵️|A secret agent's mission to stop a terror plot. Sanjay Dutt, Sunil Shetty and Abhishek Bachchan.|Sanjay Dutt|2005
+sanjay|ZINDA|⛓️🔥⏳|A man locked up for years comes out for revenge. Sanjay Dutt and John Abraham.|Sanjay Dutt|2006
+sanjay|HATHYAR|🔫🏙️👨‍👦|A man pulled into crime in Mumbai. Sanjay Dutt stars.|Sanjay Dutt|1989
+sanjay|TORBAAZ|🏏👶🏕️|A former army doctor helps refugee children play cricket. Sanjay Dutt stars.|Sanjay Dutt|2020
+dharmendra|MERA GAON MERA DESH|🌾🐎🔫|A village, a dacoit and a brave man. Dharmendra and Asha Parekh.|Dharmendra|1971
+dharmendra|DOST|🤝🎶💞|A friendship story with Dharmendra and Hema Malini.|Dharmendra|1974
+dharmendra|DHARMATMA|🐎🎶🔫|A tale of crime and good, with Feroz Khan, Hema Malini and Rekha.|Dharmendra|1975
+dharmendra|GHULAMI|⛓️🌾🔥|A landlord's cruelty and a village that fights back. Dharmendra and Mithun Chakraborty.|Dharmendra|1985
+dharmendra|HUKUMAT|🔫⚖️🔥|An angry cop against a mighty criminal. Dharmendra stars.|Dharmendra|1987
+dharmendra|JEEVAN MRITYU|🚂💥🕵️|A tense thriller with Dharmendra and Rakhee.|Dharmendra|1970
+dharmendra|BLACKMAIL|🕵️💌😈|A drama of love, deceit and a secret. Dharmendra and Rakhee.|Dharmendra|1973
+rajesh|DO RASTE|👨‍👩‍👧🏠💞|A joint family splits and a woman tries to hold it together. Rajesh Khanna and Mumtaz.|Rajesh Khanna|1969
+rajesh|SACHAA JHUTHA|🎭🔁🎶|Rajesh Khanna in a double role in a hit story with Mumtaz.|Rajesh Khanna|1970
+rajesh|ROTI|🍞⚖️🎶|A story of bread, honour and a man on the run. Rajesh Khanna and Mumtaz.|Rajesh Khanna|1974
+rajesh|MERE JEEVAN SAATHI|🎶🌹🏡|A romantic musical with Rajesh Khanna and Tanuja.|Rajesh Khanna|1972
+rajesh|PREM NAGAR|🌹🏰🎶|A romantic musical with Rajesh Khanna and Hema Malini.|Rajesh Khanna|1974
+rajesh|THODISI BEWAFAII|💔🎶🏙️|A marriage in trouble and a hit song. Rajesh Khanna and Shabana Azmi.|Rajesh Khanna|1980
+rajesh|AAKHIR KYON|👨‍👩‍👧💔⚖️|A woman who is cheated by her husband and builds her own life. Smita Patil and Rajesh Khanna.|Rajesh Khanna|1985
+wedding|SHAADI NUMBER ONE|💍🤪😅|A comedy of three couples and their wedding troubles. Fardeen Khan and Sanjay Dutt.|Wedding|2005
+wedding|SHAADI KE SIDE EFFECTS|💍👶😅|A new father and husband, and the strange side effects of marriage. Farhan Akhtar and Vidya Balan.|Wedding|2014
+wedding|MUBARAKAN|👬👴💍|Twin cousins raised by their uncle get tangled up in their marriage plans. Anil Kapoor and Arjun Kapoor.|Wedding|2017
+wedding|JABARIYA JODI|🤵🔫💍|A man forces grooms to marry in a wedding kidnapping business. Sidharth Malhotra and Parineeti Chopra.|Wedding|2019
+wedding|WEDDING PULAO|🍛💍🧑‍🍳|A story where food at a wedding is as important as love. Kunal Kapoor and Ayesha Takia.|Wedding|2015
+wedding|MERE BRO KI DULHAN|👬💍🌴|A man helps his brother find a bride, then falls for her best friend. Imran Khan, Ali Zafar and Katrina Kaif.|Wedding|2011
+wedding|TERE NAAL LOVE HO GAYA|💘🏠💍|A marriage mix-up and a love story that begins later. Riteish Deshmukh and Genelia.|Wedding|2012
+wedding|SHAADI SE PEHLE|💍🎬🏃|A man must find love before a wedding. Akshaye Khanna and Ayesha Takia.|Wedding|2006
+hrithik|KAHO NAA PYAAR HAI|🎬🌟🏖️|A debut that made a young star overnight, in a double role with a love story and a murder mystery. Ameesha Patel joined him.|Hrithik Roshan|2000
+hrithik|KOI MIL GAYA|👽🧠🚀|Hrithik plays a slow-minded young man whose friend arrives from space.|Hrithik Roshan|2003
+hrithik|KRRISH|🦸‍♂️🎪🇨🇳|The son of a gifted father becomes a masked hero, from a village to a circus in Singapore.|Hrithik Roshan|2006
+hrithik|ZINDAGI NA MILEGI DOBARA|🏝️🤿🪂|Three friends and a bachelor trip in Spain with deep-sea dives, bull runs and a poem by Javed Akhtar.|Hrithik Roshan|2011
+hrithik|WAR|🕶️🔫🌍|Hrithik plays a rogue agent chased by his own student, played by Tiger Shroff.|Hrithik Roshan|2019
+ranveer|BAJIRAO MASTANI|👑⚔️🌹|Ranveer plays a great Peshwa warrior who loves a brave princess.|Ranveer Singh|2015
+ranveer|PADMAAVAT|👑🔥🏰|Ranveer plays the ruthless Sultan who wants a queen of Chittor.|Ranveer Singh|2018
+ranveer|GULLY BOY|🎤🏙️🔥|A young man from Dharavi rises as a rapper with his own words. Ranveer Singh and Alia Bhatt.|Ranveer Singh|2019
+ranveer|SIMMBA|👮😎🔫|Ranveer plays a corrupt cop who changes after a case that hits him personally.|Ranveer Singh|2018
+ranveer|ROCKY AUR RANI KI PREM KAHANI|💞🏠🔁|A loud Punjabi boy and a Bengali journalist swap families to test their love. Ranveer Singh and Alia Bhatt.|Ranveer Singh|2023
+ranveer|RAM LEELA|🔥🏘️💘|Ranveer plays the hot-headed lover in a feud between two families.|Ranveer Singh|2013
+ranbir|WAKE UP SID|☕📷🌃|A lazy rich kid and a girl from Kolkata who changes his view of life.|Ranbir Kapoor|2009
+ranbir|AJAB PREM KI GHAZAB KAHANI|😂💘🏖️|A big-hearted man helps a friend get his girl, and falls for her. Ranbir Kapoor and Katrina Kaif.|Ranbir Kapoor|2009
+ranbir|ROCKSTAR|🎸🕊️🌹|A college boy wants to hurt his heart to write great songs, and becomes a legend.|Ranbir Kapoor|2011
+ranbir|YEH JAWAANI HAI DEEWANI|🏔️🎒💞|A trek to Manali brings together friends and an unforgettable song about a wild ride. Ranbir Kapoor and Deepika Padukone.|Ranbir Kapoor|2013
+ranbir|BARFI|🤫🚲🎈|A deaf and mute man, a girl and a world of silent smiles. Ranbir Kapoor and Priyanka Chopra.|Ranbir Kapoor|2012
+ranbir|AE DIL HAI MUSHKIL|🎶💔🇦🇹|A singer loves one friend who loves someone else. Ranbir Kapoor and Anushka Sharma.|Ranbir Kapoor|2016
+ranbir|SANJU|🎬💊⛓️|Ranbir plays a film star whose life is full of fame, addiction and prison.|Ranbir Kapoor|2018
+ranbir|ANIMAL|🐺👨‍👦🔥|Ranbir plays a son whose love for his father turns violent.|Ranbir Kapoor|2023
+deepika|PIKU|🚗👴🍛|A road trip from Delhi to Kolkata with a stubborn father and a daughter. Deepika, Amitabh and Irrfan.|Deepika Padukone|2015
+deepika|CHENNAI EXPRESS|🚂🧳💃|A man from Mumbai ends up on a train and a girl's family in the south. Deepika Padukone and Shah Rukh Khan.|Deepika Padukone|2013
+deepika|OM SHANTI OM|🔥🎬🔁|Deepika's film debut as a star of the 70s, reborn in a story of revenge.|Deepika Padukone|2007
+deepika|PATHAAN|🕶️🇮🇳💥|Deepika plays an agent in a spy film with Shah Rukh Khan and John Abraham.|Deepika Padukone|2023
+deepika|CHHAPAAK|🧪💪🌸|A survivor of an acid attack finds courage and works to help others. Deepika plays the lead.|Deepika Padukone|2020
+deepika|HAPPY NEW YEAR|💃🏆💎|A team of misfits plans a diamond heist, disguised as dancers. Deepika, Shah Rukh and Abhishek.|Deepika Padukone|2014
+deepika|LOVE AAJ KAL|⏳💞🧳|Two love stories, a generation apart, told through a single man. Deepika Padukone and Saif Ali Khan.|Deepika Padukone|2009
+deepika|FIGHTER|✈️🛡️🔥|Deepika plays a squadron leader in India's first aerial action film. Hrithik Roshan co-stars.|Deepika Padukone|2024
+madhuri|HUM AAPKE HAIN KAUN|💃🎶🐶|Madhuri's most loved song-and-dance family film about marriage, with a dog as a key character.|Madhuri Dixit|1994
+madhuri|KHALNAYAK|🏃🔫🎶|A famous dance song and a gangster chased by a cop. Sanjay Dutt, Jackie Shroff and Madhuri.|Madhuri Dixit|1993
+madhuri|DIL TO PAGAL HAI|🎭💃🌹|A dance troupe, a love triangle and a stage story. Shah Rukh Khan, Karisma Kapoor and Madhuri Dixit.|Madhuri Dixit|1997
+madhuri|DEVDAS|💃👑🌹|Madhuri plays a courtesan in a grand and sad love story.|Madhuri Dixit|2002
+sridevi|MR INDIA|🦸‍♂️👻🏙️|Sridevi plays a reporter who falls for an invisible hero and dances in a blue sari.|Sridevi|1987
+sridevi|CHANDNI|🌹🎶🏔️|A white-clad heroine in a love story with great songs. Rishi Kapoor and Vinod Khanna.|Sridevi|1989
+sridevi|LAMHE|💞🏜️👩|A man falls for a woman and then for her daughter, in a bold story. Sridevi in a double role.|Sridevi|1991
+sridevi|CHAALBAAZ|👯‍♀️🤪🎶|Sridevi in a double role as twin sisters, one meek and one fierce.|Sridevi|1989
+sridevi|ENGLISH VINGLISH|🇺🇸📚😊|Sridevi's comeback as a housewife who learns English in New York.|Sridevi|2012
+sanjay|MUNNA BHAI MBBS|🩺🤗🎓|Sanjay plays a gangster who becomes a doctor and treats patients with a hug.|Sanjay Dutt|2003
+sanjay|LAGE RAHO MUNNA BHAI|📻🕊️👴|A gangster talks to the spirit of the Father of the Nation and finds a gentler way.|Sanjay Dutt|2006
+sanjay|PARINEETA|🌹📜💍|Sanjay plays a rich Bengali businessman in a classic love story. Vidya Balan and Saif Ali Khan.|Sanjay Dutt|2005
+dharmendra|SHOLAY|🐎🔫💪|Dharmendra plays a lovable, loud outlaw in the biggest hit of its time, with a famous water tank scene.|Dharmendra|1975
+dharmendra|CHUPKE CHUPKE|🚗🎩😂|A professor poses as a driver to prank his wife's family. A classic comedy by Hrishikesh Mukherjee.|Dharmendra|1975
+dharmendra|SEETA AUR GEETA|👯‍♀️🎪🎶|Twin sisters swap lives in a comedy hit with Hema Malini in a double role.|Dharmendra|1972
+dharmendra|HAQEEQAT|🏔️⛺🇮🇳|A war film set during the 1962 conflict and the brave soldiers in the mountains.|Dharmendra|1964
+dharmendra|LIFE IN A METRO|🏙️💞🚇|Several city lives meet in Mumbai, with Dharmendra and Nafisa Ali as a late love story.|Dharmendra|2007
+rajesh|ANAND|💊🎈😢|Rajesh Khanna as a joyful man with a short life, and Amitabh as the doctor who writes about him.|Rajesh Khanna|1971
+rajesh|AARADHANA|🚂🎶🎸|A romance on a train and a jeep, and songs that made Rajesh Khanna a superstar.|Rajesh Khanna|1969
+rajesh|AMAR PREM|🌙⛵🌹|A lonely man and a woman who is rejected by society, a sad poetic love story. Rajesh Khanna and Sharmila Tagore.|Rajesh Khanna|1972
+rajesh|KATI PATANG|🪁💔🎶|A woman hides her past in a widow's life and a man arrives to love her. Rajesh Khanna and Asha Parekh.|Rajesh Khanna|1971
+diwali|HUM SAATH SAATH HAIN|🪔👨‍👩‍👧‍👦🎶|A big joint family with three brothers and one stepmother, shown in a festival of lights and songs.|Diwali|1999
+diwali|KABHI KHUSHI KABHIE GHAM|🪔👨‍👩‍👦🎶|A rich family celebrates festivals with grand lamps, a family fights and a long goodbye.|Diwali|2001
+diwali|BAGHBAAN|🪔👴👵|An old couple whose children refuse to look after them. Amitabh Bachchan and Hema Malini.|Diwali|2003
+diwali|VIVAH|🪔💍👪|A simple arranged marriage and a family that stays with the couple through illness. Shahid Kapoor and Amrita Rao.|Diwali|2006
+diwali|PREM RATAN DHAN PAYO|🪔👑🎶|A look-alike prince and a common man in a Rajshri family film. Salman Khan and Sonam Kapoor.|Diwali|2015
+diwali|MOHABBATEIN|🪔🏫🎻|A strict principal, a new music teacher and students who dare to love. Amitabh and Shah Rukh.|Diwali|2000
+diwali|BADHAAI HO|🪔👵🤰|A middle-aged couple finds out they are expecting a baby, and the whole family is shocked. Ayushmann Khurrana stars.|Diwali|2018
+diwali|KAPOOR AND SONS|🪔🏡🥂|A family reunion around a sick grandfather brings out old secrets and fights. Sidharth, Alia and Fawad.|Diwali|2016
+diwali|MAINE PYAR KIYA|🪔🕊️💞|A debut love story where a rich boy and a village girl cannot be friends. Salman Khan and Bhagyashree.|Diwali|1989
+diwali|JUGJUGG JEEYO|🪔💍🚪|A young couple wants a divorce, and their parents have their own surprise. Varun Dhawan and Kiara Advani.|Diwali|2022
+diwali|DILWALE|🪔🚗🎶|Two brothers, a past of fights and a new love, with lots of cars and colours. Shah Rukh and Kajol.|Diwali|2015
+diwali|KUCH KUCH HOTA HAI|🪔🏀💞|A girl in a college love triangle and a little girl who writes letters from her mother. Shah Rukh, Kajol and Rani.|Diwali|1998
+valentine|QAYAMAT SE QAYAMAT TAK|💘🌹⛰️|A young lovers' tragedy between two families who hate each other. Aamir Khan and Juhi Chawla.|Valentine|1988
+valentine|DILWALE DULHANIA LE JAYENGE|🚂🌼🇨🇭|A train in Europe, a mustard field and a father's blessing. Shah Rukh Khan and Kajol.|Valentine|1995
+valentine|VEER ZAARA|🌉🇵🇰🇮🇳|A love that crosses the border and waits twenty-two years. Shah Rukh Khan and Preity Zinta.|Valentine|2004
+valentine|JAB WE MET|🚂🧳💞|A heartbroken businessman meets a talkative girl on a train. Shahid Kapoor and Kareena Kapoor.|Valentine|2007
+valentine|AASHIQUI|🎤🥀🎶|A singer and a girl, and a hit album of love songs that made a nation hum.|Valentine|1990
+valentine|KAL HO NAA HO|💞⏳😢|A man tries to bring a girl and her best friend together, hiding a secret. Shah Rukh, Preity and Saif.|Valentine|2003
+valentine|SALAAM NAMASTE|🇦🇺💘👶|A young couple living together in Australia faces an unplanned pregnancy. Saif Ali Khan and Preity Zinta.|Valentine|2005
+valentine|JAB TAK HAI JAAN|🏔️🎸💞|A bomb disposal officer and a promise made to God. Shah Rukh Khan, Katrina Kaif and Anushka Sharma.|Valentine|2012
+valentine|KABHI KABHIE|📜🌹🎶|A poet's verses, a lost love and the next generation's romance. Amitabh Bachchan and Rakhee.|Valentine|1976
+valentine|SILSILA|🌷🎶💔|A married man, his lover and the poetry of a triangle. Amitabh, Rekha and Jaya.|Valentine|1981
+valentine|EK DUUJE KE LIYE|🌊⛰️💔|Two young lovers from different regions fight language and family. Kamal Haasan and Rati Agnihotri.|Valentine|1981
+valentine|TAMASHA|🎭🌍💫|A man who plays a role all his life and a woman who wants him to find himself. Ranbir Kapoor and Deepika.|Valentine|2015
+wedding|HUM AAPKE HAIN KAUN|💍🎶🐶|Two families and a wedding, with many songs and a faithful dog. Salman Khan and Madhuri Dixit.|Wedding|1994
+wedding|VEERE DI WEDDING|👰👯‍♀️🥂|Four friends return for a big fat Delhi wedding, and each has her own trouble. Kareena, Sonam and Swara.|Wedding|2018
+wedding|BAND BAAJA BARAAT|🎺👰🤝|Two young people start a wedding planning business in Delhi. Ranveer Singh and Anushka Sharma.|Wedding|2010
+wedding|SHUBH MANGAL SAVDHAN|💍💊😳|A groom's secret problem before the wedding, with a funny family. Ayushmann Khurrana and Bhumi Pednekar.|Wedding|2017
+wedding|TANU WEDS MANU|💍🏙️😂|A doctor from London meets a wild girl from Kanpur for a marriage meeting. R. Madhavan and Kangana Ranaut.|Wedding|2011
+wedding|DUM LAGA KE HAISHA|👰🎶🕊️|A shy groom, a bold wife and an arranged marriage in 1990s Haridwar. Ayushmann Khurrana and Bhumi Pednekar.|Wedding|2015
+wedding|RAB NE BANA DI JODI|💍🚲🕺|A shy man hides behind a mask to win his wife's heart in a new identity. Shah Rukh Khan and Anushka Sharma.|Wedding|2008
