@@ -160,7 +160,7 @@
     <string name="challenge_home_best">आज का बेस्ट: %1$d अंक</string>
     <string name="challenge_daily_eyebrow">सबके लिए एक जैसी फ़िल्में</string>
     <string name="challenge_daily_title">डेली चैलेंज</string>
-    <string name="challenge_daily_rules">5 फ़िल्में, हर एक के लिए 60 सेकंड, कोई हिंट नहीं। जल्दी और कम गलतियों पर ज़्यादा अंक, कुल 1100 तक।</string>
+    <string name="challenge_daily_rules">5 फ़िल्में, हर एक के लिए 30 सेकंड, कोई हिंट नहीं। जल्दी और कम गलतियों पर ज़्यादा अंक, कुल 1100 तक।</string>
     <string name="challenge_best_today">आज का बेस्ट: %1$d अंक</string>
     <string name="challenge_not_played">आज अभी नहीं खेला</string>
     <string name="challenge_tries">आज की कोशिशें: %1$d / %2$d</string>

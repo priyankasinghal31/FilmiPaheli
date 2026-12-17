@@ -170,7 +170,7 @@
     <string name="challenge_home_best">Today’s best: %1$d points</string>
     <string name="challenge_daily_eyebrow">Same films for everyone</string>
     <string name="challenge_daily_title">Daily Challenge</string>
-    <string name="challenge_daily_rules">5 films, 60 seconds each, no hints. Faster and fewer mistakes score more, up to 1100 points.</string>
+    <string name="challenge_daily_rules">5 films, 30 seconds each, no hints. Faster and fewer mistakes score more, up to 1100 points.</string>
     <string name="challenge_best_today">Best today: %1$d points</string>
     <string name="challenge_not_played">Not played yet today</string>
     <string name="challenge_tries">Tries today: %1$d of %2$d</string>

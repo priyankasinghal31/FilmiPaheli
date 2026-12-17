@@ -18,8 +18,8 @@ android {
         applicationId "com.filmipaheli.app"
         minSdk 24
         targetSdk 36
-        versionCode 6
-        versionName "1.0.6"
+        versionCode 7
+        versionName "1.0.7"
         // Where new films are downloaded from. Needs a public link to a JSON file like puzzles.json.
         buildConfigField "String", "CHALLENGE_URL", "\"https://raw.githubusercontent.com/priyankasinghal31/FilmiPaheli/main/app/src/main/assets/challenge.json\""
         buildConfigField "String", "PACKS_URL", "\"https://raw.githubusercontent.com/priyankasinghal31/FilmiPaheli/main/app/src/main/assets/packs.json\""

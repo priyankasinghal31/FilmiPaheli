@@ -215,7 +215,7 @@ public class GameActivity extends AppCompatActivity {
         locked = true;
         if (solved) {
             int seconds = (int) ((SystemClock.elapsedRealtime() - filmStart) / 1000);
-            chPoints[chPos] = 100 + lives * 20 + Math.max(0, ChallengeData.SECONDS_PER_FILM - seconds);
+            chPoints[chPos] = 100 + lives * 20 + 2 * Math.max(0, ChallengeData.SECONDS_PER_FILM - seconds);
             chSolved[chPos] = true;
             chScore.setText(getString(R.string.challenge_score_now, totalPoints()));
         } else {

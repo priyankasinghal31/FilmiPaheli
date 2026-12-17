@@ -28,7 +28,7 @@ import java.util.TimeZone;
 public final class ChallengeData {
 
     public static final int FILMS = 5;
-    public static final int SECONDS_PER_FILM = 60;
+    public static final int SECONDS_PER_FILM = 30;
     /** Challenge days change at 11:00 UTC, when Google Play Games resets its daily leaderboard. */
     private static final int DAY_STARTS_UTC_HOUR = 11;
     /** If the schedule has no entry for a day, use this many films from the start of the pool. */
