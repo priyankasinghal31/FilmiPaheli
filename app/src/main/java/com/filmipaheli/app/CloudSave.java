@@ -115,4 +115,44 @@ public final class CloudSave {
             }
         });
     }
+
+    // ------------------------------------------------------------ leaderboard
+
+    private static final int RC_LEADERBOARD = 9004;
+
+    /** True once a Play Games leaderboard id has been added to strings.xml. */
+    public static boolean leaderboardEnabled(Context ctx) {
+        String id = ctx.getString(R.string.leaderboard_daily_id);
+        return enabled(ctx) && id.length() > 3;
+    }
+
+    /** Sends a daily challenge score. Google keeps the best score of the day for each player. */
+    public static void submitScore(Activity a, int score) {
+        if (!leaderboardEnabled(a)) return;
+        checkSignedIn(a, signedIn -> {
+            if (!signedIn) return;
+            try {
+                PlayGames.getLeaderboardsClient(a).submitScore(a.getString(R.string.leaderboard_daily_id), score);
+            } catch (Exception ignored) {
+                // The score is optional. The game works without it.
+            }
+        });
+    }
+
+    /** Opens Google's leaderboard screen, asking the player to sign in first if needed. */
+    public static void showLeaderboard(Activity a, Runnable notSignedIn) {
+        if (!leaderboardEnabled(a)) return;
+        checkSignedIn(a, signedIn -> {
+            if (!signedIn) {
+                if (notSignedIn != null) notSignedIn.run();
+                return;
+            }
+            try {
+                PlayGames.getLeaderboardsClient(a).getLeaderboardIntent(a.getString(R.string.leaderboard_daily_id))
+                        .addOnSuccessListener(intent -> a.startActivityForResult(intent, RC_LEADERBOARD));
+            } catch (Exception ignored) {
+                // Not available right now.
+            }
+        });
+    }
 }

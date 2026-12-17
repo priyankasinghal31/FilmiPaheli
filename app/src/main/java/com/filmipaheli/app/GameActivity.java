@@ -31,6 +31,14 @@ public class GameActivity extends AppCompatActivity {
     public static final String EX_PACK = "pack";
     public static final String EX_PUZZLE = "puzzle";
     public static final String EX_DAILY = "daily";
+    // Challenge mode: five films in a row, timed, no hints.
+    public static final String EX_CHALLENGE = "challenge";
+    public static final String EX_CH_INDICES = "chIndices";
+    public static final String EX_CH_MODE = "chMode";
+    public static final String EX_CH_DAY = "chDay";
+    public static final String EX_CH_FRIEND_SCORE = "chFriendScore";
+    public static final String MODE_DAILY = "daily";
+    public static final String MODE_FRIEND = "friend";
 
     private static final int MAX_LIVES = 3;
     private static final int HINT_COST = 20;
@@ -49,6 +57,33 @@ public class GameActivity extends AppCompatActivity {
     private int lives = MAX_LIVES;
     private long lastFreeHint;
 
+    // challenge state
+    private boolean challenge;
+    private int[] chIndices;
+    private int chPos;
+    private int[] chPoints = new int[ChallengeData.FILMS];
+    private boolean[] chSolved = new boolean[ChallengeData.FILMS];
+    private long filmStart;
+    private boolean filmDone;
+    private boolean hindi;
+    private TextView chFilm, chTimer, chScore;
+    private final Runnable ticker = new Runnable() {
+        @Override
+        public void run() {
+            if (filmDone || isFinishing()) return;
+            int left = ChallengeData.SECONDS_PER_FILM - (int) ((SystemClock.elapsedRealtime() - filmStart) / 1000);
+            if (left <= 0) {
+                chTimer.setText("0");
+                locked = true;
+                endFilm(false);
+                return;
+            }
+            chTimer.setText(String.valueOf(left));
+            chTimer.setTextColor(getColor(left <= 10 ? R.color.rani : R.color.text));
+            handler.postDelayed(this, 250);
+        }
+    };
+
     private LinearLayout livesBox, answerBox, keyboard;
     private TextView coinText;
 
@@ -64,10 +99,26 @@ public class GameActivity extends AppCompatActivity {
         String packId = in.getStringExtra(EX_PACK);
         String puzzleId = in.getStringExtra(EX_PUZZLE);
         daily = in.getBooleanExtra(EX_DAILY, false);
-        puzzle = puzzleId != null ? repo.byId(puzzleId) : repo.firstToPlay(packId, prefs);
+        challenge = in.getBooleanExtra(EX_CHALLENGE, false);
+        if (challenge) {
+            chIndices = in.getIntArrayExtra(EX_CH_INDICES);
+            ChallengeData data = ChallengeData.get(this);
+            if (chIndices == null || !data.playable(repo, chIndices)) {
+                finish();
+                return;
+            }
+            // A restored screen would be a free restart of a try that was already used.
+            if (savedInstanceState != null) {
+                finish();
+                return;
+            }
+            puzzle = data.puzzleAt(repo, chIndices[0]);
+        } else {
+            puzzle = puzzleId != null ? repo.byId(puzzleId) : repo.firstToPlay(packId, prefs);
+        }
 
         // The player left while out of hearts. Bring back the same letters and ask for the ad again.
-        if (puzzle.id.equals(prefs.pendingLossId())) {
+        if (!challenge && puzzle.id.equals(prefs.pendingLossId())) {
             for (char c : prefs.pendingLossUsed().toCharArray()) used.add(c);
             lives = 0;
         }
@@ -77,22 +128,28 @@ public class GameActivity extends AppCompatActivity {
         keyboard = findViewById(R.id.keyboard);
         coinText = findViewById(R.id.coinText);
 
-        ((TextView) findViewById(R.id.packTitle)).setText(daily ? getString(R.string.daily_puzzle) : Pack.byId(this, puzzle.pack).name(this));
-        List<Puzzle> inPack = repo.inPack(puzzle.pack);
-        int index = 0;
-        for (int i = 0; i < inPack.size(); i++) if (inPack.get(i).id.equals(puzzle.id)) index = i;
-        ((TextView) findViewById(R.id.countText)).setText(
-                daily ? getString(R.string.daily_puzzle) : getString(R.string.puzzle_count, index + 1, inPack.size()));
-        ((TextView) findViewById(R.id.emojiText)).setText(puzzle.emoji);
-        boolean hindi = "hi".equals(getResources().getConfiguration().getLocales().get(0).getLanguage());
-        ((TextView) findViewById(R.id.clueText)).setText(puzzle.clueFor(hindi));
-        ((TextView) findViewById(R.id.chipCat)).setText(puzzle.category);
-        ((TextView) findViewById(R.id.chipYear)).setText(puzzle.year);
+        hindi = "hi".equals(getResources().getConfiguration().getLocales().get(0).getLanguage());
+        chFilm = findViewById(R.id.chFilm);
+        chTimer = findViewById(R.id.chTimer);
+        chScore = findViewById(R.id.chScore);
+        bindPuzzle();
 
         findViewById(R.id.btnBack).setOnClickListener(v -> {
             Feedback.get(this).tap();
-            finish();
+            if (challenge) confirmQuit();
+            else finish();
         });
+        if (challenge) {
+            getOnBackPressedDispatcher().addCallback(this, new androidx.activity.OnBackPressedCallback(true) {
+                @Override
+                public void handleOnBackPressed() {
+                    confirmQuit();
+                }
+            });
+            findViewById(R.id.chBar).setVisibility(View.VISIBLE);
+            findViewById(R.id.hintRow).setVisibility(View.GONE);
+            findViewById(R.id.btnAsk).setVisibility(View.GONE);
+        }
         findViewById(R.id.btnAsk).setOnClickListener(v -> {
             Feedback.get(this).tap();
             askFriend(hindi);
@@ -102,8 +159,114 @@ public class GameActivity extends AppCompatActivity {
 
         buildKeyboard();
         refreshAll();
-        if (isSolved()) finishRound();
-        else if (lives <= 0) promptAd();
+        if (challenge) {
+            startFilm();
+        } else if (isSolved()) {
+            finishRound();
+        } else if (lives <= 0) {
+            promptAd();
+        }
+    }
+
+    /** Fills the ticket with the current puzzle's texts. */
+    private void bindPuzzle() {
+        if (challenge) {
+            ((TextView) findViewById(R.id.packTitle)).setText(
+                    MODE_DAILY.equals(getIntent().getStringExtra(EX_CH_MODE))
+                            ? getString(R.string.challenge_daily_title) : getString(R.string.challenge_friend_title));
+            ((TextView) findViewById(R.id.countText)).setText(getString(R.string.challenge_film_of, chPos + 1, ChallengeData.FILMS));
+        } else {
+            ((TextView) findViewById(R.id.packTitle)).setText(daily ? getString(R.string.daily_puzzle) : Pack.byId(this, puzzle.pack).name(this));
+            List<Puzzle> inPack = repo.inPack(puzzle.pack);
+            int index = 0;
+            for (int i = 0; i < inPack.size(); i++) if (inPack.get(i).id.equals(puzzle.id)) index = i;
+            ((TextView) findViewById(R.id.countText)).setText(
+                    daily ? getString(R.string.daily_puzzle) : getString(R.string.puzzle_count, index + 1, inPack.size()));
+        }
+        ((TextView) findViewById(R.id.emojiText)).setText(puzzle.emoji);
+        ((TextView) findViewById(R.id.clueText)).setText(puzzle.clueFor(hindi));
+        ((TextView) findViewById(R.id.chipCat)).setText(puzzle.category);
+        ((TextView) findViewById(R.id.chipYear)).setText(puzzle.year);
+    }
+
+    // ------------------------------------------------------------- challenge
+
+    private void startFilm() {
+        filmDone = false;
+        filmStart = SystemClock.elapsedRealtime();
+        chTimer.setText(String.valueOf(ChallengeData.SECONDS_PER_FILM));
+        chTimer.setTextColor(getColor(R.color.text));
+        chScore.setText(getString(R.string.challenge_score_now, totalPoints()));
+        handler.removeCallbacks(ticker);
+        handler.post(ticker);
+    }
+
+    private int totalPoints() {
+        int t = 0;
+        for (int p : chPoints) t += p;
+        return t;
+    }
+
+    /** A film ends because it was solved, hearts ran out or time ran out. */
+    private void endFilm(boolean solved) {
+        if (filmDone) return;
+        filmDone = true;
+        handler.removeCallbacks(ticker);
+        locked = true;
+        if (solved) {
+            int seconds = (int) ((SystemClock.elapsedRealtime() - filmStart) / 1000);
+            chPoints[chPos] = 100 + lives * 20 + Math.max(0, ChallengeData.SECONDS_PER_FILM - seconds);
+            chSolved[chPos] = true;
+            chScore.setText(getString(R.string.challenge_score_now, totalPoints()));
+        } else {
+            Toast.makeText(this, used.isEmpty() || lives > 0 ? R.string.challenge_time_up : R.string.challenge_no_hearts,
+                    Toast.LENGTH_SHORT).show();
+        }
+        handler.postDelayed(this::nextFilm, solved ? 800 : 1100);
+    }
+
+    private void nextFilm() {
+        if (isFinishing()) return;
+        chPos++;
+        if (chPos >= ChallengeData.FILMS) {
+            finishChallenge();
+            return;
+        }
+        puzzle = ChallengeData.get(this).puzzleAt(repo, chIndices[chPos]);
+        used.clear();
+        hinted.clear();
+        lives = MAX_LIVES;
+        locked = false;
+        bindPuzzle();
+        for (Button b : keys.values()) {
+            b.setEnabled(true);
+            b.setBackgroundResource(R.drawable.key_bg);
+            b.setTextColor(getColor(R.color.ink));
+        }
+        renderLives();
+        renderAnswer(null);
+        startFilm();
+    }
+
+    private void finishChallenge() {
+        Intent i = new Intent(this, ChallengeResultActivity.class);
+        i.putExtra(EX_CH_INDICES, chIndices);
+        i.putExtra(EX_CH_MODE, getIntent().getStringExtra(EX_CH_MODE));
+        i.putExtra(EX_CH_DAY, getIntent().getStringExtra(EX_CH_DAY));
+        i.putExtra(EX_CH_FRIEND_SCORE, getIntent().getIntExtra(EX_CH_FRIEND_SCORE, -1));
+        i.putExtra(ChallengeResultActivity.EX_POINTS, chPoints);
+        i.putExtra(ChallengeResultActivity.EX_SOLVED, chSolved);
+        startActivity(i);
+        finish();
+    }
+
+    private void confirmQuit() {
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.challenge_quit_title)
+                .setMessage(R.string.challenge_quit_message)
+                .setPositiveButton(R.string.challenge_quit_yes, (d, w) -> finish())
+                .setNegativeButton(R.string.challenge_quit_no, null)
+                .show();
     }
 
     // ------------------------------------------------------------ game rules
@@ -129,6 +292,11 @@ public class GameActivity extends AppCompatActivity {
             shake(livesBox);
         }
         updateKey(c);
+        if (challenge) {
+            if (isSolved()) endFilm(true);
+            else if (lives <= 0) endFilm(false);
+            return;
+        }
         if (isSolved()) {
             locked = true;
             handler.postDelayed(this::finishRound, 750);

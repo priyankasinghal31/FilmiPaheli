@@ -429,4 +429,62 @@ public final class Prefs {
         e.putInt("rateMark", Math.max(sp.getInt("rateMark", 0), r.optInt("rateMark", 0)));
         e.apply();
     }
+
+    // ---- challenges ----
+    /** Tries used today in the daily challenge. The key is the challenge day, such as 2026-12-17. */
+    public int dailyAttempts(String day) {
+        return sp.getInt("chAtt_" + day, 0);
+    }
+
+    public void addDailyAttempt(String day) {
+        sp.edit().putInt("chAtt_" + day, dailyAttempts(day) + 1).apply();
+        pruneOldChallengeDays(day);
+    }
+
+    /** Best score for a challenge day, or -1 if not played. */
+    public int dailyBest(String day) {
+        return sp.getInt("chBest_" + day, -1);
+    }
+
+    public void setDailyBest(String day, int score) {
+        sp.edit().putInt("chBest_" + day, score).apply();
+    }
+
+    public boolean challengeCodeUsed(String code) {
+        return set("chCodes").contains(code);
+    }
+
+    public void markChallengeCodeUsed(String code) {
+        Set<String> s = set("chCodes");
+        s.add(code);
+        sp.edit().putStringSet("chCodes", s).apply();
+    }
+
+    /** One small coin reward a day for playing a friend challenge. Returns true the first time each day. */
+    public boolean claimFriendRewardToday() {
+        String today = today();
+        if (today.equals(sp.getString("chFriendDay", ""))) return false;
+        sp.edit().putString("chFriendDay", today).apply();
+        return true;
+    }
+
+    /** Forgets tries and scores from challenge days more than 30 days before 'day'. */
+    private void pruneOldChallengeDays(String day) {
+        String cutoff;
+        try {
+            Calendar c = Calendar.getInstance();
+            c.setTime(new SimpleDateFormat("yyyy-MM-dd", Locale.US).parse(day));
+            c.add(Calendar.DAY_OF_YEAR, -30);
+            cutoff = dateKey(c.getTimeInMillis());
+        } catch (ParseException e) {
+            return;
+        }
+        SharedPreferences.Editor e = sp.edit();
+        for (String key : sp.getAll().keySet()) {
+            if ((key.startsWith("chAtt_") || key.startsWith("chBest_")) && key.substring(key.indexOf('_') + 1).compareTo(cutoff) < 0) {
+                e.remove(key);
+            }
+        }
+        e.apply();
+    }
 }

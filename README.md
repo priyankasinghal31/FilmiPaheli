@@ -82,3 +82,10 @@ Headings use the system serif. For the poster look from the design preview, add 
 ## Ideas for next
 
 Packs, Daily and Shop tabs, sound effects, a pack unlock flow with coins, more films, Hindi titles.
+
+## Challenges (daily tournament and friend challenge)
+
+- **Daily Challenge**: everyone gets the same 5 films each day (day changes at 11:00 UTC). 60 seconds per film, no hints, up to 1100 points. One free try, plus up to two more for a rewarded ad or 50 coins. Scores go to a Google Play Games leaderboard when one is set up.
+- **Friend challenge**: play 5 random films, then share a code such as `00GXC-NGB98-TQWMK`. The code holds the 5 films and your score, so no server is needed. A code can be played once per device.
+- The film pool and schedule live in `app/src/main/assets/challenge.json` (built by `python3 tools/build_challenges.py`). The pool only ever grows, so old codes keep working. Run the script again after adding free films, and commit the result. The app also downloads this file, so schedule and pool updates reach players without a release.
+- **Leaderboard setup**: in Play Console go to Play Games Services, Leaderboards, create "Daily Challenge" (higher is better, daily reset), then paste its ID into `leaderboard_daily_id` in `res/values/strings.xml`. Until then the leaderboard buttons stay hidden. Check that the daily reset time matches 11:00 UTC; if it differs, change `DAY_STARTS_UTC_HOUR` in `ChallengeData.java` and `DAY_START_HOUR` in `tools/build_challenges.py`.

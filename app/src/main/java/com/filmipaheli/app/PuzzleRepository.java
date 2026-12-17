@@ -118,6 +118,12 @@ public final class PuzzleRepository {
         return list;
     }
 
+    /** The puzzle with this id, or null if this phone does not have it. */
+    public Puzzle find(String id) {
+        for (Puzzle p : all) if (p.id.equals(id)) return p;
+        return null;
+    }
+
     public Puzzle byId(String id) {
         for (Puzzle p : all) if (p.id.equals(id)) return p;
         return all.get(0);

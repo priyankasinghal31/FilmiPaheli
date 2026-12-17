@@ -27,6 +27,10 @@ public final class RemoteContent {
     private RemoteContent() {
     }
 
+    static File challengeFile(Context ctx) {
+        return new File(ctx.getFilesDir(), "challenge_remote.json");
+    }
+
     static File packsFile(Context ctx) {
         return new File(ctx.getFilesDir(), "packs_remote.json");
     }
@@ -51,6 +55,15 @@ public final class RemoteContent {
                         out.write(json.getBytes("UTF-8"));
                     }
                     if (!tmp.renameTo(file(app))) tmp.delete();
+                }
+                // The challenge pool and schedule, so the daily films keep coming without an app update.
+                String challenge = download(BuildConfig.CHALLENGE_URL);
+                if (challenge != null && validChallenge(challenge)) {
+                    File tmp = new File(app.getFilesDir(), "challenge_remote.tmp");
+                    try (FileOutputStream out = new FileOutputStream(tmp)) {
+                        out.write(challenge.getBytes("UTF-8"));
+                    }
+                    if (!tmp.renameTo(challengeFile(app))) tmp.delete();
                 }
                 // The pack list, so new packs can appear without an app update.
                 String packs = download(BuildConfig.PACKS_URL);
@@ -83,6 +96,28 @@ public final class RemoteContent {
             return out.toString("UTF-8");
         } finally {
             c.disconnect();
+        }
+    }
+
+    /** Only accepts a challenge file that is shaped like challenge.json. */
+    private static boolean validChallenge(String json) {
+        try {
+            JSONObject o = new JSONObject(json);
+            JSONArray pool = o.getJSONArray("pool");
+            if (pool.length() < 400 || pool.length() > 2047) return false;
+            JSONObject daily = o.getJSONObject("daily");
+            java.util.Iterator<String> it = daily.keys();
+            while (it.hasNext()) {
+                JSONArray day = daily.getJSONArray(it.next());
+                if (day.length() != 5) return false;
+                for (int i = 0; i < 5; i++) {
+                    int idx = day.getInt(i);
+                    if (idx < 0 || idx >= pool.length()) return false;
+                }
+            }
+            return true;
+        } catch (Exception e) {
+            return false;
         }
     }
 

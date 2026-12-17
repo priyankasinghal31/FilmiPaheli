@@ -61,6 +61,11 @@ public class HomeActivity extends AppCompatActivity {
             startActivity(new Intent(this, AchievementsActivity.class));
         });
 
+        findViewById(R.id.cardChallenge).setOnClickListener(v -> {
+            Feedback.get(this).tap();
+            startActivity(new Intent(this, ChallengeActivity.class));
+        });
+
         findViewById(R.id.btnSettings).setOnClickListener(v -> {
             Feedback.get(this).tap();
             startActivity(new Intent(this, SettingsActivity.class));
@@ -111,6 +116,12 @@ public class HomeActivity extends AppCompatActivity {
         btnDaily.setText(played ? R.string.daily_play_again : R.string.daily_play);
         dailyStatus.setText(getString(R.string.daily_new_in, timeToMidnight()));
         buildPacks();
+
+        String chDay = ChallengeData.dayKey(System.currentTimeMillis());
+        int chBest = prefs.dailyBest(chDay);
+        ((TextView) findViewById(R.id.challengeStatus)).setText(chBest >= 0
+                ? getString(R.string.challenge_home_best, chBest)
+                : getString(R.string.challenge_home_new));
 
         ((TextView) findViewById(R.id.spinStatus)).setText(
                 prefs.freeSpinReady() ? R.string.spin_free_ready : R.string.spin_tomorrow);

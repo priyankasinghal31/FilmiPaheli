@@ -162,4 +162,61 @@
     <string name="ach_spinner_d">Spin the wheel 10 times</string>
     <string name="ach_sharer_t">Spread the word</string>
     <string name="ach_sharer_d">Share a result or ask a friend</string>
+
+    <!-- Challenges -->
+    <string name="challenge_title">Challenges</string>
+    <string name="challenge_home_title">Challenges</string>
+    <string name="challenge_home_new">Daily challenge ready, and play a friend</string>
+    <string name="challenge_home_best">Today’s best: %1$d points</string>
+    <string name="challenge_daily_eyebrow">Same films for everyone</string>
+    <string name="challenge_daily_title">Daily Challenge</string>
+    <string name="challenge_daily_rules">5 films, 60 seconds each, no hints. Faster and fewer mistakes score more, up to 1100 points.</string>
+    <string name="challenge_best_today">Best today: %1$d points</string>
+    <string name="challenge_not_played">Not played yet today</string>
+    <string name="challenge_tries">Tries today: %1$d of %2$d</string>
+    <string name="challenge_new_in">New films in %1$dh %2$dm</string>
+    <string name="challenge_play">Play today’s challenge</string>
+    <string name="challenge_done_today">All tries used. Come back tomorrow</string>
+    <string name="challenge_extra_ad">Watch an ad for another try</string>
+    <string name="challenge_extra_coins">Another try for 50 coins</string>
+    <string name="challenge_no_coins">Not enough coins. Watch an ad for another try.</string>
+    <string name="challenge_leaderboard">Leaderboard</string>
+    <string name="challenge_sign_in">Sign in to Google Play Games to see the leaderboard.</string>
+    <string name="challenge_friend_title">Challenge a friend</string>
+    <string name="challenge_friend_rules">Play 5 new films, then share your code. Your friend plays the same films and tries to beat your score.</string>
+    <string name="challenge_friend_new">Start a new challenge</string>
+    <string name="challenge_code_hint">Friend’s code</string>
+    <string name="challenge_paste">Paste</string>
+    <string name="challenge_code_play">Play this code</string>
+    <string name="challenge_code_invalid">This code is not right. Check it and try again.</string>
+    <string name="challenge_code_update">This challenge needs a newer version of Filmi Paheli. Please update the app.</string>
+    <string name="challenge_code_used">You have already played this code.</string>
+    <string name="challenge_no_hints">No hints</string>
+    <string name="challenge_film_of">Film %1$d of %2$d</string>
+    <string name="challenge_score_now">%1$d pts</string>
+    <string name="challenge_time_up">Time is up!</string>
+    <string name="challenge_no_hearts">Out of hearts. On to the next film.</string>
+    <string name="challenge_quit_title">Leave the challenge?</string>
+    <string name="challenge_quit_message">Your try is used and your score will not count.</string>
+    <string name="challenge_quit_yes">Leave</string>
+    <string name="challenge_quit_no">Keep playing</string>
+    <string name="challenge_result_perfect">Perfect round!</string>
+    <string name="challenge_result_good">Well played!</string>
+    <string name="challenge_result_done">Round over</string>
+    <string name="challenge_result_out_of">out of %1$d points · %2$d of %3$d films</string>
+    <string name="challenge_result_missed">Missed</string>
+    <string name="challenge_result_won">You beat your friend’s %1$d points!</string>
+    <string name="challenge_result_tied">A tie with your friend’s %1$d points.</string>
+    <string name="challenge_result_lost">Your friend scored %1$d. Next time!</string>
+    <string name="challenge_result_reward">+%1$d coins</string>
+    <string name="challenge_result_code">Your code: %1$s</string>
+    <string name="challenge_result_share_daily">Share my score</string>
+    <string name="challenge_result_share_friend">Send this challenge to a friend</string>
+    <string name="challenge_result_friend">Challenge a friend with these films</string>
+    <string name="challenge_result_back">Back to challenges</string>
+    <string name="challenge_share_daily">🎬 Filmi Paheli Daily Challenge %1$s: I scored %2$d of 1100. Can you beat me? %3$s</string>
+    <string name="challenge_share_friend">🎬 I scored %1$d in a Filmi Paheli challenge! Play the same 5 films: open Challenges, enter the code %2$s and try to beat me. %3$s</string>
+
+    <!-- Play Games leaderboard id for the Daily Challenge. Leave 0 until the leaderboard exists. -->
+    <string name="leaderboard_daily_id" translatable="false">0</string>
 </resources>
