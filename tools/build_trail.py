@@ -4,8 +4,12 @@ import json, re, sys
 
 zones, levels, errors = [], [], []
 zone_ids = set()
-for n, line in enumerate(open("tools/trail.txt", encoding="utf-8"), 1):
-    line = line.rstrip("\n")
+import glob
+LINES = []
+for path in sorted(glob.glob("tools/trail*.txt")):
+    for n, line in enumerate(open(path, encoding="utf-8"), 1):
+        LINES.append((f"{path}:{n}", line.rstrip("\n")))
+for n, line in LINES:
     if not line.strip() or line.startswith("#"):
         continue
     parts = [p.strip() for p in line.split("|")]
@@ -20,10 +24,11 @@ for n, line in enumerate(open("tools/trail.txt", encoding="utf-8"), 1):
         zones.append({"id": zid, "en": en, "hi": hi, "top": top, "bottom": bottom, "path": path})
         zone_ids.add(zid)
         continue
-    if len(parts) != 7:
-        errors.append(f"line {n}: a level needs 7 fields, got {len(parts)}")
+    if len(parts) not in (7, 8):
+        errors.append(f"line {n}: a level needs 7 or 8 fields, got {len(parts)}")
         continue
-    zone, typ, answer, emoji, en, hi, source = parts
+    zone, typ, answer, emoji, en, hi, source = parts[:7]
+    extra = parts[7] if len(parts) == 8 else ""
     if zone not in zone_ids:
         errors.append(f"line {n}: unknown zone {zone}")
     if not re.fullmatch(r"[A-Z]+( [A-Z]+)*", answer):
@@ -31,6 +36,9 @@ for n, line in enumerate(open("tools/trail.txt", encoding="utf-8"), 1):
     if len(emoji) == 0 or not en or not hi:
         errors.append(f"line {n}: empty emoji or clue")
     levels.append({"zone": zone, "type": typ, "answer": answer, "emoji": emoji, "clue": en, "clueHi": hi, "source": source})
+    if extra:
+        # Guess the actor: the picture area to show (eyes, lips, lefthalf, righthalf, tophalf). Other types: the film, for checks only.
+        levels[-1]["crop" if typ == "Guess the actor" else "film"] = extra
 
 if errors:
     print("\n".join(errors))
@@ -46,3 +54,14 @@ for z in zone_ids:
 with open("app/src/main/assets/trail.json", "w", encoding="utf-8") as f:
     f.write(json.dumps({"zones": zones, "levels": levels}, ensure_ascii=False, indent=1) + "\n")
 print(len(levels), "levels in", len(zones), "zones")
+import collections
+print(dict(collections.Counter(l["type"] for l in levels)))
+home = {p["answer"] for p in json.load(open("app/src/main/assets/puzzles.json", encoding="utf-8"))}
+def film_of(l):
+    # Only levels that ask the same question as the home screen count as repeats
+    # (Songs, Dialogues, Characters and Actors are different questions about a film).
+    if l["type"] == "Fill the dashes" and l.get("film"): return l["film"]
+    if l["type"] in ("Guess the film", "Emoji film"): return l["answer"]
+    return None
+repeat = sorted({film_of(l).upper() for l in levels if film_of(l) and film_of(l).upper() in home})
+print("films that are also on the home screen:", len(repeat), repeat)

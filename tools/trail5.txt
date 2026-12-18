@@ -1,0 +1,74 @@
+@zone|vidya|Vidya Balan|विद्या बालन|#2B0F17|#8A1D3E|#FF9BB5
+@zone|kangana|Kangana Ranaut|कंगना रनौत|#1F0F2B|#6B1D8A|#D79BFF
+@zone|irrfan|Irrfan Khan & Nawazuddin|इरफ़ान और नवाज़|#101010|#3A3A2A|#D6D6A0
+@zone|abhishek|Abhishek Bachchan|अभिषेक बच्चन|#0F2B2B|#1D7A8A|#7CF2FF
+@zone|songs|Song Stage|गानों का मंच|#2B0F2B|#7A1D7A|#FF9BFF
+@zone|names|Name Game|किरदारों का खेल|#0F2B10|#1D7A2B|#9BFFA0
+@zone|dialogues|Famous Dialogues|मशहूर संवाद|#2B1A0F|#8A4A1D|#FFC89B
+@zone|stars|Guess the Star|सितारा पहचानो|#0F0F0F|#2B2B4B|#C8C8FF
+
+vidya|Guess the film|PAA|🧒🧬🎂|A boy with a rare ageing condition and his politician father. Abhishek Bachchan and Vidya Balan.|एक दुर्लभ बीमारी वाला बच्चा और उसका नेता पिता। अभिषेक बच्चन और विद्या बालन।|2009
+vidya|Emoji film|NO ONE KILLED JESSICA|🔦⚖️🕯️|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2011
+vidya|Guess the film|BEGUM JAAN|🏚️🔥👩‍🦱|A brothel stands in the way of a new border at Partition. Vidya Balan stars.|बँटवारे की नई सरहद के रास्ते में एक कोठा आ जाता है। विद्या बालन।|2017
+vidya|Guess the song|AMI JE TOMAR|👻🎶💃|A haunting classical-style song that brings out a spirit in a palace.|एक डरावना शास्त्रीय अंदाज़ का गीत जो महल में आत्मा को जगा देता है।|Bhool Bhulaiyaa
+vidya|Characters|ISHQIYA|🔫🏜️💋|Krishna, Khalujaan and Babban, a widow and two crooks in a village.|कृष्णा, खालूजान और बब्बन, गाँव में एक विधवा और दो बदमाश।|2010
+vidya|Guess the film|MISSION MANGAL|🚀🔴👩‍🔬|Scientists send a spacecraft to Mars on a small budget.|वैज्ञानिक कम बजट में मंगल ग्रह पर यान भेजते हैं।|2019
+vidya|Guess the actor|VIDYA BALAN|🎭💃🎬|Known for The Dirty Picture, Kahaani and Paa.|द डर्टी पिक्चर, कहानी और पा के लिए मशहूर।|Actor|tophalf
+kangana|Guess the film|SIMRAN|💰🎰🇺🇸|A divorced Gujarati woman in America turns to crime for money. Kangana stars.|अमेरिका में रहने वाली तलाक़शुदा गुजराती महिला पैसों के लिए अपराध करती है। कंगना।|2017
+kangana|Emoji film|RANGOON|🚂💣🎬|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2017
+kangana|Guess the film|REVOLVER RANI|🔫👰🗳️|A gun-toting woman takes on politics in the Chambal region. Kangana stars.|बंदूक़ चलाने वाली औरत चंबल इलाक़े की राजनीति से टकराती है। कंगना।|2014
+kangana|Guess the song|LONDON THUMAKDA|💃🎶🇬🇧|A loud wedding dance number that made everyone dance at sangeets.|एक ज़ोरदार शादी का नाच-गाना जिस पर हर संगीत में सब थिरकते हैं।|Queen
+kangana|Characters|KITES|🪁🎰💃|Jay and Natasha, two lovers who run across the American desert.|जय और नताशा, अमेरिकी रेगिस्तान में भागते दो प्रेमी।|2010
+kangana|Guess the film|TEJAS|✈️🇮🇳👩‍✈️|A fighter pilot takes on a dangerous mission. Kangana Ranaut stars.|एक लड़ाकू पायलट ख़तरनाक मिशन पर निकलती है। कंगना रनौत।|2023
+kangana|Guess the actor|KANGANA RANAUT|🎭👑🎬|Winner of National Awards for Queen and Fashion.|क्वीन और फ़ैशन के लिए राष्ट्रीय पुरस्कार जीतने वाली।|Actor|lips
+irrfan|Guess the film|THE LUNCHBOX|🍱💌🚆|A mistaken lunch delivery starts a letter friendship in Mumbai.|ग़लत टिफ़िन पहुँचने से मुंबई में चिट्ठियों की दोस्ती शुरू हो जाती है।|2013
+irrfan|Guess the film|MAQBOOL|⚔️👑🌃|A Shakespeare tale set in the Mumbai underworld. Irrfan Khan stars.|मुंबई के अंडरवर्ल्ड में रचा शेक्सपियर का नाटक। इरफ़ान ख़ान।|2003
+irrfan|Emoji film|HINDI MEDIUM|🏫📚🗣️|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2017
+irrfan|Fill the dashes|ANGREZI|🏫🗣️🇬🇧|___ - MEDIUM. Hint: a father again fights over his daughter's school. (Sequel to Hindi Medium.)|___ - MEDIUM. संकेत: एक पिता फिर बेटी के स्कूल के लिए जूझता है। (हिंदी मीडियम का सीक्वल।)|2020|ANGREZI MEDIUM
+irrfan|Guess the film|MANTO|✍️📖🇮🇳|A biopic of the writer of Toba Tek Singh. Nawazuddin stars.|टोबा टेक सिंह के लेखक की बायोपिक। नवाज़ुद्दीन।|2018
+irrfan|Guess the film|BADLAPUR|🔫🕯️😡|A man waits fifteen years for revenge. Varun Dhawan and Nawazuddin.|एक आदमी बदले के लिए पंद्रह साल इंतज़ार करता है। वरुण धवन और नवाज़ुद्दीन।|2015
+irrfan|Guess the film|TEEN|👴📰🕯️|A grandfather chases a cold case of a missing child in Kolkata.|एक नाना कोलकाता में लापता बच्ची के पुराने मामले का पीछा करता है।|2016
+irrfan|Guess the actor|IRRFAN KHAN|🎭👁️🎬|Known for expressive eyes in Piku, Maqbool and Life of Pi.|पीकू, मक़बूल और लाइफ़ ऑफ़ पाई में अपनी आँखों के अभिनय के लिए मशहूर।|Actor|eyes
+irrfan|Guess the actor|NAWAZUDDIN SIDDIQUI|🎭🔫🎬|Known for Gangs of Wasseypur, Sacred Games and Kahaani.|गैंग्स ऑफ़ वासेपुर, सैक्रेड गेम्स और कहानी के लिए जाने जाते हैं।|Actor|tophalf
+abhishek|Guess the film|SARKAR RAJ|🕴️🏛️⚖️|The family of a Mumbai kingpin faces a new threat. Amitabh, Abhishek and Aishwarya.|मुंबई के दबंग परिवार पर नया ख़तरा। अमिताभ, अभिषेक और ऐश्वर्या।|2008
+abhishek|Fill the dashes|BACHCHAN|🗣️😂🏠|BOL - ___. Hint: a comedy where a lie about a name goes wrong. Ajay Devgn and Abhishek.|BOL - ___. संकेत: नाम के बारे में बोला झूठ उलटा पड़ने वाली कॉमेडी। अजय देवगन और अभिषेक।|2012|BOL BACHCHAN
+abhishek|Guess the film|HAPPY NEW YEAR|🎆💎🕺|Six misfits plan a diamond heist disguised as dancers. Shah Rukh and Abhishek.|छह नाकाम लोग नर्तक बनकर हीरे की चोरी की योजना बनाते हैं। शाहरुख़ और अभिषेक।|2014
+abhishek|Characters|RAAVAN|🔥🌲👸|Beera, Ragini and Dev, a modern retelling of the Ramayana.|बीरा, रागिनी और देव, रामायण की आधुनिक प्रस्तुति।|2010
+abhishek|Guess the song|KAJRA RE|💃👁️🎶|A famous dance song with Aishwarya Rai and Abhishek at a wedding.|ऐश्वर्या राय और अभिषेक पर फ़िल्माया शादी का मशहूर नाच गीत।|Bunty Aur Babli
+abhishek|Emoji film|REFUGEE|🏜️👦🧳|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2000
+abhishek|Guess the actor|ABHISHEK BACHCHAN|🎭🏍️🎬|Son of a legend, known for Dhoom, Guru and Bunty Aur Babli.|एक दिग्गज का बेटा, धूम, गुरु और बंटी और बबली के लिए जाना जाता है।|Actor|righthalf
+songs|Guess the song|CHAIYYA CHAIYYA|🚂🎶💃|A song danced on top of a moving train by Shah Rukh Khan and Malaika Arora.|चलती ट्रेन की छत पर शाहरुख़ ख़ान और मलाइका अरोड़ा का नाचा हुआ गीत।|Dil Se
+songs|Guess the song|KAL HO NAA HO|🌅🎶💞|A title song about living today as there may be no tomorrow.|आज में जीने की सीख देने वाला टाइटल गीत।|Kal Ho Naa Ho
+songs|Guess the song|TUJHE DEKHA TOH|🌻🎶💕|A romantic song set in mustard fields and a Swiss meadow.|सरसों के खेत और स्विस घास के मैदान में फ़िल्माया रोमांटिक गीत।|Dilwale Dulhania Le Jayenge
+songs|Guess the song|PEHLA NASHA|🥂🎶🌸|A dreamy song about the first intoxication of love.|पहले प्यार के नशे के बारे में एक सपनीला गीत।|Jo Jeeta Wohi Sikandar
+songs|Guess the song|EK PAL KA JEENA|⏳🎶🕺|A dance number that made the debut actor a star overnight.|एक नाच गीत जिसने नए अभिनेता को रातों-रात स्टार बना दिया।|Kaho Naa... Pyaar Hai
+songs|Guess the song|CHAK DE INDIA|🏑🎶🇮🇳|The title song of a film about a women hockey team.|महिला हॉकी टीम पर बनी फ़िल्म का टाइटल गीत।|Chak De India
+songs|Guess the song|SHEILA KI JAWANI|💃🎶✨|A glamorous item number starring Katrina Kaif.|कैटरीना कैफ़ पर फ़िल्माया चमक-दमक वाला आइटम गीत।|Tees Maar Khan
+songs|Guess the song|MUNNI BADNAAM HUI|🔥🎶💃|An item number that became a wedding favourite, with Malaika Arora.|मलाइका अरोड़ा पर फ़िल्माया आइटम गीत जो शादियों का पसंदीदा बना।|Dabangg
+songs|Guess the song|TUM HI HO|🌧️🎶💔|A tearful romantic ballad sung by Arijit Singh.|अरिजीत सिंह की आवाज़ में दर्द भरा रोमांटिक गीत।|Aashiqui 2
+songs|Guess the song|KABHI KABHIE|🌅🎶📖|A poetic title song sung by Mukesh.|मुकेश की आवाज़ में काव्यात्मक टाइटल गीत।|Kabhi Kabhie
+songs|Guess the song|GALLAN GOODIYAAN|💃🎶👯|A happy dance song of friends at a wedding.|शादी में दोस्तों का ख़ुशमिज़ाज नाच गीत।|Dil Dhadakne Do
+songs|Guess the song|BALAM PICHKARI|🎨🎶💦|A Holi song sung by Vishal Dadlani and Shalmali Kholgade.|विशाल ददलानी और शाल्मली खोलगड़े का गाया होली गीत।|Yeh Jawaani Hai Deewani
+songs|Guess the song|KUCH KUCH HOTA HAI|🏀🎶💘|The title song of a college love triangle.|कॉलेज के प्रेम त्रिकोण का टाइटल गीत।|Kuch Kuch Hota Hai
+songs|Guess the song|LUNGI DANCE|🕺🎶🚆|A South-Indian style dance song with Shah Rukh Khan and Deepika Padukone, end credits of a train comedy.|शाहरुख़ ख़ान और दीपिका पादुकोण का दक्षिण भारतीय अंदाज़ का नाच गीत, एक ट्रेन-कॉमेडी के अंत में।|Chennai Express
+names|Characters|LOVE AAJ KAL|⏳💕🏙️|Jai, Meera and Veer, two love stories from two eras.|जय, मीरा और वीर, दो दौर की दो प्रेम कहानियाँ।|2009
+names|Characters|ROCK ON|🎸🎤🎶|Aditya, Joe, KD and Rob, a band that broke up and meets again.|आदित्य, जो, केडी और रॉब, बिछड़ा बैंड जो फिर मिलता है।|2008
+names|Characters|WAKE UP SID|📷🏙️🍵|Sid and Aisha, a lazy boy and a writer in Mumbai.|सिड और आयशा, मुंबई में एक आलसी लड़का और एक लेखिका।|2009
+names|Characters|RAJNEETI|🗳️⚖️🔥|Prithviraj, Samar and Indu in a political family feud.|पृथ्वीराज, समर और इंदु, राजनीतिक परिवार की जंग।|2010
+names|Characters|BARFI|🥶😊🎻|Barfi, Jhilmil and Shruti, a loving story of a deaf-mute boy.|बर्फ़ी, झिलमिल और श्रुति, एक मूक-बधिर लड़के की प्यारी कहानी।|2012
+names|Characters|HUNGAMA|😂📞🏠|Nandu, Anjali and Raj, a mix-up with a daughter-in-law.|नंदू, अंजलि और राज, एक ग़लतफ़हमी से बनी कॉमेडी।|2003
+names|Characters|KAPOOR AND SONS|🏡👴📷|Arjun, Rahul and Tia, two brothers and a family secret.|अर्जुन, राहुल और टिया, दो भाई और एक पारिवारिक राज़।|2016
+names|Characters|KHOSLA KA GHOSLA|🏠⚖️😂|Kamal Kishore Khosla fights land grabbers in Delhi.|कमल किशोर खोसला दिल्ली में ज़मीन हड़पने वालों से लड़ता है।|2006
+names|Characters|PIKU|🚗🍽️👨‍👧|Piku, Bhaskor and Rana on a road trip to Kolkata.|पीकू, भास्कर और राणा की कोलकाता सड़क यात्रा।|2015
+names|Characters|WELCOME|🔫🏖️😂|Uday Shetty, Majnu Bhai and Dr Ghunghroo, comic gangsters.|उदय शेट्टी, मजनू भाई और डॉ. घुंघरू, कॉमेडी गैंगस्टर।|2007
+dialogues|Dialogue film|SHOLAY|🐎🔫🏜️|"Kitne aadmi the?" Which film has this line?|"कितने आदमी थे?" यह संवाद किस फ़िल्म का है?|1975
+dialogues|Dialogue film|DEEWAR|🏢🧱💰|"Mere paas maa hai." Which film has this line?|"मेरे पास माँ है।" यह संवाद किस फ़िल्म का है?|1975
+dialogues|Dialogue film|OM SHANTI OM|🔥🎬💫|"Ek chutki sindoor ki keemat tum kya jaano." Which film?|"एक चुटकी सिंदूर की क़ीमत तुम क्या जानो।" किस फ़िल्म का संवाद?|2007
+dialogues|Dialogue film|DABANGG|😎👮🕶️|"Thappad se darr nahi lagta sahab, pyaar se lagta hai." Which film?|"थप्पड़ से डर नहीं लगता साहब, प्यार से लगता है।" किस फ़िल्म का संवाद?|2010
+dialogues|Dialogue film|DILWALE DULHANIA LE JAYENGE|🚆🌻💞|"Ja Simran ja, jee le apni zindagi." Which film?|"जा सिमरन जा, जी ले अपनी ज़िंदगी।" किस फ़िल्म का संवाद?|1995
+dialogues|Dialogue film|MUGHAL E AZAM|👑🏰💃|"Salim tujhe marne nahi dega aur hum anarkali tujhe jeene nahi denge." Which film?|"सलीम तुझे मरने नहीं देगा और हम अनारकली तुझे जीने नहीं देंगे।" किस फ़िल्म का संवाद?|1960
+dialogues|Dialogue film|DON|🕶️💼🌃|"Don ko pakadna mushkil hi nahi, namumkin hai." Which film?|"डॉन को पकड़ना मुश्किल ही नहीं, नामुमकिन है।" किस फ़िल्म का संवाद?|2006
+dialogues|Dialogue film|DEVDAS|🍷🏚️💔|"Kaun kambakht bardasht karne ke liye peeta hai." Which film?|"कौन कम्बख़्त बर्दाश्त करने के लिए पीता है।" किस फ़िल्म का संवाद?|2002
+dialogues|Dialogue film|JAB WE MET|🚆🧳😄|"Main apni favourite hoon." Which film?|"मैं अपनी फ़ेवरेट हूँ।" किस फ़िल्म का संवाद?|2007
+dialogues|Dialogue film|CHAK DE INDIA|🏑🇮🇳💪|"Sattar minute hain tumhare paas." Which film?|"सत्तर मिनट हैं तुम्हारे पास।" किस फ़िल्म का संवाद?|2007
+dialogues|Dialogue film|KUCH KUCH HOTA HAI|🏀💘|"Pyaar dosti hai." Which film?|"प्यार दोस्ती है।" किस फ़िल्म का संवाद?|1998

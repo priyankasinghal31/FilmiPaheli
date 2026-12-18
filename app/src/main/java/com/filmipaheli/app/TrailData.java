@@ -45,8 +45,11 @@ public final class TrailData {
         public final int number;
         public final Zone zone;
         public final Puzzle puzzle;
+        /** eyes, lips, tophalf, lefthalf, righthalf or empty (no photo crop). */
+        public final String crop;
 
-        Level(int number, Zone zone, Puzzle puzzle) {
+        Level(int number, Zone zone, Puzzle puzzle, String crop) {
+            this.crop = crop;
             this.number = number;
             this.zone = zone;
             this.puzzle = puzzle;
@@ -117,7 +120,7 @@ public final class TrailData {
             zone.last = number;
             Puzzle p = new Puzzle(PACK + "-" + number, PACK, a.getString("answer"), a.getString("emoji"),
                     a.getString("clue"), a.optString("clueHi", null), a.getString("type"), a.optString("source", ""));
-            levels.add(new Level(number, zone, p));
+            levels.add(new Level(number, zone, p, a.optString("crop", "")));
         }
     }
 

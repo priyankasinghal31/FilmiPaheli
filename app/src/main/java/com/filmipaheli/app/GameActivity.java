@@ -200,6 +200,7 @@ public class GameActivity extends AppCompatActivity {
                     daily ? getString(R.string.daily_puzzle) : getString(R.string.puzzle_count, index + 1, inPack.size()));
         }
         ((TextView) findViewById(R.id.emojiText)).setText(puzzle.emoji);
+        showActorCrop();
         ((TextView) findViewById(R.id.clueText)).setText(puzzle.clueFor(hindi));
         ((TextView) findViewById(R.id.chipCat)).setText(puzzle.category);
         TextView year = findViewById(R.id.chipYear);
@@ -609,5 +610,40 @@ public class GameActivity extends AppCompatActivity {
     protected void onDestroy() {
         handler.removeCallbacksAndMessages(null);
         super.onDestroy();
+    }
+
+    /**
+     * "Guess the actor" trail levels show only a part of a photo (eyes, lips ...) when the
+     * app contains a licensed picture named res/drawable-nodpi/actor_<name>.jpg; otherwise the
+     * text clue is used.
+     */
+    private void showActorCrop() {
+        android.widget.ImageView view = findViewById(R.id.actorImage);
+        view.setVisibility(View.GONE);
+        if (trailLevel <= 0) return;
+        String crop = TrailData.get(this).level(trailLevel).crop;
+        if (crop == null || crop.isEmpty()) return;
+        String name = "actor_" + puzzle.answer.toLowerCase(java.util.Locale.ROOT).replace(' ', '_');
+        int res = getResources().getIdentifier(name, "drawable", getPackageName());
+        if (res == 0) return;
+        try {
+            android.graphics.Bitmap src = android.graphics.BitmapFactory.decodeResource(getResources(), res);
+            if (src == null) return;
+            int w = src.getWidth(), h = src.getHeight();
+            int x = 0, y = 0, cw = w, ch = h;
+            switch (crop) {
+                case "eyes": y = h * 25 / 100; ch = h * 20 / 100; x = w * 10 / 100; cw = w * 80 / 100; break;
+                case "lips": y = h * 58 / 100; ch = h * 18 / 100; x = w * 25 / 100; cw = w * 50 / 100; break;
+                case "tophalf": ch = h / 2; break;
+                case "lefthalf": cw = w / 2; break;
+                case "righthalf": x = w / 2; cw = w - x; break;
+                default: return;
+            }
+            view.setImageBitmap(android.graphics.Bitmap.createBitmap(src, x, y, cw, ch));
+            view.setVisibility(View.VISIBLE);
+            findViewById(R.id.emojiText).setVisibility(View.GONE);
+        } catch (RuntimeException | OutOfMemoryError e) {
+            view.setVisibility(View.GONE);
+        }
     }
 }

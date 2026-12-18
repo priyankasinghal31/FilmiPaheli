@@ -1,0 +1,39 @@
+@zone|rani|Rani Mukerji|रानी मुखर्जी|#2B0F0F|#8C1D1D|#FF9B9B
+@zone|kajol|Kajol|काजोल|#1A0F2B|#4B2A9A|#B79BFF
+@zone|anil|Anil Kapoor|अनिल कपूर|#1F2B0F|#5B8A1D|#C8FF7C
+@zone|sunny|Sunny Deol|सनी देओल|#2B170F|#8A3E1D|#FFB07C
+rani|Fill the dashes|HADIPPA|🏏💃🎶|DIL - BOLE - ___. Hint: a Punjabi girl who loves cricket disguises herself as a boy. Shahid Kapoor and Rani Mukerji.|DIL - BOLE - ___. संकेत: क्रिकेट की शौक़ीन पंजाबी लड़की लड़का बनकर खेलती है। शाहिद कपूर और रानी मुखर्जी।|2009|DIL BOLE HADIPPA
+rani|Guess the film|HICHKI|🍎🏫😊|A teacher with Tourette syndrome teaches difficult students. Rani Mukerji stars.|टूरेट सिंड्रोम वाली शिक्षिका मुश्किल छात्रों को पढ़ाती है। रानी मुखर्जी।|2018
+rani|Emoji film|PAHELI|👻💍🏜️🐪|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2005
+rani|Guess the film|LAGA CHUNARI MEIN DAAG|🧣👭🌆|Two sisters from Varanasi and Mumbai. Rani Mukerji, Konkona Sen Sharma and Abhishek Bachchan.|वाराणसी और मुंबई की दो बहनें। रानी मुखर्जी, कोंकणा सेन शर्मा और अभिषेक बच्चन।|2007
+rani|Guess the actor|RANI MUKERJI|🎬🗣️🌹|Known for her deep voice, she played a teacher in Black and a cop in Mardaani.|अपनी गहरी आवाज़ के लिए मशहूर, उन्होंने ब्लैक में टीचर और मर्दानी में पुलिस अफ़सर का किरदार निभाया।|Actor|lips
+rani|Guess the film|CHORI CHORI CHUPKE CHUPKE|🤫👶💍|A couple hires a woman to have their baby. Salman Khan, Preity Zinta and Rani Mukerji.|एक जोड़ा बच्चे के लिए एक औरत को चुनता है। सलमान ख़ान, प्रीति ज़िंटा और रानी मुखर्जी।|2001
+rani|Guess the film|MRS CHATTERJEE VS NORWAY|👩‍👧‍👦🇳🇴⚖️|A mother fights a foreign country to get her children back. Rani Mukerji stars.|एक माँ विदेशी देश से अपने बच्चे वापस पाने की लड़ाई लड़ती है। रानी मुखर्जी।|2023
+rani|Guess the film|RAJA KI AAYEGI BARAAT|🐴👰💔|Rani Mukerji's first film, about a girl and a wedding gone wrong.|रानी मुखर्जी की पहली फ़िल्म, एक लड़की और एक बिगड़ी हुई शादी की कहानी।|1997
+rani|Guess the film|MARDAANI TWO|👮‍♀️🔪🏙️|A fearless cop hunts a young serial killer in Kota. Rani Mukerji stars.|एक निडर पुलिस अफ़सर कोटा में एक युवा सीरियल किलर का पीछा करती है। रानी मुखर्जी।|2019
+rani|Emoji film|HAR DIL JO PYAAR KAREGA|💞📱🎶|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2000
+kajol|Fill the dashes|AUR HUM|💑🛬🌍|U - ME - ___ - ___. Hint: Ajay Devgn directed this love story told on a flight. Kajol stars.|U - ME - ___ - ___. संकेत: विमान में कही गई प्रेम कहानी, अजय देवगन ने निर्देशन किया। काजोल।|2008|U ME AUR HUM
+kajol|Guess the film|HELICOPTER EELA|🚁👩‍👦🎓|A single mother goes back to college to be near her son. Kajol stars.|एक अकेली माँ बेटे के पास रहने के लिए कॉलेज में दाख़िला लेती है। काजोल।|2018
+kajol|Emoji film|TRIBHANGA|👩‍👧🖋️🎭💃|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2021
+kajol|Guess the film|GUNDARAJ|🔫🌾👊|An action drama of village justice. Ajay Devgn and Kajol.|गाँव के इंसाफ़ पर बनी एक्शन फ़िल्म। अजय देवगन और काजोल।|1995
+kajol|Guess the actor|KAJOL|👁️💚🎬|Daughter of Tanuja, famous for her expressive eyes and the role of Anjali and Simran.|तनुजा की बेटी, अपनी बोलती आँखों और अंजलि व सिमरन के किरदारों के लिए मशहूर।|Actor|eyes
+kajol|Guess the film|SALAAM VENKY|👩‍👦🏥💞|A mother and her son who has a muscle disease. Kajol and Vishal Jethwa.|एक माँ और उसका बेटा जिसे मांसपेशियों की बीमारी है। काजोल और विशाल जेठवा।|2022
+kajol|Emoji film|TOONPUR KA SUPERHERO|🦸‍♂️📺🎬🐱|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2010
+anil|Guess the film|NAYAK|🏛️📺⏰|A young reporter becomes Chief Minister for one day. Anil Kapoor and Rani Mukerji.|एक युवा पत्रकार एक दिन का मुख्यमंत्री बनता है। अनिल कपूर और रानी मुखर्जी।|2001
+anil|Guess the film|WAZIR|♟️🕵️🔫|A chess player and a police officer become friends after a tragedy. Amitabh Bachchan and Farhan Akhtar.|शतरंज का खिलाड़ी और पुलिस अफ़सर एक त्रासदी के बाद दोस्त बनते हैं। अमिताभ बच्चन और फ़रहान अख़्तर।|2016
+anil|Emoji film|FANNEY KHAN|🎤👩‍👧🚁🎶|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2018
+anil|Guess the song|EK LADKI KO DEKHA TOH AISA LAGA|🎶💘🌾|A tender love song sung by Kumar Sanu, shown on Anil Kapoor and Manisha Koirala.|कुमार सानू की आवाज़ में कोमल प्रेम गीत, अनिल कपूर और मनीषा कोइराला पर फ़िल्माया गया।|1942 A Love Story
+anil|Guess the actor|ANIL KAPOOR|🕺🌟👌|His catchword is Jhakaas, and he starred in Mr India and Nayak.|उनका तकियाकलाम झक्कास है, और वे मिस्टर इंडिया व नायक में दिखे।|Actor|eyes
+anil|Guess the film|NINETEEN FORTY TWO A LOVE STORY|🌄🎶💞|A love story during the freedom struggle of 1942. Anil Kapoor and Manisha Koirala.|1942 के आज़ादी के आंदोलन के दौर की प्रेम कहानी। अनिल कपूर और मनीषा कोइराला।|1994
+anil|Guess the film|MERI JUNG|⚖️🔥👨‍⚖️|A lawyer fights for justice in a family drama. Anil Kapoor, Meenakshi Seshadri and Javed Jaffrey.|इंसाफ़ के लिए लड़ने वाले वकील की पारिवारिक कहानी। अनिल कपूर, मीनाक्षी शेषाद्रि और जावेद जाफ़री।|1985
+anil|Guess the film|THAKSHAK|💣🏝️🌴|A man and a woman get caught in a terror plot and a love story. Ajay Devgn and Tabu.|एक आदमी और औरत आतंकी साज़िश और प्रेम में फँसते हैं। अजय देवगन और तब्बू।|1999
+sunny|Guess the film|GHAYAL|🔥⚖️🏍️|A boxer-turned-hero fights those who killed his brother. Sunny Deol in a Rajkumar Santoshi film.|भाई के हत्यारों से लड़ता पूर्व मुक्केबाज़। राजकुमार संतोषी की फ़िल्म, सनी देओल।|1990
+sunny|Fill the dashes|AGAIN|💥🔫🌆|GHAYAL - ONCE - ___. Hint: Sunny Deol returns as the angry hero of an old hit, decades later.|GHAYAL - ONCE - ___. संकेत: पुरानी हिट का ग़ुस्सैल नायक दशकों बाद सनी देओल के रूप में लौटता है।|2016|GHAYAL ONCE AGAIN
+sunny|Emoji film|DACAIT|🐎🔫🌵🔥|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|1987
+sunny|Guess the actor|SUNNY DEOL|💪🔥🇮🇳|His Dhai kilo ka haath dialogue is famous, and he is Dharmendra's son.|उनका ढाई किलो का हाथ वाला संवाद मशहूर है, और वे धर्मेंद्र के बेटे हैं।|Actor|eyes
+sunny|Guess the film|NARSIMHA|🦁💥⚖️|A man is wrongly blamed and rises to fight a corrupt system. Sunny Deol and Urmila Matondkar.|ग़लत इल्ज़ाम झेलता आदमी भ्रष्ट व्यवस्था से लड़ने उठता है। सनी देओल और उर्मिला मातोंडकर।|1991
+sunny|Guess the film|I LOVE NY|🗽💘🚕|A mix of romance and mix-ups in New York. Sunny Deol and Kangana Ranaut.|न्यूयॉर्क में रोमांस और गड़बड़ियाँ। सनी देओल और कंगना रनौत।|2015
+sunny|Guess the film|ARJUN|🏙️🔫💥|A young man fights for his city and his brother. Sunny Deol and Rahul Rawail.|एक नौजवान अपने शहर और भाई के लिए लड़ता है। सनी देओल।|1985
+sunny|Guess the film|INDIAN|🇮🇳🔫💥|A police officer takes on terrorists with all his might. Sunny Deol and Shilpa Shetty.|एक पुलिस अफ़सर पूरी ताक़त से आतंकियों का सामना करता है। सनी देओल और शिल्पा शेट्टी।|2001
+sunny|Guess the film|ZIDDI|🔥🥊💪|A fiery man takes revenge for a loss. Sunny Deol and Raveena Tandon.|एक ग़ुस्सैल आदमी नुक़सान का बदला लेता है। सनी देओल और रवीना टंडन।|1997
+sunny|Guess the film|YAMLA PAGLA DEEWANA TWO|🌾👨‍👦🎶|The Deol family returns for a sequel full of laughs. Dharmendra, Sunny and Bobby Deol.|देओल परिवार हँसी से भरे सीक्वल के साथ लौटता है। धर्मेंद्र, सनी और बॉबी देओल।|2013

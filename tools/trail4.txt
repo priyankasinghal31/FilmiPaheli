@@ -1,0 +1,55 @@
+@zone|devanand|Dev Anand|देव आनंद|#0F1F2B|#2A6B8A|#9BE3FF
+@zone|dilip|Dilip Kumar|दिलीप कुमार|#1A1A1A|#4A4A4A|#E0E0E0
+@zone|shahid|Shahid Kapoor|शाहिद कपूर|#0F0F2B|#2A2A8A|#9B9BFF
+@zone|varun|Varun Dhawan|वरुण धवन|#2B240F|#8A6B1D|#FFE07C
+@zone|ayushmann|Ayushmann Khurrana|आयुष्मान खुराना|#0F2B1F|#1D8A52|#9BFFC8
+@zone|shammi|Shammi Kapoor|शम्मी कपूर|#2B0F20|#8A1D58|#FF9BD2
+devanand|Fill the dashes|HARE KRISHNA|🕉️🎸🏔️|HARE - RAMA - ___ - ___. Hint: Dev Anand's film about hippies in Nepal, with Zeenat Aman.|HARE - RAMA - ___ - ___. संकेत: नेपाल में हिप्पियों पर देव आनंद की फ़िल्म, ज़ीनत अमान के साथ।|1971|HARE RAMA HARE KRISHNA
+devanand|Guess the film|TAXI DRIVER|🚕🌃💞|A taxi driver in Bombay becomes a hero. Dev Anand and Kalpana Kartik.|बॉम्बे का टैक्सी ड्राइवर नायक बन जाता है। देव आनंद और कल्पना कार्तिक।|1954
+devanand|Emoji film|CID|🕵️🌃🔫|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|1956
+devanand|Guess the song|DUM MARO DUM|🌿🎶💨|A hippie anthem sung by Asha Bhosle, shown on Zeenat Aman.|आशा भोसले की आवाज़ में हिप्पी गीत, ज़ीनत अमान पर फ़िल्माया गया।|Hare Rama Hare Krishna
+devanand|Guess the actor|DEV ANAND|🧣🎩😎|The evergreen star with a famous tilted head and a love for black coats.|सदाबहार सितारा, झुके हुए सिर की अदा और काले कोट के शौक़ीन।|Actor|tophalf
+devanand|Guess the film|KAALA PANI|⛓️🌊🕵️|A son tries to free his father who is in jail for a crime he did not do. Dev Anand and Madhubala.|एक बेटा अपने बेगुनाह पिता को जेल से छुड़ाने की कोशिश करता है। देव आनंद और मधुबाला।|1958
+devanand|Guess the film|JOHNNY MERA NAAM|🕵️💎🎶|Two brothers, a jewel theft and a famous song. Dev Anand and Hema Malini.|दो भाई, हीरों की चोरी और एक मशहूर गाना। देव आनंद और हेमा मालिनी।|1970
+devanand|Guess the film|PAYING GUEST|🏠💞🎶|A lawyer rents a room and finds love. Dev Anand and Nutan.|एक वकील कमरा किराये पर लेता है और प्यार पा जाता है। देव आनंद और नूतन।|1957
+devanand|Guess the film|DES PARDES|🇬🇧🛫💰|A man who sends people abroad is caught in a trap. Dev Anand and Tina Munim.|लोगों को विदेश भेजने वाला आदमी जाल में फँसता है। देव आनंद और टीना मुनीम।|1978
+devanand|Guess the song|KHOYA KHOYA CHAND|🌙🎶🌌|A moon-gazing song sung by Mohammed Rafi, shown on Dev Anand and Waheeda Rehman.|चाँद को निहारता गाना, मोहम्मद रफ़ी की आवाज़ में, देव आनंद और वहीदा रहमान पर फ़िल्माया गया।|Kaala Bazar
+dilip|Guess the film|SHAKTI|⚖️👨‍👦🔥|A cop father and his son on opposite sides of the law. Dilip Kumar and Amitabh Bachchan.|पुलिसवाला पिता और क़ानून के दूसरी तरफ़ खड़ा बेटा। दिलीप कुमार और अमिताभ बच्चन।|1982
+dilip|Guess the film|RAM AUR SHYAM|👯‍♂️🐯🌾|Twin brothers, one bold and one timid. Dilip Kumar in a double role.|जुड़वाँ भाई, एक निडर और एक डरपोक। दिलीप कुमार दोहरी भूमिका में।|1967
+dilip|Emoji film|AAN|⚔️👑🐎|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|1952
+dilip|Guess the song|MADHUBAN MEIN RADHIKA NAACHE|🎶💃🎻|A classical song that remains a favourite on Dilip Kumar's screen.|एक शास्त्रीय गीत जो दिलीप कुमार के पर्दे का पसंदीदा गाना रहा है।|Kohinoor
+dilip|Guess the actor|DILIP KUMAR|🎭🕊️👑|Called the Tragedy King, he starred in Mughal-e-Azam and Devdas.|ट्रैजेडी किंग कहलाए, मुग़ल-ए-आज़म और देवदास में दिखे।|Actor|tophalf
+dilip|Guess the film|SAUDAGAR|🤝💔🌾|Two old friends turned enemies. Dilip Kumar and Raaj Kumar.|दो पुराने दोस्त जो दुश्मन बन गए। दिलीप कुमार और राज कुमार।|1991
+dilip|Guess the film|VIDHAATA|⚖️💪🏜️|A big drama of crime and family. Dilip Kumar, Sanjay Dutt and Shammi Kapoor.|अपराध और परिवार की बड़ी कहानी। दिलीप कुमार, संजय दत्त और शम्मी कपूर।|1982
+dilip|Guess the film|LEADER|🏛️💞🎶|A student leader and a political drama. Dilip Kumar and Vyjayanthimala.|एक छात्र नेता और राजनीतिक कहानी। दिलीप कुमार और वैजयंतीमाला।|1964
+dilip|Emoji film|KOHINOOR|💎👑🎶|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|1960
+dilip|Guess the film|PAIGHAAM|🏭✊💞|A story of workers and owners. Dilip Kumar and Vyjayanthimala.|मज़दूरों और मालिकों की कहानी। दिलीप कुमार और वैजयंतीमाला।|1959
+shahid|Guess the film|ISHQ VISHK|🎓💘😢|A college love triangle, Shahid Kapoor's first film with Amrita Rao.|कॉलेज का प्रेम त्रिकोण, शाहिद कपूर की पहली फ़िल्म, अमृता राव के साथ।|2003
+shahid|Guess the film|MAUSAM|✈️💞🌤️|A pilot and a girl, and a love story across years and borders. Shahid Kapoor and Sonam Kapoor.|एक पायलट और लड़की की सालों और सरहदों में फैली प्रेम कहानी। शाहिद कपूर और सोनम कपूर।|2011
+shahid|Emoji film|SHAANDAAR|🎩👰🏝️|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2015
+shahid|Guess the actor|SHAHID KAPOOR|🕺💘🔥|He played Aditya in Jab We Met and Tommy Singh in a bold film on Punjab.|उन्होंने जब वी मेट में आदित्य और पंजाब पर बनी फ़िल्म में टॉमी सिंह का किरदार निभाया।|Actor|eyes
+shahid|Fill the dashes|METER CHALU|💡🏭⚖️|BATTI - GUL - ___ - ___. Hint: a lawyer fights for a village with huge electricity bills.|BATTI - GUL - ___ - ___. संकेत: एक वकील भारी बिजली बिलों से परेशान गाँव के लिए लड़ता है।|2018|BATTI GUL METER CHALU
+shahid|Guess the film|RANGOON|🚂🎬🌲|A film star, her producer and a soldier during the Second World War. Kangana, Shahid and Saif.|एक अभिनेत्री, उसका निर्माता और द्वितीय विश्व युद्ध का एक सिपाही। कंगना, शाहिद और सैफ़।|2017
+shahid|Guess the film|CHANCE PE DANCE|💃🎬🌟|A boy from Delhi comes to Mumbai to be a star. Shahid Kapoor and Genelia.|दिल्ली का लड़का सितारा बनने मुंबई आता है। शाहिद कपूर और जेनेलिया।|2010
+shahid|Guess the film|TERI BAATON MEIN AISA ULAJH JIYA|🤖💘🌍|A man falls for a robot. Shahid Kapoor and Kriti Sanon.|एक आदमी रोबोट से प्यार कर बैठता है। शाहिद कपूर और कृति सैनन।|2024
+varun|Guess the film|MAIN TERA HERO|🐶🎬💘|A loud comedy with a lover and a dog. Varun Dhawan, Ileana D'Cruz and Nargis Fakhri.|प्यार और कुत्ते वाली शोर-शराबे की कॉमेडी। वरुण धवन, इलियाना और नरगिस फ़ाख़री।|2014
+varun|Guess the film|OCTOBER|🌼🏨😢|A hotel intern and a friend in a coma. Varun Dhawan and Banita Sandhu.|होटल में काम करने वाला युवक और कोमा में पड़ी दोस्त। वरुण धवन और बनिता संधू।|2018
+varun|Emoji film|SUI DHAAGA|🧵🪡🇮🇳|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2018
+varun|Guess the actor|VARUN DHAWAN|🕺💪😄|Son of a famous director, he debuted in Student of the Year.|एक मशहूर निर्देशक के बेटे, उन्होंने स्टूडेंट ऑफ़ द ईयर से शुरुआत की।|Actor|lips
+varun|Guess the film|STREET DANCER THREE D|💃🎧🇬🇧|Dance crews clash in London. Varun Dhawan and Shraddha Kapoor.|लंदन में नृत्य दलों का मुक़ाबला। वरुण धवन और श्रद्धा कपूर।|2020
+varun|Guess the film|BAWAAL|🌍💑🌃|A couple's trip through Europe and old wars. Varun Dhawan and Janhvi Kapoor.|एक जोड़े की यूरोप यात्रा और पुराने युद्धों की यादें। वरुण धवन और जाह्नवी कपूर।|2023
+varun|Guess the film|ABCD TWO|🕺🏆🇺🇸|A dance group from Mumbai goes to Las Vegas. Varun Dhawan and Shraddha Kapoor.|मुंबई का नृत्य दल लास वेगास जाता है। वरुण धवन और श्रद्धा कपूर।|2015
+ayushmann|Guess the film|ARTICLE FIFTEEN|⚖️🏘️🔦|A police officer fights caste discrimination in a village. Ayushmann Khurrana stars.|एक पुलिस अफ़सर गाँव में जातिगत भेदभाव से लड़ता है। आयुष्मान खुराना।|2019
+ayushmann|Guess the film|AN ACTION HERO|🎬🔫🌍|A film star runs from the people after him. Ayushmann Khurrana stars.|एक फ़िल्म स्टार अपने पीछे पड़े लोगों से भागता है। आयुष्मान खुराना।|2022
+ayushmann|Emoji film|CHANDIGARH KARE AASHIQUI|💪💘🏋️🌆|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2021
+ayushmann|Guess the film|NAUTANKI SAALA|🎭🌈💘|A man in a theatre group, a love triangle and a twist. Ayushmann Khurrana.|थिएटर समूह का एक आदमी, प्रेम त्रिकोण और मोड़। आयुष्मान खुराना।|2013
+ayushmann|Guess the actor|AYUSHMANN KHURRANA|🎤😁🎬|He sang before acting and made his name with a film about donating something.|उन्होंने अभिनय से पहले गाया और एक दान पर बनी फ़िल्म से नाम कमाया।|Actor|lips
+ayushmann|Guess the film|MERI PYAARI BINDU|💽🎤💞|Two childhood friends and a mix tape of songs. Ayushmann Khurrana and Parineeti Chopra.|बचपन के दो दोस्त और गानों का एक कैसेट। आयुष्मान खुराना और परिणीति चोपड़ा।|2017
+shammi|Guess the film|BRAHMACHARI|🕺👶🎶|A man adopts three orphans and falls in love. Shammi Kapoor, Rajshree and Mumtaz.|एक आदमी तीन अनाथ बच्चों को अपनाता है और प्यार में पड़ता है। शम्मी कपूर, राजश्री और मुमताज़।|1968
+shammi|Guess the film|AN EVENING IN PARIS|🗼🌃💃|A rich man, twin sisters and a trip to Paris. Shammi Kapoor and Sharmila Tagore.|अमीर आदमी, जुड़वाँ बहनें और पेरिस की यात्रा। शम्मी कपूर और शर्मिला टैगोर।|1967
+shammi|Emoji film|JANWAR|🐒🏔️🎶|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|1965
+shammi|Guess the song|YAHOO CHAHE KOI MUJHE JUNGLEE KAHE|🎶🏔️🕺|A famous wild shout of a song by Mohammed Rafi, shown on Shammi Kapoor in the snow.|मोहम्मद रफ़ी की आवाज़ में एक मशहूर चीख़ भरा गीत, बर्फ़ में शम्मी कपूर पर फ़िल्माया गया।|Junglee
+shammi|Guess the actor|SHAMMI KAPOOR|🕺🧣🎸|The original rebel star of Hindi cinema, known for his wild dancing style.|हिंदी सिनेमा का पहला बाग़ी सितारा, अपने जोशीले नृत्य के लिए मशहूर।|Actor|righthalf
+shammi|Guess the film|PROFESSOR|🎓👴🎶|A man disguises himself as an old teacher to get a job. Shammi Kapoor and Lalita Pawar.|एक आदमी नौकरी के लिए बुज़ुर्ग शिक्षक का भेस बनाता है। शम्मी कपूर और ललिता पवार।|1962
+shammi|Guess the film|CHINA TOWN|🏮🌃🎶|A double role and a mystery in a Chinese quarter. Shammi Kapoor and Shakila.|दोहरी भूमिका और चाइनीज़ मोहल्ले का रहस्य। शम्मी कपूर और शकीला।|1962
+shammi|Guess the film|DIL DEKE DEKHO|💞🎶🌆|A romantic musical comedy. Shammi Kapoor and Asha Parekh.|रोमांटिक संगीतमय कॉमेडी। शम्मी कपूर और आशा पारेख।|1959

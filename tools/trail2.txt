@@ -1,0 +1,48 @@
+# Puzzle Trail, phase 1: more zones. Film levels use films that are mostly not in the home packs.
+# Types: Fill the dashes, Guess the song, Guess the actor, Guess the film, Emoji film, Dialogue film, Characters
+# Field 8 (optional): for Fill the dashes the full film title, for Guess the actor the picture area to show.
+@zone|ajay|Ajay Devgn|अजय देवगन|#0E1B2E|#1F4E79|#5BC0F8
+@zone|kareena|Kareena Kapoor|करीना कपूर|#2B0F1F|#A83279|#FF8AD8
+@zone|katrina|Katrina Kaif|कैटरीना कैफ़|#2B1A0F|#B5651D|#FFC48A
+@zone|priyanka|Priyanka Chopra|प्रियंका चोपड़ा|#0F2B24|#1D8A6F|#7CFFD4
+ajay|Fill the dashes|PYAAR DE|💘🍷👨‍👧|DE - DE - ___ - ___. Hint: a man in his fifties falls for a much younger woman.|DE - DE - ___ - ___. संकेत: पचास साल का आदमी एक बहुत छोटी उम्र की लड़की से प्यार कर बैठता है।|2019|DE DE PYAAR DE
+ajay|Guess the film|COMPANY|🏙️💼🔫|Two friends build a crime empire in Mumbai. Ajay Devgn, Vivek Oberoi and Mohanlal.|मुंबई में अपराध का साम्राज्य बनाने वाले दो दोस्तों की कहानी। अजय देवगन, विवेक ओबेरॉय और मोहनलाल।|2002
+ajay|Emoji film|SON OF SARDAAR|🧔🏍️🏠🔫|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2012
+ajay|Guess the song|PEE LOON|🎶🌧️💞|A romantic song sung by Mohit Chauhan, shown on Emraan Hashmi and Prachi Desai.|मोहित चौहान की आवाज़ में रोमांटिक गाना, इमरान हाशमी और प्राची देसाई पर फ़िल्माया गया।|Once Upon a Time in Mumbaai
+ajay|Guess the actor|AJAY DEVGN|🕶️🏍️🔥|He began with a stunt on two bikes, became Singham and is married to Kajol.|उन्होंने दो बाइक पर खड़े होकर शुरुआत की, सिंघम बने और उनकी शादी काजोल से हुई है।|Actor|eyes
+ajay|Guess the film|APHARAN|🚗😰🔫|A kidnapping business in Bihar. Ajay Devgn and Bipasha Basu in a Prakash Jha film.|बिहार में अपहरण का धंधा। प्रकाश झा की फ़िल्म, अजय देवगन और बिपाशा बसु।|2005
+ajay|Fill the dashes|JACKSON|🕶️💥🔫|ACTION - ___. Hint: Ajay Devgn in a dual role in a Prabhu Deva film with Sonakshi Sinha.|ACTION - ___. संकेत: प्रभु देवा की फ़िल्म में अजय देवगन की दोहरी भूमिका, सोनाक्षी सिन्हा साथ हैं।|2014|ACTION JACKSON
+ajay|Emoji film|GANGAAJAL|🌊🚔⚖️🔥|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2003
+ajay|Guess the film|SHIVAAY|🏔️👧⚡|A mountaineer tries to save his daughter in Bulgaria. Ajay Devgn directed and starred.|एक पर्वतारोही बुल्गारिया में अपनी बेटी को बचाने की कोशिश करता है। अजय देवगन ने निर्देशन भी किया।|2016
+ajay|Guess the film|BAADSHAAHO|👑🛡️🌇|A team goes after treasure during the Emergency. Ajay Devgn, Emraan Hashmi and Ileana D'Cruz.|आपातकाल के दौरान ख़ज़ाने के पीछे निकली टोली। अजय देवगन, इमरान हाशमी और इलियाना।|2017
+kareena|Fill the dashes|MEDIUM|✈️🎓🇬🇧|ANGREZI - ___. Hint: Irrfan Khan's last film, a father dreams of London for his daughter.|ANGREZI - ___. संकेत: इरफ़ान ख़ान की आख़िरी फ़िल्म, पिता बेटी को लंदन भेजने का सपना देखता है।|2020|ANGREZI MEDIUM
+kareena|Guess the film|HEROINE|🎬💔🌟|A film star's rise and fall in the film industry. Kareena Kapoor stars in a Madhur Bhandarkar film.|फ़िल्म जगत में एक अभिनेत्री का उत्थान और पतन। मधुर भंडारकर की फ़िल्म, करीना कपूर।|2012
+kareena|Emoji film|TASHAN|🧨👠🚗🏙️|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2008
+kareena|Guess the song|HALKAT JAWANI|💃🔥🎶|An item song from the film about a fading star, shown on Kareena Kapoor.|एक फ़िल्म का आइटम गाना जो ढलती हुई अभिनेत्री पर बनी है, करीना कपूर पर फ़िल्माया गया।|Heroine
+kareena|Characters|KI AND KA|🏠👔💘|Kabir and Kia, a couple who swap the roles of house and office. Arjun Kapoor and Kareena Kapoor.|कबीर और किया, घर और दफ़्तर की भूमिकाएँ बदल देने वाला जोड़ा। अर्जुन कपूर और करीना कपूर।|2016
+kareena|Guess the actor|KAREENA KAPOOR|💄🌹✨|She played Poo, Geet and Chameli, and comes from the Kapoor film family.|उन्होंने पूजा, गीत और चमेली जैसे किरदार निभाए और वे कपूर फ़िल्म परिवार से हैं।|Actor|lips
+kareena|Emoji film|FIDA|💘🔫👬|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2004
+kareena|Guess the film|KURBAAN|🏫💣🌃|A thriller about a college professor and a dangerous secret. Saif Ali Khan, Kareena Kapoor and Vivek Oberoi.|एक कॉलेज प्रोफ़ेसर और एक ख़तरनाक राज़ की रोमांचक कहानी। सैफ़ अली ख़ान, करीना कपूर और विवेक ओबेरॉय।|2009
+kareena|Guess the film|CHAMELI|🌧️🌃💬|One rainy night, a banker meets a street woman. Kareena Kapoor and Rahul Bose.|एक बरसात की रात एक बैंकर की मुलाक़ात एक सड़क की औरत से होती है। करीना कपूर और राहुल बोस।|2004
+kareena|Guess the film|DEV|🕊️🔥🏙️|A police commissioner and a riot case that tears a city apart. Amitabh Bachchan, Om Puri and Kareena Kapoor.|एक पुलिस आयुक्त और दंगे का मामला जो शहर को हिला देता है। अमिताभ बच्चन, ओम पुरी और करीना कपूर।|2004
+katrina|Fill the dashes|DEKHO|⏳💑🗼|BAAR - BAAR - ___. Hint: a man gets glimpses of his future wedding. Sidharth Malhotra and Katrina Kaif.|BAAR - BAAR - ___. संकेत: एक आदमी को अपनी आने वाली शादी की झलकें दिखती हैं। सिद्धार्थ मल्होत्रा और कैटरीना कैफ़।|2016|BAAR BAAR DEKHO
+katrina|Guess the film|NEW YORK|🗽🤝💥|Three friends are caught in a post-9/11 story. John Abraham, Neil Nitin Mukesh and Katrina Kaif.|तीन दोस्त 9/11 के बाद की एक कहानी में फँस जाते हैं। जॉन अब्राहम, नील नितिन मुकेश और कैटरीना कैफ़।|2009
+katrina|Emoji film|PHONE BHOOTH|👻📞😂🌃|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2022
+katrina|Guess the song|KALA CHASHMA|🕶️💃🎶|A wedding party hit, shown on Sidharth Malhotra and Katrina Kaif.|शादी की पार्टी का हिट गाना, सिद्धार्थ मल्होत्रा और कैटरीना कैफ़ पर फ़िल्माया गया।|Baar Baar Dekho
+katrina|Guess the film|YUVRAJ|🎻👬🎶|Two brothers, a rich father and a will. A Subhash Ghai film with Salman Khan, Anil Kapoor and Katrina Kaif.|दो भाई, अमीर पिता और एक वसीयत। सुभाष घई की फ़िल्म, सलमान ख़ान, अनिल कपूर और कैटरीना कैफ़।|2008
+katrina|Guess the actor|KATRINA KAIF|✨💃🌍|Born in Hong Kong, she played Zoya in a spy series with Salman Khan.|हॉन्गकॉन्ग में जन्मी, उन्होंने सलमान ख़ान के साथ जासूसी सीरीज़ में ज़ोया का किरदार निभाया।|Actor|eyes
+katrina|Guess the film|MERRY CHRISTMAS|🎄🌃🕵️|One Christmas night in Mumbai, a stranger meets a woman and her little girl. Katrina Kaif and Vijay Sethupathi.|क्रिसमस की रात मुंबई में एक अजनबी एक महिला और उसकी बच्ची से मिलता है। कैटरीना कैफ़ और विजय सेतुपति।|2024
+katrina|Guess the film|PHANTOM|🕵️🌍💥|Agents go after the men behind a big terror attack. Saif Ali Khan and Katrina Kaif.|एक बड़े आतंकी हमले के पीछे के लोगों के पीछे पड़े जासूस। सैफ़ अली ख़ान और कैटरीना कैफ़।|2015
+katrina|Guess the film|MAINE PYAAR KYUN KIYA|💘🤷🎬|A love story with Salman Khan, Sushmita Sen and Katrina Kaif.|सलमान ख़ान, सुष्मिता सेन और कैटरीना कैफ़ की प्रेम कहानी।|2005
+katrina|Guess the film|HELLO|📞🌃🏢|A night in a call centre goes strange. Sharman Joshi, Sohail Khan and Katrina Kaif.|एक कॉल सेंटर की रात में अजीब घटनाएँ। शरमन जोशी, सोहेल ख़ान और कैटरीना कैफ़।|2008
+priyanka|Fill the dashes|MAAF|💍☠️🕊️|SAAT - KHOON - ___. Hint: a woman and her seven husbands, based on a Ruskin Bond story.|SAAT - KHOON - ___. संकेत: एक औरत और उसके सात पति, रस्किन बॉन्ड की कहानी पर आधारित।|2011|SAAT KHOON MAAF
+priyanka|Guess the film|ANDAAZ|💘🤝🏙️|A love triangle that leaves a mark. Akshay Kumar, Lara Dutta and Priyanka Chopra.|एक प्रेम त्रिकोण जो छाप छोड़ जाता है। अक्षय कुमार, लारा दत्ता और प्रियंका चोपड़ा।|2003
+priyanka|Emoji film|DRONA|🏰🔮⚔️🌙|Which film do these emojis show?|ये इमोजी किस फ़िल्म को दिखाते हैं?|2008
+priyanka|Guess the actor|PRIYANKA CHOPRA|👑🌍🎬|Miss World 2000, a star of Mary Kom and an American TV series.|मिस वर्ल्ड 2000, मैरी कॉम की नायिका और एक अमेरिकी टीवी सीरीज़ की स्टार।|Actor|eyes
+priyanka|Guess the film|WHATS YOUR RAASHEE|♈♉♊🌟|Twelve star signs, twelve avatars of one actress. Harman Baweja and Priyanka Chopra.|बारह राशियाँ, एक अभिनेत्री के बारह रूप। हरमन बावेजा और प्रियंका चोपड़ा।|2009
+priyanka|Fill the dashes|TUSSI GREAT HO|🙏💼💘|GOD - ___ - ___ - ___. Hint: Salman Khan, Amitabh Bachchan and Priyanka Chopra in a fantasy comedy.|GOD - ___ - ___ - ___. संकेत: सलमान ख़ान, अमिताभ बच्चन और प्रियंका चोपड़ा की फ़ैंटेसी कॉमेडी।|2008|GOD TUSSI GREAT HO
+priyanka|Guess the film|PLAN|💰🔫🏙️|A group of friends and a heist plan in Mumbai. Sanjay Dutt, Sunil Shetty and Priyanka Chopra.|दोस्तों की टोली और मुंबई में एक चोरी की योजना। संजय दत्त, सुनील शेट्टी और प्रियंका चोपड़ा।|2004
+priyanka|Guess the film|CHAMKU|🔪🌲💥|A young man trained to be a killer in the forest. Bobby Deol and Priyanka Chopra.|जंगल में हत्यारा बनने की ट्रेनिंग लेने वाला एक नौजवान। बॉबी देओल और प्रियंका चोपड़ा।|2008
+
+priyanka|Guess the film|LOVE STORY TWO THOUSAND FIFTY|🚀💘🌌|A romance that travels across time to the year 2050. Harman Baweja and Priyanka Chopra.|समय पार करके साल 2050 तक पहुँचने वाली प्रेम कहानी। हरमन बावेजा और प्रियंका चोपड़ा।|2008
+priyanka|Guess the film|SALAAM E ISHQ|💞🌆🎭|Many love stories in one film, with a huge star cast. Salman Khan, Priyanka Chopra and Anil Kapoor.|एक ही फ़िल्म में कई प्रेम कहानियाँ और सितारों की भीड़। सलमान ख़ान, प्रियंका चोपड़ा और अनिल कपूर।|2007

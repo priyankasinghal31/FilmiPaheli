@@ -23,6 +23,182 @@
    "top": "#2B0A1E",
    "bottom": "#7C1A4F",
    "path": "#F0386B"
+  },
+  {
+   "id": "ajay",
+   "en": "Ajay Devgn",
+   "hi": "अजय देवगन",
+   "top": "#0E1B2E",
+   "bottom": "#1F4E79",
+   "path": "#5BC0F8"
+  },
+  {
+   "id": "kareena",
+   "en": "Kareena Kapoor",
+   "hi": "करीना कपूर",
+   "top": "#2B0F1F",
+   "bottom": "#A83279",
+   "path": "#FF8AD8"
+  },
+  {
+   "id": "katrina",
+   "en": "Katrina Kaif",
+   "hi": "कैटरीना कैफ़",
+   "top": "#2B1A0F",
+   "bottom": "#B5651D",
+   "path": "#FFC48A"
+  },
+  {
+   "id": "priyanka",
+   "en": "Priyanka Chopra",
+   "hi": "प्रियंका चोपड़ा",
+   "top": "#0F2B24",
+   "bottom": "#1D8A6F",
+   "path": "#7CFFD4"
+  },
+  {
+   "id": "rani",
+   "en": "Rani Mukerji",
+   "hi": "रानी मुखर्जी",
+   "top": "#2B0F0F",
+   "bottom": "#8C1D1D",
+   "path": "#FF9B9B"
+  },
+  {
+   "id": "kajol",
+   "en": "Kajol",
+   "hi": "काजोल",
+   "top": "#1A0F2B",
+   "bottom": "#4B2A9A",
+   "path": "#B79BFF"
+  },
+  {
+   "id": "anil",
+   "en": "Anil Kapoor",
+   "hi": "अनिल कपूर",
+   "top": "#1F2B0F",
+   "bottom": "#5B8A1D",
+   "path": "#C8FF7C"
+  },
+  {
+   "id": "sunny",
+   "en": "Sunny Deol",
+   "hi": "सनी देओल",
+   "top": "#2B170F",
+   "bottom": "#8A3E1D",
+   "path": "#FFB07C"
+  },
+  {
+   "id": "devanand",
+   "en": "Dev Anand",
+   "hi": "देव आनंद",
+   "top": "#0F1F2B",
+   "bottom": "#2A6B8A",
+   "path": "#9BE3FF"
+  },
+  {
+   "id": "dilip",
+   "en": "Dilip Kumar",
+   "hi": "दिलीप कुमार",
+   "top": "#1A1A1A",
+   "bottom": "#4A4A4A",
+   "path": "#E0E0E0"
+  },
+  {
+   "id": "shahid",
+   "en": "Shahid Kapoor",
+   "hi": "शाहिद कपूर",
+   "top": "#0F0F2B",
+   "bottom": "#2A2A8A",
+   "path": "#9B9BFF"
+  },
+  {
+   "id": "varun",
+   "en": "Varun Dhawan",
+   "hi": "वरुण धवन",
+   "top": "#2B240F",
+   "bottom": "#8A6B1D",
+   "path": "#FFE07C"
+  },
+  {
+   "id": "ayushmann",
+   "en": "Ayushmann Khurrana",
+   "hi": "आयुष्मान खुराना",
+   "top": "#0F2B1F",
+   "bottom": "#1D8A52",
+   "path": "#9BFFC8"
+  },
+  {
+   "id": "shammi",
+   "en": "Shammi Kapoor",
+   "hi": "शम्मी कपूर",
+   "top": "#2B0F20",
+   "bottom": "#8A1D58",
+   "path": "#FF9BD2"
+  },
+  {
+   "id": "vidya",
+   "en": "Vidya Balan",
+   "hi": "विद्या बालन",
+   "top": "#2B0F17",
+   "bottom": "#8A1D3E",
+   "path": "#FF9BB5"
+  },
+  {
+   "id": "kangana",
+   "en": "Kangana Ranaut",
+   "hi": "कंगना रनौत",
+   "top": "#1F0F2B",
+   "bottom": "#6B1D8A",
+   "path": "#D79BFF"
+  },
+  {
+   "id": "irrfan",
+   "en": "Irrfan Khan & Nawazuddin",
+   "hi": "इरफ़ान और नवाज़",
+   "top": "#101010",
+   "bottom": "#3A3A2A",
+   "path": "#D6D6A0"
+  },
+  {
+   "id": "abhishek",
+   "en": "Abhishek Bachchan",
+   "hi": "अभिषेक बच्चन",
+   "top": "#0F2B2B",
+   "bottom": "#1D7A8A",
+   "path": "#7CF2FF"
+  },
+  {
+   "id": "songs",
+   "en": "Song Stage",
+   "hi": "गानों का मंच",
+   "top": "#2B0F2B",
+   "bottom": "#7A1D7A",
+   "path": "#FF9BFF"
+  },
+  {
+   "id": "names",
+   "en": "Name Game",
+   "hi": "किरदारों का खेल",
+   "top": "#0F2B10",
+   "bottom": "#1D7A2B",
+   "path": "#9BFFA0"
+  },
+  {
+   "id": "dialogues",
+   "en": "Famous Dialogues",
+   "hi": "मशहूर संवाद",
+   "top": "#2B1A0F",
+   "bottom": "#8A4A1D",
+   "path": "#FFC89B"
+  },
+  {
+   "id": "stars",
+   "en": "Guess the Star",
+   "hi": "सितारा पहचानो",
+   "top": "#0F0F0F",
+   "bottom": "#2B2B4B",
+   "path": "#C8C8FF"
   }
  ],
  "levels": [
@@ -294,6 +470,1739 @@
    "emoji": "🎖️💥🏔️",
    "clue": "___ (1998), an action film with Bobby Deol and Preity",
    "clueHi": "___ (1998), बॉबी देओल और प्रीति के साथ एक्शन फ़िल्म",
+   "source": "1998"
+  },
+  {
+   "zone": "ajay",
+   "type": "Fill the dashes",
+   "answer": "PYAAR DE",
+   "emoji": "💘🍷👨‍👧",
+   "clue": "DE - DE - ___ - ___. Hint: a man in his fifties falls for a much younger woman.",
+   "clueHi": "DE - DE - ___ - ___. संकेत: पचास साल का आदमी एक बहुत छोटी उम्र की लड़की से प्यार कर बैठता है।",
+   "source": "2019",
+   "film": "DE DE PYAAR DE"
+  },
+  {
+   "zone": "ajay",
+   "type": "Guess the film",
+   "answer": "COMPANY",
+   "emoji": "🏙️💼🔫",
+   "clue": "Two friends build a crime empire in Mumbai. Ajay Devgn, Vivek Oberoi and Mohanlal.",
+   "clueHi": "मुंबई में अपराध का साम्राज्य बनाने वाले दो दोस्तों की कहानी। अजय देवगन, विवेक ओबेरॉय और मोहनलाल।",
+   "source": "2002"
+  },
+  {
+   "zone": "ajay",
+   "type": "Emoji film",
+   "answer": "SON OF SARDAAR",
+   "emoji": "🧔🏍️🏠🔫",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2012"
+  },
+  {
+   "zone": "ajay",
+   "type": "Guess the song",
+   "answer": "PEE LOON",
+   "emoji": "🎶🌧️💞",
+   "clue": "A romantic song sung by Mohit Chauhan, shown on Emraan Hashmi and Prachi Desai.",
+   "clueHi": "मोहित चौहान की आवाज़ में रोमांटिक गाना, इमरान हाशमी और प्राची देसाई पर फ़िल्माया गया।",
+   "source": "Once Upon a Time in Mumbaai"
+  },
+  {
+   "zone": "ajay",
+   "type": "Guess the actor",
+   "answer": "AJAY DEVGN",
+   "emoji": "🕶️🏍️🔥",
+   "clue": "He began with a stunt on two bikes, became Singham and is married to Kajol.",
+   "clueHi": "उन्होंने दो बाइक पर खड़े होकर शुरुआत की, सिंघम बने और उनकी शादी काजोल से हुई है।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "ajay",
+   "type": "Guess the film",
+   "answer": "APHARAN",
+   "emoji": "🚗😰🔫",
+   "clue": "A kidnapping business in Bihar. Ajay Devgn and Bipasha Basu in a Prakash Jha film.",
+   "clueHi": "बिहार में अपहरण का धंधा। प्रकाश झा की फ़िल्म, अजय देवगन और बिपाशा बसु।",
+   "source": "2005"
+  },
+  {
+   "zone": "ajay",
+   "type": "Fill the dashes",
+   "answer": "JACKSON",
+   "emoji": "🕶️💥🔫",
+   "clue": "ACTION - ___. Hint: Ajay Devgn in a dual role in a Prabhu Deva film with Sonakshi Sinha.",
+   "clueHi": "ACTION - ___. संकेत: प्रभु देवा की फ़िल्म में अजय देवगन की दोहरी भूमिका, सोनाक्षी सिन्हा साथ हैं।",
+   "source": "2014",
+   "film": "ACTION JACKSON"
+  },
+  {
+   "zone": "ajay",
+   "type": "Emoji film",
+   "answer": "GANGAAJAL",
+   "emoji": "🌊🚔⚖️🔥",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2003"
+  },
+  {
+   "zone": "ajay",
+   "type": "Guess the film",
+   "answer": "SHIVAAY",
+   "emoji": "🏔️👧⚡",
+   "clue": "A mountaineer tries to save his daughter in Bulgaria. Ajay Devgn directed and starred.",
+   "clueHi": "एक पर्वतारोही बुल्गारिया में अपनी बेटी को बचाने की कोशिश करता है। अजय देवगन ने निर्देशन भी किया।",
+   "source": "2016"
+  },
+  {
+   "zone": "ajay",
+   "type": "Guess the film",
+   "answer": "BAADSHAAHO",
+   "emoji": "👑🛡️🌇",
+   "clue": "A team goes after treasure during the Emergency. Ajay Devgn, Emraan Hashmi and Ileana D'Cruz.",
+   "clueHi": "आपातकाल के दौरान ख़ज़ाने के पीछे निकली टोली। अजय देवगन, इमरान हाशमी और इलियाना।",
+   "source": "2017"
+  },
+  {
+   "zone": "kareena",
+   "type": "Fill the dashes",
+   "answer": "MEDIUM",
+   "emoji": "✈️🎓🇬🇧",
+   "clue": "ANGREZI - ___. Hint: Irrfan Khan's last film, a father dreams of London for his daughter.",
+   "clueHi": "ANGREZI - ___. संकेत: इरफ़ान ख़ान की आख़िरी फ़िल्म, पिता बेटी को लंदन भेजने का सपना देखता है।",
+   "source": "2020",
+   "film": "ANGREZI MEDIUM"
+  },
+  {
+   "zone": "kareena",
+   "type": "Guess the film",
+   "answer": "HEROINE",
+   "emoji": "🎬💔🌟",
+   "clue": "A film star's rise and fall in the film industry. Kareena Kapoor stars in a Madhur Bhandarkar film.",
+   "clueHi": "फ़िल्म जगत में एक अभिनेत्री का उत्थान और पतन। मधुर भंडारकर की फ़िल्म, करीना कपूर।",
+   "source": "2012"
+  },
+  {
+   "zone": "kareena",
+   "type": "Emoji film",
+   "answer": "TASHAN",
+   "emoji": "🧨👠🚗🏙️",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2008"
+  },
+  {
+   "zone": "kareena",
+   "type": "Guess the song",
+   "answer": "HALKAT JAWANI",
+   "emoji": "💃🔥🎶",
+   "clue": "An item song from the film about a fading star, shown on Kareena Kapoor.",
+   "clueHi": "एक फ़िल्म का आइटम गाना जो ढलती हुई अभिनेत्री पर बनी है, करीना कपूर पर फ़िल्माया गया।",
+   "source": "Heroine"
+  },
+  {
+   "zone": "kareena",
+   "type": "Characters",
+   "answer": "KI AND KA",
+   "emoji": "🏠👔💘",
+   "clue": "Kabir and Kia, a couple who swap the roles of house and office. Arjun Kapoor and Kareena Kapoor.",
+   "clueHi": "कबीर और किया, घर और दफ़्तर की भूमिकाएँ बदल देने वाला जोड़ा। अर्जुन कपूर और करीना कपूर।",
+   "source": "2016"
+  },
+  {
+   "zone": "kareena",
+   "type": "Guess the actor",
+   "answer": "KAREENA KAPOOR",
+   "emoji": "💄🌹✨",
+   "clue": "She played Poo, Geet and Chameli, and comes from the Kapoor film family.",
+   "clueHi": "उन्होंने पूजा, गीत और चमेली जैसे किरदार निभाए और वे कपूर फ़िल्म परिवार से हैं।",
+   "source": "Actor",
+   "crop": "lips"
+  },
+  {
+   "zone": "kareena",
+   "type": "Emoji film",
+   "answer": "FIDA",
+   "emoji": "💘🔫👬",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2004"
+  },
+  {
+   "zone": "kareena",
+   "type": "Guess the film",
+   "answer": "KURBAAN",
+   "emoji": "🏫💣🌃",
+   "clue": "A thriller about a college professor and a dangerous secret. Saif Ali Khan, Kareena Kapoor and Vivek Oberoi.",
+   "clueHi": "एक कॉलेज प्रोफ़ेसर और एक ख़तरनाक राज़ की रोमांचक कहानी। सैफ़ अली ख़ान, करीना कपूर और विवेक ओबेरॉय।",
+   "source": "2009"
+  },
+  {
+   "zone": "kareena",
+   "type": "Guess the film",
+   "answer": "CHAMELI",
+   "emoji": "🌧️🌃💬",
+   "clue": "One rainy night, a banker meets a street woman. Kareena Kapoor and Rahul Bose.",
+   "clueHi": "एक बरसात की रात एक बैंकर की मुलाक़ात एक सड़क की औरत से होती है। करीना कपूर और राहुल बोस।",
+   "source": "2004"
+  },
+  {
+   "zone": "kareena",
+   "type": "Guess the film",
+   "answer": "DEV",
+   "emoji": "🕊️🔥🏙️",
+   "clue": "A police commissioner and a riot case that tears a city apart. Amitabh Bachchan, Om Puri and Kareena Kapoor.",
+   "clueHi": "एक पुलिस आयुक्त और दंगे का मामला जो शहर को हिला देता है। अमिताभ बच्चन, ओम पुरी और करीना कपूर।",
+   "source": "2004"
+  },
+  {
+   "zone": "katrina",
+   "type": "Fill the dashes",
+   "answer": "DEKHO",
+   "emoji": "⏳💑🗼",
+   "clue": "BAAR - BAAR - ___. Hint: a man gets glimpses of his future wedding. Sidharth Malhotra and Katrina Kaif.",
+   "clueHi": "BAAR - BAAR - ___. संकेत: एक आदमी को अपनी आने वाली शादी की झलकें दिखती हैं। सिद्धार्थ मल्होत्रा और कैटरीना कैफ़।",
+   "source": "2016",
+   "film": "BAAR BAAR DEKHO"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the film",
+   "answer": "NEW YORK",
+   "emoji": "🗽🤝💥",
+   "clue": "Three friends are caught in a post-9/11 story. John Abraham, Neil Nitin Mukesh and Katrina Kaif.",
+   "clueHi": "तीन दोस्त 9/11 के बाद की एक कहानी में फँस जाते हैं। जॉन अब्राहम, नील नितिन मुकेश और कैटरीना कैफ़।",
+   "source": "2009"
+  },
+  {
+   "zone": "katrina",
+   "type": "Emoji film",
+   "answer": "PHONE BHOOTH",
+   "emoji": "👻📞😂🌃",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2022"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the song",
+   "answer": "KALA CHASHMA",
+   "emoji": "🕶️💃🎶",
+   "clue": "A wedding party hit, shown on Sidharth Malhotra and Katrina Kaif.",
+   "clueHi": "शादी की पार्टी का हिट गाना, सिद्धार्थ मल्होत्रा और कैटरीना कैफ़ पर फ़िल्माया गया।",
+   "source": "Baar Baar Dekho"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the film",
+   "answer": "YUVRAJ",
+   "emoji": "🎻👬🎶",
+   "clue": "Two brothers, a rich father and a will. A Subhash Ghai film with Salman Khan, Anil Kapoor and Katrina Kaif.",
+   "clueHi": "दो भाई, अमीर पिता और एक वसीयत। सुभाष घई की फ़िल्म, सलमान ख़ान, अनिल कपूर और कैटरीना कैफ़।",
+   "source": "2008"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the actor",
+   "answer": "KATRINA KAIF",
+   "emoji": "✨💃🌍",
+   "clue": "Born in Hong Kong, she played Zoya in a spy series with Salman Khan.",
+   "clueHi": "हॉन्गकॉन्ग में जन्मी, उन्होंने सलमान ख़ान के साथ जासूसी सीरीज़ में ज़ोया का किरदार निभाया।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the film",
+   "answer": "MERRY CHRISTMAS",
+   "emoji": "🎄🌃🕵️",
+   "clue": "One Christmas night in Mumbai, a stranger meets a woman and her little girl. Katrina Kaif and Vijay Sethupathi.",
+   "clueHi": "क्रिसमस की रात मुंबई में एक अजनबी एक महिला और उसकी बच्ची से मिलता है। कैटरीना कैफ़ और विजय सेतुपति।",
+   "source": "2024"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the film",
+   "answer": "PHANTOM",
+   "emoji": "🕵️🌍💥",
+   "clue": "Agents go after the men behind a big terror attack. Saif Ali Khan and Katrina Kaif.",
+   "clueHi": "एक बड़े आतंकी हमले के पीछे के लोगों के पीछे पड़े जासूस। सैफ़ अली ख़ान और कैटरीना कैफ़।",
+   "source": "2015"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the film",
+   "answer": "MAINE PYAAR KYUN KIYA",
+   "emoji": "💘🤷🎬",
+   "clue": "A love story with Salman Khan, Sushmita Sen and Katrina Kaif.",
+   "clueHi": "सलमान ख़ान, सुष्मिता सेन और कैटरीना कैफ़ की प्रेम कहानी।",
+   "source": "2005"
+  },
+  {
+   "zone": "katrina",
+   "type": "Guess the film",
+   "answer": "HELLO",
+   "emoji": "📞🌃🏢",
+   "clue": "A night in a call centre goes strange. Sharman Joshi, Sohail Khan and Katrina Kaif.",
+   "clueHi": "एक कॉल सेंटर की रात में अजीब घटनाएँ। शरमन जोशी, सोहेल ख़ान और कैटरीना कैफ़।",
+   "source": "2008"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Fill the dashes",
+   "answer": "MAAF",
+   "emoji": "💍☠️🕊️",
+   "clue": "SAAT - KHOON - ___. Hint: a woman and her seven husbands, based on a Ruskin Bond story.",
+   "clueHi": "SAAT - KHOON - ___. संकेत: एक औरत और उसके सात पति, रस्किन बॉन्ड की कहानी पर आधारित।",
+   "source": "2011",
+   "film": "SAAT KHOON MAAF"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the film",
+   "answer": "ANDAAZ",
+   "emoji": "💘🤝🏙️",
+   "clue": "A love triangle that leaves a mark. Akshay Kumar, Lara Dutta and Priyanka Chopra.",
+   "clueHi": "एक प्रेम त्रिकोण जो छाप छोड़ जाता है। अक्षय कुमार, लारा दत्ता और प्रियंका चोपड़ा।",
+   "source": "2003"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Emoji film",
+   "answer": "DRONA",
+   "emoji": "🏰🔮⚔️🌙",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2008"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the actor",
+   "answer": "PRIYANKA CHOPRA",
+   "emoji": "👑🌍🎬",
+   "clue": "Miss World 2000, a star of Mary Kom and an American TV series.",
+   "clueHi": "मिस वर्ल्ड 2000, मैरी कॉम की नायिका और एक अमेरिकी टीवी सीरीज़ की स्टार।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the film",
+   "answer": "WHATS YOUR RAASHEE",
+   "emoji": "♈♉♊🌟",
+   "clue": "Twelve star signs, twelve avatars of one actress. Harman Baweja and Priyanka Chopra.",
+   "clueHi": "बारह राशियाँ, एक अभिनेत्री के बारह रूप। हरमन बावेजा और प्रियंका चोपड़ा।",
+   "source": "2009"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Fill the dashes",
+   "answer": "TUSSI GREAT HO",
+   "emoji": "🙏💼💘",
+   "clue": "GOD - ___ - ___ - ___. Hint: Salman Khan, Amitabh Bachchan and Priyanka Chopra in a fantasy comedy.",
+   "clueHi": "GOD - ___ - ___ - ___. संकेत: सलमान ख़ान, अमिताभ बच्चन और प्रियंका चोपड़ा की फ़ैंटेसी कॉमेडी।",
+   "source": "2008",
+   "film": "GOD TUSSI GREAT HO"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the film",
+   "answer": "PLAN",
+   "emoji": "💰🔫🏙️",
+   "clue": "A group of friends and a heist plan in Mumbai. Sanjay Dutt, Sunil Shetty and Priyanka Chopra.",
+   "clueHi": "दोस्तों की टोली और मुंबई में एक चोरी की योजना। संजय दत्त, सुनील शेट्टी और प्रियंका चोपड़ा।",
+   "source": "2004"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the film",
+   "answer": "CHAMKU",
+   "emoji": "🔪🌲💥",
+   "clue": "A young man trained to be a killer in the forest. Bobby Deol and Priyanka Chopra.",
+   "clueHi": "जंगल में हत्यारा बनने की ट्रेनिंग लेने वाला एक नौजवान। बॉबी देओल और प्रियंका चोपड़ा।",
+   "source": "2008"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the film",
+   "answer": "LOVE STORY TWO THOUSAND FIFTY",
+   "emoji": "🚀💘🌌",
+   "clue": "A romance that travels across time to the year 2050. Harman Baweja and Priyanka Chopra.",
+   "clueHi": "समय पार करके साल 2050 तक पहुँचने वाली प्रेम कहानी। हरमन बावेजा और प्रियंका चोपड़ा।",
+   "source": "2008"
+  },
+  {
+   "zone": "priyanka",
+   "type": "Guess the film",
+   "answer": "SALAAM E ISHQ",
+   "emoji": "💞🌆🎭",
+   "clue": "Many love stories in one film, with a huge star cast. Salman Khan, Priyanka Chopra and Anil Kapoor.",
+   "clueHi": "एक ही फ़िल्म में कई प्रेम कहानियाँ और सितारों की भीड़। सलमान ख़ान, प्रियंका चोपड़ा और अनिल कपूर।",
+   "source": "2007"
+  },
+  {
+   "zone": "rani",
+   "type": "Fill the dashes",
+   "answer": "HADIPPA",
+   "emoji": "🏏💃🎶",
+   "clue": "DIL - BOLE - ___. Hint: a Punjabi girl who loves cricket disguises herself as a boy. Shahid Kapoor and Rani Mukerji.",
+   "clueHi": "DIL - BOLE - ___. संकेत: क्रिकेट की शौक़ीन पंजाबी लड़की लड़का बनकर खेलती है। शाहिद कपूर और रानी मुखर्जी।",
+   "source": "2009",
+   "film": "DIL BOLE HADIPPA"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the film",
+   "answer": "HICHKI",
+   "emoji": "🍎🏫😊",
+   "clue": "A teacher with Tourette syndrome teaches difficult students. Rani Mukerji stars.",
+   "clueHi": "टूरेट सिंड्रोम वाली शिक्षिका मुश्किल छात्रों को पढ़ाती है। रानी मुखर्जी।",
+   "source": "2018"
+  },
+  {
+   "zone": "rani",
+   "type": "Emoji film",
+   "answer": "PAHELI",
+   "emoji": "👻💍🏜️🐪",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2005"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the film",
+   "answer": "LAGA CHUNARI MEIN DAAG",
+   "emoji": "🧣👭🌆",
+   "clue": "Two sisters from Varanasi and Mumbai. Rani Mukerji, Konkona Sen Sharma and Abhishek Bachchan.",
+   "clueHi": "वाराणसी और मुंबई की दो बहनें। रानी मुखर्जी, कोंकणा सेन शर्मा और अभिषेक बच्चन।",
+   "source": "2007"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the actor",
+   "answer": "RANI MUKERJI",
+   "emoji": "🎬🗣️🌹",
+   "clue": "Known for her deep voice, she played a teacher in Black and a cop in Mardaani.",
+   "clueHi": "अपनी गहरी आवाज़ के लिए मशहूर, उन्होंने ब्लैक में टीचर और मर्दानी में पुलिस अफ़सर का किरदार निभाया।",
+   "source": "Actor",
+   "crop": "lips"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the film",
+   "answer": "CHORI CHORI CHUPKE CHUPKE",
+   "emoji": "🤫👶💍",
+   "clue": "A couple hires a woman to have their baby. Salman Khan, Preity Zinta and Rani Mukerji.",
+   "clueHi": "एक जोड़ा बच्चे के लिए एक औरत को चुनता है। सलमान ख़ान, प्रीति ज़िंटा और रानी मुखर्जी।",
+   "source": "2001"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the film",
+   "answer": "MRS CHATTERJEE VS NORWAY",
+   "emoji": "👩‍👧‍👦🇳🇴⚖️",
+   "clue": "A mother fights a foreign country to get her children back. Rani Mukerji stars.",
+   "clueHi": "एक माँ विदेशी देश से अपने बच्चे वापस पाने की लड़ाई लड़ती है। रानी मुखर्जी।",
+   "source": "2023"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the film",
+   "answer": "RAJA KI AAYEGI BARAAT",
+   "emoji": "🐴👰💔",
+   "clue": "Rani Mukerji's first film, about a girl and a wedding gone wrong.",
+   "clueHi": "रानी मुखर्जी की पहली फ़िल्म, एक लड़की और एक बिगड़ी हुई शादी की कहानी।",
+   "source": "1997"
+  },
+  {
+   "zone": "rani",
+   "type": "Guess the film",
+   "answer": "MARDAANI TWO",
+   "emoji": "👮‍♀️🔪🏙️",
+   "clue": "A fearless cop hunts a young serial killer in Kota. Rani Mukerji stars.",
+   "clueHi": "एक निडर पुलिस अफ़सर कोटा में एक युवा सीरियल किलर का पीछा करती है। रानी मुखर्जी।",
+   "source": "2019"
+  },
+  {
+   "zone": "rani",
+   "type": "Emoji film",
+   "answer": "HAR DIL JO PYAAR KAREGA",
+   "emoji": "💞📱🎶",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2000"
+  },
+  {
+   "zone": "kajol",
+   "type": "Fill the dashes",
+   "answer": "AUR HUM",
+   "emoji": "💑🛬🌍",
+   "clue": "U - ME - ___ - ___. Hint: Ajay Devgn directed this love story told on a flight. Kajol stars.",
+   "clueHi": "U - ME - ___ - ___. संकेत: विमान में कही गई प्रेम कहानी, अजय देवगन ने निर्देशन किया। काजोल।",
+   "source": "2008",
+   "film": "U ME AUR HUM"
+  },
+  {
+   "zone": "kajol",
+   "type": "Guess the film",
+   "answer": "HELICOPTER EELA",
+   "emoji": "🚁👩‍👦🎓",
+   "clue": "A single mother goes back to college to be near her son. Kajol stars.",
+   "clueHi": "एक अकेली माँ बेटे के पास रहने के लिए कॉलेज में दाख़िला लेती है। काजोल।",
+   "source": "2018"
+  },
+  {
+   "zone": "kajol",
+   "type": "Emoji film",
+   "answer": "TRIBHANGA",
+   "emoji": "👩‍👧🖋️🎭💃",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2021"
+  },
+  {
+   "zone": "kajol",
+   "type": "Guess the film",
+   "answer": "GUNDARAJ",
+   "emoji": "🔫🌾👊",
+   "clue": "An action drama of village justice. Ajay Devgn and Kajol.",
+   "clueHi": "गाँव के इंसाफ़ पर बनी एक्शन फ़िल्म। अजय देवगन और काजोल।",
+   "source": "1995"
+  },
+  {
+   "zone": "kajol",
+   "type": "Guess the actor",
+   "answer": "KAJOL",
+   "emoji": "👁️💚🎬",
+   "clue": "Daughter of Tanuja, famous for her expressive eyes and the role of Anjali and Simran.",
+   "clueHi": "तनुजा की बेटी, अपनी बोलती आँखों और अंजलि व सिमरन के किरदारों के लिए मशहूर।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "kajol",
+   "type": "Guess the film",
+   "answer": "SALAAM VENKY",
+   "emoji": "👩‍👦🏥💞",
+   "clue": "A mother and her son who has a muscle disease. Kajol and Vishal Jethwa.",
+   "clueHi": "एक माँ और उसका बेटा जिसे मांसपेशियों की बीमारी है। काजोल और विशाल जेठवा।",
+   "source": "2022"
+  },
+  {
+   "zone": "kajol",
+   "type": "Emoji film",
+   "answer": "TOONPUR KA SUPERHERO",
+   "emoji": "🦸‍♂️📺🎬🐱",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2010"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the film",
+   "answer": "NAYAK",
+   "emoji": "🏛️📺⏰",
+   "clue": "A young reporter becomes Chief Minister for one day. Anil Kapoor and Rani Mukerji.",
+   "clueHi": "एक युवा पत्रकार एक दिन का मुख्यमंत्री बनता है। अनिल कपूर और रानी मुखर्जी।",
+   "source": "2001"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the film",
+   "answer": "WAZIR",
+   "emoji": "♟️🕵️🔫",
+   "clue": "A chess player and a police officer become friends after a tragedy. Amitabh Bachchan and Farhan Akhtar.",
+   "clueHi": "शतरंज का खिलाड़ी और पुलिस अफ़सर एक त्रासदी के बाद दोस्त बनते हैं। अमिताभ बच्चन और फ़रहान अख़्तर।",
+   "source": "2016"
+  },
+  {
+   "zone": "anil",
+   "type": "Emoji film",
+   "answer": "FANNEY KHAN",
+   "emoji": "🎤👩‍👧🚁🎶",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2018"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the song",
+   "answer": "EK LADKI KO DEKHA TOH AISA LAGA",
+   "emoji": "🎶💘🌾",
+   "clue": "A tender love song sung by Kumar Sanu, shown on Anil Kapoor and Manisha Koirala.",
+   "clueHi": "कुमार सानू की आवाज़ में कोमल प्रेम गीत, अनिल कपूर और मनीषा कोइराला पर फ़िल्माया गया।",
+   "source": "1942 A Love Story"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the actor",
+   "answer": "ANIL KAPOOR",
+   "emoji": "🕺🌟👌",
+   "clue": "His catchword is Jhakaas, and he starred in Mr India and Nayak.",
+   "clueHi": "उनका तकियाकलाम झक्कास है, और वे मिस्टर इंडिया व नायक में दिखे।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the film",
+   "answer": "NINETEEN FORTY TWO A LOVE STORY",
+   "emoji": "🌄🎶💞",
+   "clue": "A love story during the freedom struggle of 1942. Anil Kapoor and Manisha Koirala.",
+   "clueHi": "1942 के आज़ादी के आंदोलन के दौर की प्रेम कहानी। अनिल कपूर और मनीषा कोइराला।",
+   "source": "1994"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the film",
+   "answer": "MERI JUNG",
+   "emoji": "⚖️🔥👨‍⚖️",
+   "clue": "A lawyer fights for justice in a family drama. Anil Kapoor, Meenakshi Seshadri and Javed Jaffrey.",
+   "clueHi": "इंसाफ़ के लिए लड़ने वाले वकील की पारिवारिक कहानी। अनिल कपूर, मीनाक्षी शेषाद्रि और जावेद जाफ़री।",
+   "source": "1985"
+  },
+  {
+   "zone": "anil",
+   "type": "Guess the film",
+   "answer": "THAKSHAK",
+   "emoji": "💣🏝️🌴",
+   "clue": "A man and a woman get caught in a terror plot and a love story. Ajay Devgn and Tabu.",
+   "clueHi": "एक आदमी और औरत आतंकी साज़िश और प्रेम में फँसते हैं। अजय देवगन और तब्बू।",
+   "source": "1999"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "GHAYAL",
+   "emoji": "🔥⚖️🏍️",
+   "clue": "A boxer-turned-hero fights those who killed his brother. Sunny Deol in a Rajkumar Santoshi film.",
+   "clueHi": "भाई के हत्यारों से लड़ता पूर्व मुक्केबाज़। राजकुमार संतोषी की फ़िल्म, सनी देओल।",
+   "source": "1990"
+  },
+  {
+   "zone": "sunny",
+   "type": "Fill the dashes",
+   "answer": "AGAIN",
+   "emoji": "💥🔫🌆",
+   "clue": "GHAYAL - ONCE - ___. Hint: Sunny Deol returns as the angry hero of an old hit, decades later.",
+   "clueHi": "GHAYAL - ONCE - ___. संकेत: पुरानी हिट का ग़ुस्सैल नायक दशकों बाद सनी देओल के रूप में लौटता है।",
+   "source": "2016",
+   "film": "GHAYAL ONCE AGAIN"
+  },
+  {
+   "zone": "sunny",
+   "type": "Emoji film",
+   "answer": "DACAIT",
+   "emoji": "🐎🔫🌵🔥",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "1987"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the actor",
+   "answer": "SUNNY DEOL",
+   "emoji": "💪🔥🇮🇳",
+   "clue": "His Dhai kilo ka haath dialogue is famous, and he is Dharmendra's son.",
+   "clueHi": "उनका ढाई किलो का हाथ वाला संवाद मशहूर है, और वे धर्मेंद्र के बेटे हैं।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "NARSIMHA",
+   "emoji": "🦁💥⚖️",
+   "clue": "A man is wrongly blamed and rises to fight a corrupt system. Sunny Deol and Urmila Matondkar.",
+   "clueHi": "ग़लत इल्ज़ाम झेलता आदमी भ्रष्ट व्यवस्था से लड़ने उठता है। सनी देओल और उर्मिला मातोंडकर।",
+   "source": "1991"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "I LOVE NY",
+   "emoji": "🗽💘🚕",
+   "clue": "A mix of romance and mix-ups in New York. Sunny Deol and Kangana Ranaut.",
+   "clueHi": "न्यूयॉर्क में रोमांस और गड़बड़ियाँ। सनी देओल और कंगना रनौत।",
+   "source": "2015"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "ARJUN",
+   "emoji": "🏙️🔫💥",
+   "clue": "A young man fights for his city and his brother. Sunny Deol and Rahul Rawail.",
+   "clueHi": "एक नौजवान अपने शहर और भाई के लिए लड़ता है। सनी देओल।",
+   "source": "1985"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "INDIAN",
+   "emoji": "🇮🇳🔫💥",
+   "clue": "A police officer takes on terrorists with all his might. Sunny Deol and Shilpa Shetty.",
+   "clueHi": "एक पुलिस अफ़सर पूरी ताक़त से आतंकियों का सामना करता है। सनी देओल और शिल्पा शेट्टी।",
+   "source": "2001"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "ZIDDI",
+   "emoji": "🔥🥊💪",
+   "clue": "A fiery man takes revenge for a loss. Sunny Deol and Raveena Tandon.",
+   "clueHi": "एक ग़ुस्सैल आदमी नुक़सान का बदला लेता है। सनी देओल और रवीना टंडन।",
+   "source": "1997"
+  },
+  {
+   "zone": "sunny",
+   "type": "Guess the film",
+   "answer": "YAMLA PAGLA DEEWANA TWO",
+   "emoji": "🌾👨‍👦🎶",
+   "clue": "The Deol family returns for a sequel full of laughs. Dharmendra, Sunny and Bobby Deol.",
+   "clueHi": "देओल परिवार हँसी से भरे सीक्वल के साथ लौटता है। धर्मेंद्र, सनी और बॉबी देओल।",
+   "source": "2013"
+  },
+  {
+   "zone": "devanand",
+   "type": "Fill the dashes",
+   "answer": "HARE KRISHNA",
+   "emoji": "🕉️🎸🏔️",
+   "clue": "HARE - RAMA - ___ - ___. Hint: Dev Anand's film about hippies in Nepal, with Zeenat Aman.",
+   "clueHi": "HARE - RAMA - ___ - ___. संकेत: नेपाल में हिप्पियों पर देव आनंद की फ़िल्म, ज़ीनत अमान के साथ।",
+   "source": "1971",
+   "film": "HARE RAMA HARE KRISHNA"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the film",
+   "answer": "TAXI DRIVER",
+   "emoji": "🚕🌃💞",
+   "clue": "A taxi driver in Bombay becomes a hero. Dev Anand and Kalpana Kartik.",
+   "clueHi": "बॉम्बे का टैक्सी ड्राइवर नायक बन जाता है। देव आनंद और कल्पना कार्तिक।",
+   "source": "1954"
+  },
+  {
+   "zone": "devanand",
+   "type": "Emoji film",
+   "answer": "CID",
+   "emoji": "🕵️🌃🔫",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "1956"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the song",
+   "answer": "DUM MARO DUM",
+   "emoji": "🌿🎶💨",
+   "clue": "A hippie anthem sung by Asha Bhosle, shown on Zeenat Aman.",
+   "clueHi": "आशा भोसले की आवाज़ में हिप्पी गीत, ज़ीनत अमान पर फ़िल्माया गया।",
+   "source": "Hare Rama Hare Krishna"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the actor",
+   "answer": "DEV ANAND",
+   "emoji": "🧣🎩😎",
+   "clue": "The evergreen star with a famous tilted head and a love for black coats.",
+   "clueHi": "सदाबहार सितारा, झुके हुए सिर की अदा और काले कोट के शौक़ीन।",
+   "source": "Actor",
+   "crop": "tophalf"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the film",
+   "answer": "KAALA PANI",
+   "emoji": "⛓️🌊🕵️",
+   "clue": "A son tries to free his father who is in jail for a crime he did not do. Dev Anand and Madhubala.",
+   "clueHi": "एक बेटा अपने बेगुनाह पिता को जेल से छुड़ाने की कोशिश करता है। देव आनंद और मधुबाला।",
+   "source": "1958"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the film",
+   "answer": "JOHNNY MERA NAAM",
+   "emoji": "🕵️💎🎶",
+   "clue": "Two brothers, a jewel theft and a famous song. Dev Anand and Hema Malini.",
+   "clueHi": "दो भाई, हीरों की चोरी और एक मशहूर गाना। देव आनंद और हेमा मालिनी।",
+   "source": "1970"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the film",
+   "answer": "PAYING GUEST",
+   "emoji": "🏠💞🎶",
+   "clue": "A lawyer rents a room and finds love. Dev Anand and Nutan.",
+   "clueHi": "एक वकील कमरा किराये पर लेता है और प्यार पा जाता है। देव आनंद और नूतन।",
+   "source": "1957"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the film",
+   "answer": "DES PARDES",
+   "emoji": "🇬🇧🛫💰",
+   "clue": "A man who sends people abroad is caught in a trap. Dev Anand and Tina Munim.",
+   "clueHi": "लोगों को विदेश भेजने वाला आदमी जाल में फँसता है। देव आनंद और टीना मुनीम।",
+   "source": "1978"
+  },
+  {
+   "zone": "devanand",
+   "type": "Guess the song",
+   "answer": "KHOYA KHOYA CHAND",
+   "emoji": "🌙🎶🌌",
+   "clue": "A moon-gazing song sung by Mohammed Rafi, shown on Dev Anand and Waheeda Rehman.",
+   "clueHi": "चाँद को निहारता गाना, मोहम्मद रफ़ी की आवाज़ में, देव आनंद और वहीदा रहमान पर फ़िल्माया गया।",
+   "source": "Kaala Bazar"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the film",
+   "answer": "SHAKTI",
+   "emoji": "⚖️👨‍👦🔥",
+   "clue": "A cop father and his son on opposite sides of the law. Dilip Kumar and Amitabh Bachchan.",
+   "clueHi": "पुलिसवाला पिता और क़ानून के दूसरी तरफ़ खड़ा बेटा। दिलीप कुमार और अमिताभ बच्चन।",
+   "source": "1982"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the film",
+   "answer": "RAM AUR SHYAM",
+   "emoji": "👯‍♂️🐯🌾",
+   "clue": "Twin brothers, one bold and one timid. Dilip Kumar in a double role.",
+   "clueHi": "जुड़वाँ भाई, एक निडर और एक डरपोक। दिलीप कुमार दोहरी भूमिका में।",
+   "source": "1967"
+  },
+  {
+   "zone": "dilip",
+   "type": "Emoji film",
+   "answer": "AAN",
+   "emoji": "⚔️👑🐎",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "1952"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the song",
+   "answer": "MADHUBAN MEIN RADHIKA NAACHE",
+   "emoji": "🎶💃🎻",
+   "clue": "A classical song that remains a favourite on Dilip Kumar's screen.",
+   "clueHi": "एक शास्त्रीय गीत जो दिलीप कुमार के पर्दे का पसंदीदा गाना रहा है।",
+   "source": "Kohinoor"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the actor",
+   "answer": "DILIP KUMAR",
+   "emoji": "🎭🕊️👑",
+   "clue": "Called the Tragedy King, he starred in Mughal-e-Azam and Devdas.",
+   "clueHi": "ट्रैजेडी किंग कहलाए, मुग़ल-ए-आज़म और देवदास में दिखे।",
+   "source": "Actor",
+   "crop": "tophalf"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the film",
+   "answer": "SAUDAGAR",
+   "emoji": "🤝💔🌾",
+   "clue": "Two old friends turned enemies. Dilip Kumar and Raaj Kumar.",
+   "clueHi": "दो पुराने दोस्त जो दुश्मन बन गए। दिलीप कुमार और राज कुमार।",
+   "source": "1991"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the film",
+   "answer": "VIDHAATA",
+   "emoji": "⚖️💪🏜️",
+   "clue": "A big drama of crime and family. Dilip Kumar, Sanjay Dutt and Shammi Kapoor.",
+   "clueHi": "अपराध और परिवार की बड़ी कहानी। दिलीप कुमार, संजय दत्त और शम्मी कपूर।",
+   "source": "1982"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the film",
+   "answer": "LEADER",
+   "emoji": "🏛️💞🎶",
+   "clue": "A student leader and a political drama. Dilip Kumar and Vyjayanthimala.",
+   "clueHi": "एक छात्र नेता और राजनीतिक कहानी। दिलीप कुमार और वैजयंतीमाला।",
+   "source": "1964"
+  },
+  {
+   "zone": "dilip",
+   "type": "Emoji film",
+   "answer": "KOHINOOR",
+   "emoji": "💎👑🎶",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "1960"
+  },
+  {
+   "zone": "dilip",
+   "type": "Guess the film",
+   "answer": "PAIGHAAM",
+   "emoji": "🏭✊💞",
+   "clue": "A story of workers and owners. Dilip Kumar and Vyjayanthimala.",
+   "clueHi": "मज़दूरों और मालिकों की कहानी। दिलीप कुमार और वैजयंतीमाला।",
+   "source": "1959"
+  },
+  {
+   "zone": "shahid",
+   "type": "Guess the film",
+   "answer": "ISHQ VISHK",
+   "emoji": "🎓💘😢",
+   "clue": "A college love triangle, Shahid Kapoor's first film with Amrita Rao.",
+   "clueHi": "कॉलेज का प्रेम त्रिकोण, शाहिद कपूर की पहली फ़िल्म, अमृता राव के साथ।",
+   "source": "2003"
+  },
+  {
+   "zone": "shahid",
+   "type": "Guess the film",
+   "answer": "MAUSAM",
+   "emoji": "✈️💞🌤️",
+   "clue": "A pilot and a girl, and a love story across years and borders. Shahid Kapoor and Sonam Kapoor.",
+   "clueHi": "एक पायलट और लड़की की सालों और सरहदों में फैली प्रेम कहानी। शाहिद कपूर और सोनम कपूर।",
+   "source": "2011"
+  },
+  {
+   "zone": "shahid",
+   "type": "Emoji film",
+   "answer": "SHAANDAAR",
+   "emoji": "🎩👰🏝️",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2015"
+  },
+  {
+   "zone": "shahid",
+   "type": "Guess the actor",
+   "answer": "SHAHID KAPOOR",
+   "emoji": "🕺💘🔥",
+   "clue": "He played Aditya in Jab We Met and Tommy Singh in a bold film on Punjab.",
+   "clueHi": "उन्होंने जब वी मेट में आदित्य और पंजाब पर बनी फ़िल्म में टॉमी सिंह का किरदार निभाया।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "shahid",
+   "type": "Fill the dashes",
+   "answer": "METER CHALU",
+   "emoji": "💡🏭⚖️",
+   "clue": "BATTI - GUL - ___ - ___. Hint: a lawyer fights for a village with huge electricity bills.",
+   "clueHi": "BATTI - GUL - ___ - ___. संकेत: एक वकील भारी बिजली बिलों से परेशान गाँव के लिए लड़ता है।",
+   "source": "2018",
+   "film": "BATTI GUL METER CHALU"
+  },
+  {
+   "zone": "shahid",
+   "type": "Guess the film",
+   "answer": "RANGOON",
+   "emoji": "🚂🎬🌲",
+   "clue": "A film star, her producer and a soldier during the Second World War. Kangana, Shahid and Saif.",
+   "clueHi": "एक अभिनेत्री, उसका निर्माता और द्वितीय विश्व युद्ध का एक सिपाही। कंगना, शाहिद और सैफ़।",
+   "source": "2017"
+  },
+  {
+   "zone": "shahid",
+   "type": "Guess the film",
+   "answer": "CHANCE PE DANCE",
+   "emoji": "💃🎬🌟",
+   "clue": "A boy from Delhi comes to Mumbai to be a star. Shahid Kapoor and Genelia.",
+   "clueHi": "दिल्ली का लड़का सितारा बनने मुंबई आता है। शाहिद कपूर और जेनेलिया।",
+   "source": "2010"
+  },
+  {
+   "zone": "shahid",
+   "type": "Guess the film",
+   "answer": "TERI BAATON MEIN AISA ULAJH JIYA",
+   "emoji": "🤖💘🌍",
+   "clue": "A man falls for a robot. Shahid Kapoor and Kriti Sanon.",
+   "clueHi": "एक आदमी रोबोट से प्यार कर बैठता है। शाहिद कपूर और कृति सैनन।",
+   "source": "2024"
+  },
+  {
+   "zone": "varun",
+   "type": "Guess the film",
+   "answer": "MAIN TERA HERO",
+   "emoji": "🐶🎬💘",
+   "clue": "A loud comedy with a lover and a dog. Varun Dhawan, Ileana D'Cruz and Nargis Fakhri.",
+   "clueHi": "प्यार और कुत्ते वाली शोर-शराबे की कॉमेडी। वरुण धवन, इलियाना और नरगिस फ़ाख़री।",
+   "source": "2014"
+  },
+  {
+   "zone": "varun",
+   "type": "Guess the film",
+   "answer": "OCTOBER",
+   "emoji": "🌼🏨😢",
+   "clue": "A hotel intern and a friend in a coma. Varun Dhawan and Banita Sandhu.",
+   "clueHi": "होटल में काम करने वाला युवक और कोमा में पड़ी दोस्त। वरुण धवन और बनिता संधू।",
+   "source": "2018"
+  },
+  {
+   "zone": "varun",
+   "type": "Emoji film",
+   "answer": "SUI DHAAGA",
+   "emoji": "🧵🪡🇮🇳",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2018"
+  },
+  {
+   "zone": "varun",
+   "type": "Guess the actor",
+   "answer": "VARUN DHAWAN",
+   "emoji": "🕺💪😄",
+   "clue": "Son of a famous director, he debuted in Student of the Year.",
+   "clueHi": "एक मशहूर निर्देशक के बेटे, उन्होंने स्टूडेंट ऑफ़ द ईयर से शुरुआत की।",
+   "source": "Actor",
+   "crop": "lips"
+  },
+  {
+   "zone": "varun",
+   "type": "Guess the film",
+   "answer": "STREET DANCER THREE D",
+   "emoji": "💃🎧🇬🇧",
+   "clue": "Dance crews clash in London. Varun Dhawan and Shraddha Kapoor.",
+   "clueHi": "लंदन में नृत्य दलों का मुक़ाबला। वरुण धवन और श्रद्धा कपूर।",
+   "source": "2020"
+  },
+  {
+   "zone": "varun",
+   "type": "Guess the film",
+   "answer": "BAWAAL",
+   "emoji": "🌍💑🌃",
+   "clue": "A couple's trip through Europe and old wars. Varun Dhawan and Janhvi Kapoor.",
+   "clueHi": "एक जोड़े की यूरोप यात्रा और पुराने युद्धों की यादें। वरुण धवन और जाह्नवी कपूर।",
+   "source": "2023"
+  },
+  {
+   "zone": "varun",
+   "type": "Guess the film",
+   "answer": "ABCD TWO",
+   "emoji": "🕺🏆🇺🇸",
+   "clue": "A dance group from Mumbai goes to Las Vegas. Varun Dhawan and Shraddha Kapoor.",
+   "clueHi": "मुंबई का नृत्य दल लास वेगास जाता है। वरुण धवन और श्रद्धा कपूर।",
+   "source": "2015"
+  },
+  {
+   "zone": "ayushmann",
+   "type": "Guess the film",
+   "answer": "ARTICLE FIFTEEN",
+   "emoji": "⚖️🏘️🔦",
+   "clue": "A police officer fights caste discrimination in a village. Ayushmann Khurrana stars.",
+   "clueHi": "एक पुलिस अफ़सर गाँव में जातिगत भेदभाव से लड़ता है। आयुष्मान खुराना।",
+   "source": "2019"
+  },
+  {
+   "zone": "ayushmann",
+   "type": "Guess the film",
+   "answer": "AN ACTION HERO",
+   "emoji": "🎬🔫🌍",
+   "clue": "A film star runs from the people after him. Ayushmann Khurrana stars.",
+   "clueHi": "एक फ़िल्म स्टार अपने पीछे पड़े लोगों से भागता है। आयुष्मान खुराना।",
+   "source": "2022"
+  },
+  {
+   "zone": "ayushmann",
+   "type": "Emoji film",
+   "answer": "CHANDIGARH KARE AASHIQUI",
+   "emoji": "💪💘🏋️🌆",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2021"
+  },
+  {
+   "zone": "ayushmann",
+   "type": "Guess the film",
+   "answer": "NAUTANKI SAALA",
+   "emoji": "🎭🌈💘",
+   "clue": "A man in a theatre group, a love triangle and a twist. Ayushmann Khurrana.",
+   "clueHi": "थिएटर समूह का एक आदमी, प्रेम त्रिकोण और मोड़। आयुष्मान खुराना।",
+   "source": "2013"
+  },
+  {
+   "zone": "ayushmann",
+   "type": "Guess the actor",
+   "answer": "AYUSHMANN KHURRANA",
+   "emoji": "🎤😁🎬",
+   "clue": "He sang before acting and made his name with a film about donating something.",
+   "clueHi": "उन्होंने अभिनय से पहले गाया और एक दान पर बनी फ़िल्म से नाम कमाया।",
+   "source": "Actor",
+   "crop": "lips"
+  },
+  {
+   "zone": "ayushmann",
+   "type": "Guess the film",
+   "answer": "MERI PYAARI BINDU",
+   "emoji": "💽🎤💞",
+   "clue": "Two childhood friends and a mix tape of songs. Ayushmann Khurrana and Parineeti Chopra.",
+   "clueHi": "बचपन के दो दोस्त और गानों का एक कैसेट। आयुष्मान खुराना और परिणीति चोपड़ा।",
+   "source": "2017"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the film",
+   "answer": "BRAHMACHARI",
+   "emoji": "🕺👶🎶",
+   "clue": "A man adopts three orphans and falls in love. Shammi Kapoor, Rajshree and Mumtaz.",
+   "clueHi": "एक आदमी तीन अनाथ बच्चों को अपनाता है और प्यार में पड़ता है। शम्मी कपूर, राजश्री और मुमताज़।",
+   "source": "1968"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the film",
+   "answer": "AN EVENING IN PARIS",
+   "emoji": "🗼🌃💃",
+   "clue": "A rich man, twin sisters and a trip to Paris. Shammi Kapoor and Sharmila Tagore.",
+   "clueHi": "अमीर आदमी, जुड़वाँ बहनें और पेरिस की यात्रा। शम्मी कपूर और शर्मिला टैगोर।",
+   "source": "1967"
+  },
+  {
+   "zone": "shammi",
+   "type": "Emoji film",
+   "answer": "JANWAR",
+   "emoji": "🐒🏔️🎶",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "1965"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the song",
+   "answer": "YAHOO CHAHE KOI MUJHE JUNGLEE KAHE",
+   "emoji": "🎶🏔️🕺",
+   "clue": "A famous wild shout of a song by Mohammed Rafi, shown on Shammi Kapoor in the snow.",
+   "clueHi": "मोहम्मद रफ़ी की आवाज़ में एक मशहूर चीख़ भरा गीत, बर्फ़ में शम्मी कपूर पर फ़िल्माया गया।",
+   "source": "Junglee"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the actor",
+   "answer": "SHAMMI KAPOOR",
+   "emoji": "🕺🧣🎸",
+   "clue": "The original rebel star of Hindi cinema, known for his wild dancing style.",
+   "clueHi": "हिंदी सिनेमा का पहला बाग़ी सितारा, अपने जोशीले नृत्य के लिए मशहूर।",
+   "source": "Actor",
+   "crop": "righthalf"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the film",
+   "answer": "PROFESSOR",
+   "emoji": "🎓👴🎶",
+   "clue": "A man disguises himself as an old teacher to get a job. Shammi Kapoor and Lalita Pawar.",
+   "clueHi": "एक आदमी नौकरी के लिए बुज़ुर्ग शिक्षक का भेस बनाता है। शम्मी कपूर और ललिता पवार।",
+   "source": "1962"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the film",
+   "answer": "CHINA TOWN",
+   "emoji": "🏮🌃🎶",
+   "clue": "A double role and a mystery in a Chinese quarter. Shammi Kapoor and Shakila.",
+   "clueHi": "दोहरी भूमिका और चाइनीज़ मोहल्ले का रहस्य। शम्मी कपूर और शकीला।",
+   "source": "1962"
+  },
+  {
+   "zone": "shammi",
+   "type": "Guess the film",
+   "answer": "DIL DEKE DEKHO",
+   "emoji": "💞🎶🌆",
+   "clue": "A romantic musical comedy. Shammi Kapoor and Asha Parekh.",
+   "clueHi": "रोमांटिक संगीतमय कॉमेडी। शम्मी कपूर और आशा पारेख।",
+   "source": "1959"
+  },
+  {
+   "zone": "vidya",
+   "type": "Guess the film",
+   "answer": "PAA",
+   "emoji": "🧒🧬🎂",
+   "clue": "A boy with a rare ageing condition and his politician father. Abhishek Bachchan and Vidya Balan.",
+   "clueHi": "एक दुर्लभ बीमारी वाला बच्चा और उसका नेता पिता। अभिषेक बच्चन और विद्या बालन।",
+   "source": "2009"
+  },
+  {
+   "zone": "vidya",
+   "type": "Emoji film",
+   "answer": "NO ONE KILLED JESSICA",
+   "emoji": "🔦⚖️🕯️",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2011"
+  },
+  {
+   "zone": "vidya",
+   "type": "Guess the film",
+   "answer": "BEGUM JAAN",
+   "emoji": "🏚️🔥👩‍🦱",
+   "clue": "A brothel stands in the way of a new border at Partition. Vidya Balan stars.",
+   "clueHi": "बँटवारे की नई सरहद के रास्ते में एक कोठा आ जाता है। विद्या बालन।",
+   "source": "2017"
+  },
+  {
+   "zone": "vidya",
+   "type": "Guess the song",
+   "answer": "AMI JE TOMAR",
+   "emoji": "👻🎶💃",
+   "clue": "A haunting classical-style song that brings out a spirit in a palace.",
+   "clueHi": "एक डरावना शास्त्रीय अंदाज़ का गीत जो महल में आत्मा को जगा देता है।",
+   "source": "Bhool Bhulaiyaa"
+  },
+  {
+   "zone": "vidya",
+   "type": "Characters",
+   "answer": "ISHQIYA",
+   "emoji": "🔫🏜️💋",
+   "clue": "Krishna, Khalujaan and Babban, a widow and two crooks in a village.",
+   "clueHi": "कृष्णा, खालूजान और बब्बन, गाँव में एक विधवा और दो बदमाश।",
+   "source": "2010"
+  },
+  {
+   "zone": "vidya",
+   "type": "Guess the film",
+   "answer": "MISSION MANGAL",
+   "emoji": "🚀🔴👩‍🔬",
+   "clue": "Scientists send a spacecraft to Mars on a small budget.",
+   "clueHi": "वैज्ञानिक कम बजट में मंगल ग्रह पर यान भेजते हैं।",
+   "source": "2019"
+  },
+  {
+   "zone": "vidya",
+   "type": "Guess the actor",
+   "answer": "VIDYA BALAN",
+   "emoji": "🎭💃🎬",
+   "clue": "Known for The Dirty Picture, Kahaani and Paa.",
+   "clueHi": "द डर्टी पिक्चर, कहानी और पा के लिए मशहूर।",
+   "source": "Actor",
+   "crop": "tophalf"
+  },
+  {
+   "zone": "kangana",
+   "type": "Guess the film",
+   "answer": "SIMRAN",
+   "emoji": "💰🎰🇺🇸",
+   "clue": "A divorced Gujarati woman in America turns to crime for money. Kangana stars.",
+   "clueHi": "अमेरिका में रहने वाली तलाक़शुदा गुजराती महिला पैसों के लिए अपराध करती है। कंगना।",
+   "source": "2017"
+  },
+  {
+   "zone": "kangana",
+   "type": "Emoji film",
+   "answer": "RANGOON",
+   "emoji": "🚂💣🎬",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2017"
+  },
+  {
+   "zone": "kangana",
+   "type": "Guess the film",
+   "answer": "REVOLVER RANI",
+   "emoji": "🔫👰🗳️",
+   "clue": "A gun-toting woman takes on politics in the Chambal region. Kangana stars.",
+   "clueHi": "बंदूक़ चलाने वाली औरत चंबल इलाक़े की राजनीति से टकराती है। कंगना।",
+   "source": "2014"
+  },
+  {
+   "zone": "kangana",
+   "type": "Guess the song",
+   "answer": "LONDON THUMAKDA",
+   "emoji": "💃🎶🇬🇧",
+   "clue": "A loud wedding dance number that made everyone dance at sangeets.",
+   "clueHi": "एक ज़ोरदार शादी का नाच-गाना जिस पर हर संगीत में सब थिरकते हैं।",
+   "source": "Queen"
+  },
+  {
+   "zone": "kangana",
+   "type": "Characters",
+   "answer": "KITES",
+   "emoji": "🪁🎰💃",
+   "clue": "Jay and Natasha, two lovers who run across the American desert.",
+   "clueHi": "जय और नताशा, अमेरिकी रेगिस्तान में भागते दो प्रेमी।",
+   "source": "2010"
+  },
+  {
+   "zone": "kangana",
+   "type": "Guess the film",
+   "answer": "TEJAS",
+   "emoji": "✈️🇮🇳👩‍✈️",
+   "clue": "A fighter pilot takes on a dangerous mission. Kangana Ranaut stars.",
+   "clueHi": "एक लड़ाकू पायलट ख़तरनाक मिशन पर निकलती है। कंगना रनौत।",
+   "source": "2023"
+  },
+  {
+   "zone": "kangana",
+   "type": "Guess the actor",
+   "answer": "KANGANA RANAUT",
+   "emoji": "🎭👑🎬",
+   "clue": "Winner of National Awards for Queen and Fashion.",
+   "clueHi": "क्वीन और फ़ैशन के लिए राष्ट्रीय पुरस्कार जीतने वाली।",
+   "source": "Actor",
+   "crop": "lips"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the film",
+   "answer": "THE LUNCHBOX",
+   "emoji": "🍱💌🚆",
+   "clue": "A mistaken lunch delivery starts a letter friendship in Mumbai.",
+   "clueHi": "ग़लत टिफ़िन पहुँचने से मुंबई में चिट्ठियों की दोस्ती शुरू हो जाती है।",
+   "source": "2013"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the film",
+   "answer": "MAQBOOL",
+   "emoji": "⚔️👑🌃",
+   "clue": "A Shakespeare tale set in the Mumbai underworld. Irrfan Khan stars.",
+   "clueHi": "मुंबई के अंडरवर्ल्ड में रचा शेक्सपियर का नाटक। इरफ़ान ख़ान।",
+   "source": "2003"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Emoji film",
+   "answer": "HINDI MEDIUM",
+   "emoji": "🏫📚🗣️",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2017"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Fill the dashes",
+   "answer": "ANGREZI",
+   "emoji": "🏫🗣️🇬🇧",
+   "clue": "___ - MEDIUM. Hint: a father again fights over his daughter's school. (Sequel to Hindi Medium.)",
+   "clueHi": "___ - MEDIUM. संकेत: एक पिता फिर बेटी के स्कूल के लिए जूझता है। (हिंदी मीडियम का सीक्वल।)",
+   "source": "2020",
+   "film": "ANGREZI MEDIUM"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the film",
+   "answer": "MANTO",
+   "emoji": "✍️📖🇮🇳",
+   "clue": "A biopic of the writer of Toba Tek Singh. Nawazuddin stars.",
+   "clueHi": "टोबा टेक सिंह के लेखक की बायोपिक। नवाज़ुद्दीन।",
+   "source": "2018"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the film",
+   "answer": "BADLAPUR",
+   "emoji": "🔫🕯️😡",
+   "clue": "A man waits fifteen years for revenge. Varun Dhawan and Nawazuddin.",
+   "clueHi": "एक आदमी बदले के लिए पंद्रह साल इंतज़ार करता है। वरुण धवन और नवाज़ुद्दीन।",
+   "source": "2015"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the film",
+   "answer": "TEEN",
+   "emoji": "👴📰🕯️",
+   "clue": "A grandfather chases a cold case of a missing child in Kolkata.",
+   "clueHi": "एक नाना कोलकाता में लापता बच्ची के पुराने मामले का पीछा करता है।",
+   "source": "2016"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the actor",
+   "answer": "IRRFAN KHAN",
+   "emoji": "🎭👁️🎬",
+   "clue": "Known for expressive eyes in Piku, Maqbool and Life of Pi.",
+   "clueHi": "पीकू, मक़बूल और लाइफ़ ऑफ़ पाई में अपनी आँखों के अभिनय के लिए मशहूर।",
+   "source": "Actor",
+   "crop": "eyes"
+  },
+  {
+   "zone": "irrfan",
+   "type": "Guess the actor",
+   "answer": "NAWAZUDDIN SIDDIQUI",
+   "emoji": "🎭🔫🎬",
+   "clue": "Known for Gangs of Wasseypur, Sacred Games and Kahaani.",
+   "clueHi": "गैंग्स ऑफ़ वासेपुर, सैक्रेड गेम्स और कहानी के लिए जाने जाते हैं।",
+   "source": "Actor",
+   "crop": "tophalf"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Guess the film",
+   "answer": "SARKAR RAJ",
+   "emoji": "🕴️🏛️⚖️",
+   "clue": "The family of a Mumbai kingpin faces a new threat. Amitabh, Abhishek and Aishwarya.",
+   "clueHi": "मुंबई के दबंग परिवार पर नया ख़तरा। अमिताभ, अभिषेक और ऐश्वर्या।",
+   "source": "2008"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Fill the dashes",
+   "answer": "BACHCHAN",
+   "emoji": "🗣️😂🏠",
+   "clue": "BOL - ___. Hint: a comedy where a lie about a name goes wrong. Ajay Devgn and Abhishek.",
+   "clueHi": "BOL - ___. संकेत: नाम के बारे में बोला झूठ उलटा पड़ने वाली कॉमेडी। अजय देवगन और अभिषेक।",
+   "source": "2012",
+   "film": "BOL BACHCHAN"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Guess the film",
+   "answer": "HAPPY NEW YEAR",
+   "emoji": "🎆💎🕺",
+   "clue": "Six misfits plan a diamond heist disguised as dancers. Shah Rukh and Abhishek.",
+   "clueHi": "छह नाकाम लोग नर्तक बनकर हीरे की चोरी की योजना बनाते हैं। शाहरुख़ और अभिषेक।",
+   "source": "2014"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Characters",
+   "answer": "RAAVAN",
+   "emoji": "🔥🌲👸",
+   "clue": "Beera, Ragini and Dev, a modern retelling of the Ramayana.",
+   "clueHi": "बीरा, रागिनी और देव, रामायण की आधुनिक प्रस्तुति।",
+   "source": "2010"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Guess the song",
+   "answer": "KAJRA RE",
+   "emoji": "💃👁️🎶",
+   "clue": "A famous dance song with Aishwarya Rai and Abhishek at a wedding.",
+   "clueHi": "ऐश्वर्या राय और अभिषेक पर फ़िल्माया शादी का मशहूर नाच गीत।",
+   "source": "Bunty Aur Babli"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Emoji film",
+   "answer": "REFUGEE",
+   "emoji": "🏜️👦🧳",
+   "clue": "Which film do these emojis show?",
+   "clueHi": "ये इमोजी किस फ़िल्म को दिखाते हैं?",
+   "source": "2000"
+  },
+  {
+   "zone": "abhishek",
+   "type": "Guess the actor",
+   "answer": "ABHISHEK BACHCHAN",
+   "emoji": "🎭🏍️🎬",
+   "clue": "Son of a legend, known for Dhoom, Guru and Bunty Aur Babli.",
+   "clueHi": "एक दिग्गज का बेटा, धूम, गुरु और बंटी और बबली के लिए जाना जाता है।",
+   "source": "Actor",
+   "crop": "righthalf"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "CHAIYYA CHAIYYA",
+   "emoji": "🚂🎶💃",
+   "clue": "A song danced on top of a moving train by Shah Rukh Khan and Malaika Arora.",
+   "clueHi": "चलती ट्रेन की छत पर शाहरुख़ ख़ान और मलाइका अरोड़ा का नाचा हुआ गीत।",
+   "source": "Dil Se"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "KAL HO NAA HO",
+   "emoji": "🌅🎶💞",
+   "clue": "A title song about living today as there may be no tomorrow.",
+   "clueHi": "आज में जीने की सीख देने वाला टाइटल गीत।",
+   "source": "Kal Ho Naa Ho"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "TUJHE DEKHA TOH",
+   "emoji": "🌻🎶💕",
+   "clue": "A romantic song set in mustard fields and a Swiss meadow.",
+   "clueHi": "सरसों के खेत और स्विस घास के मैदान में फ़िल्माया रोमांटिक गीत।",
+   "source": "Dilwale Dulhania Le Jayenge"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "PEHLA NASHA",
+   "emoji": "🥂🎶🌸",
+   "clue": "A dreamy song about the first intoxication of love.",
+   "clueHi": "पहले प्यार के नशे के बारे में एक सपनीला गीत।",
+   "source": "Jo Jeeta Wohi Sikandar"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "EK PAL KA JEENA",
+   "emoji": "⏳🎶🕺",
+   "clue": "A dance number that made the debut actor a star overnight.",
+   "clueHi": "एक नाच गीत जिसने नए अभिनेता को रातों-रात स्टार बना दिया।",
+   "source": "Kaho Naa... Pyaar Hai"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "CHAK DE INDIA",
+   "emoji": "🏑🎶🇮🇳",
+   "clue": "The title song of a film about a women hockey team.",
+   "clueHi": "महिला हॉकी टीम पर बनी फ़िल्म का टाइटल गीत।",
+   "source": "Chak De India"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "SHEILA KI JAWANI",
+   "emoji": "💃🎶✨",
+   "clue": "A glamorous item number starring Katrina Kaif.",
+   "clueHi": "कैटरीना कैफ़ पर फ़िल्माया चमक-दमक वाला आइटम गीत।",
+   "source": "Tees Maar Khan"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "MUNNI BADNAAM HUI",
+   "emoji": "🔥🎶💃",
+   "clue": "An item number that became a wedding favourite, with Malaika Arora.",
+   "clueHi": "मलाइका अरोड़ा पर फ़िल्माया आइटम गीत जो शादियों का पसंदीदा बना।",
+   "source": "Dabangg"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "TUM HI HO",
+   "emoji": "🌧️🎶💔",
+   "clue": "A tearful romantic ballad sung by Arijit Singh.",
+   "clueHi": "अरिजीत सिंह की आवाज़ में दर्द भरा रोमांटिक गीत।",
+   "source": "Aashiqui 2"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "KABHI KABHIE",
+   "emoji": "🌅🎶📖",
+   "clue": "A poetic title song sung by Mukesh.",
+   "clueHi": "मुकेश की आवाज़ में काव्यात्मक टाइटल गीत।",
+   "source": "Kabhi Kabhie"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "GALLAN GOODIYAAN",
+   "emoji": "💃🎶👯",
+   "clue": "A happy dance song of friends at a wedding.",
+   "clueHi": "शादी में दोस्तों का ख़ुशमिज़ाज नाच गीत।",
+   "source": "Dil Dhadakne Do"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "BALAM PICHKARI",
+   "emoji": "🎨🎶💦",
+   "clue": "A Holi song sung by Vishal Dadlani and Shalmali Kholgade.",
+   "clueHi": "विशाल ददलानी और शाल्मली खोलगड़े का गाया होली गीत।",
+   "source": "Yeh Jawaani Hai Deewani"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "KUCH KUCH HOTA HAI",
+   "emoji": "🏀🎶💘",
+   "clue": "The title song of a college love triangle.",
+   "clueHi": "कॉलेज के प्रेम त्रिकोण का टाइटल गीत।",
+   "source": "Kuch Kuch Hota Hai"
+  },
+  {
+   "zone": "songs",
+   "type": "Guess the song",
+   "answer": "LUNGI DANCE",
+   "emoji": "🕺🎶🚆",
+   "clue": "A South-Indian style dance song with Shah Rukh Khan and Deepika Padukone, end credits of a train comedy.",
+   "clueHi": "शाहरुख़ ख़ान और दीपिका पादुकोण का दक्षिण भारतीय अंदाज़ का नाच गीत, एक ट्रेन-कॉमेडी के अंत में।",
+   "source": "Chennai Express"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "LOVE AAJ KAL",
+   "emoji": "⏳💕🏙️",
+   "clue": "Jai, Meera and Veer, two love stories from two eras.",
+   "clueHi": "जय, मीरा और वीर, दो दौर की दो प्रेम कहानियाँ।",
+   "source": "2009"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "ROCK ON",
+   "emoji": "🎸🎤🎶",
+   "clue": "Aditya, Joe, KD and Rob, a band that broke up and meets again.",
+   "clueHi": "आदित्य, जो, केडी और रॉब, बिछड़ा बैंड जो फिर मिलता है।",
+   "source": "2008"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "WAKE UP SID",
+   "emoji": "📷🏙️🍵",
+   "clue": "Sid and Aisha, a lazy boy and a writer in Mumbai.",
+   "clueHi": "सिड और आयशा, मुंबई में एक आलसी लड़का और एक लेखिका।",
+   "source": "2009"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "RAJNEETI",
+   "emoji": "🗳️⚖️🔥",
+   "clue": "Prithviraj, Samar and Indu in a political family feud.",
+   "clueHi": "पृथ्वीराज, समर और इंदु, राजनीतिक परिवार की जंग।",
+   "source": "2010"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "BARFI",
+   "emoji": "🥶😊🎻",
+   "clue": "Barfi, Jhilmil and Shruti, a loving story of a deaf-mute boy.",
+   "clueHi": "बर्फ़ी, झिलमिल और श्रुति, एक मूक-बधिर लड़के की प्यारी कहानी।",
+   "source": "2012"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "HUNGAMA",
+   "emoji": "😂📞🏠",
+   "clue": "Nandu, Anjali and Raj, a mix-up with a daughter-in-law.",
+   "clueHi": "नंदू, अंजलि और राज, एक ग़लतफ़हमी से बनी कॉमेडी।",
+   "source": "2003"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "KAPOOR AND SONS",
+   "emoji": "🏡👴📷",
+   "clue": "Arjun, Rahul and Tia, two brothers and a family secret.",
+   "clueHi": "अर्जुन, राहुल और टिया, दो भाई और एक पारिवारिक राज़।",
+   "source": "2016"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "KHOSLA KA GHOSLA",
+   "emoji": "🏠⚖️😂",
+   "clue": "Kamal Kishore Khosla fights land grabbers in Delhi.",
+   "clueHi": "कमल किशोर खोसला दिल्ली में ज़मीन हड़पने वालों से लड़ता है।",
+   "source": "2006"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "PIKU",
+   "emoji": "🚗🍽️👨‍👧",
+   "clue": "Piku, Bhaskor and Rana on a road trip to Kolkata.",
+   "clueHi": "पीकू, भास्कर और राणा की कोलकाता सड़क यात्रा।",
+   "source": "2015"
+  },
+  {
+   "zone": "names",
+   "type": "Characters",
+   "answer": "WELCOME",
+   "emoji": "🔫🏖️😂",
+   "clue": "Uday Shetty, Majnu Bhai and Dr Ghunghroo, comic gangsters.",
+   "clueHi": "उदय शेट्टी, मजनू भाई और डॉ. घुंघरू, कॉमेडी गैंगस्टर।",
+   "source": "2007"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "SHOLAY",
+   "emoji": "🐎🔫🏜️",
+   "clue": "\"Kitne aadmi the?\" Which film has this line?",
+   "clueHi": "\"कितने आदमी थे?\" यह संवाद किस फ़िल्म का है?",
+   "source": "1975"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "DEEWAR",
+   "emoji": "🏢🧱💰",
+   "clue": "\"Mere paas maa hai.\" Which film has this line?",
+   "clueHi": "\"मेरे पास माँ है।\" यह संवाद किस फ़िल्म का है?",
+   "source": "1975"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "OM SHANTI OM",
+   "emoji": "🔥🎬💫",
+   "clue": "\"Ek chutki sindoor ki keemat tum kya jaano.\" Which film?",
+   "clueHi": "\"एक चुटकी सिंदूर की क़ीमत तुम क्या जानो।\" किस फ़िल्म का संवाद?",
+   "source": "2007"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "DABANGG",
+   "emoji": "😎👮🕶️",
+   "clue": "\"Thappad se darr nahi lagta sahab, pyaar se lagta hai.\" Which film?",
+   "clueHi": "\"थप्पड़ से डर नहीं लगता साहब, प्यार से लगता है।\" किस फ़िल्म का संवाद?",
+   "source": "2010"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "DILWALE DULHANIA LE JAYENGE",
+   "emoji": "🚆🌻💞",
+   "clue": "\"Ja Simran ja, jee le apni zindagi.\" Which film?",
+   "clueHi": "\"जा सिमरन जा, जी ले अपनी ज़िंदगी।\" किस फ़िल्म का संवाद?",
+   "source": "1995"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "MUGHAL E AZAM",
+   "emoji": "👑🏰💃",
+   "clue": "\"Salim tujhe marne nahi dega aur hum anarkali tujhe jeene nahi denge.\" Which film?",
+   "clueHi": "\"सलीम तुझे मरने नहीं देगा और हम अनारकली तुझे जीने नहीं देंगे।\" किस फ़िल्म का संवाद?",
+   "source": "1960"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "DON",
+   "emoji": "🕶️💼🌃",
+   "clue": "\"Don ko pakadna mushkil hi nahi, namumkin hai.\" Which film?",
+   "clueHi": "\"डॉन को पकड़ना मुश्किल ही नहीं, नामुमकिन है।\" किस फ़िल्म का संवाद?",
+   "source": "2006"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "DEVDAS",
+   "emoji": "🍷🏚️💔",
+   "clue": "\"Kaun kambakht bardasht karne ke liye peeta hai.\" Which film?",
+   "clueHi": "\"कौन कम्बख़्त बर्दाश्त करने के लिए पीता है।\" किस फ़िल्म का संवाद?",
+   "source": "2002"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "JAB WE MET",
+   "emoji": "🚆🧳😄",
+   "clue": "\"Main apni favourite hoon.\" Which film?",
+   "clueHi": "\"मैं अपनी फ़ेवरेट हूँ।\" किस फ़िल्म का संवाद?",
+   "source": "2007"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "CHAK DE INDIA",
+   "emoji": "🏑🇮🇳💪",
+   "clue": "\"Sattar minute hain tumhare paas.\" Which film?",
+   "clueHi": "\"सत्तर मिनट हैं तुम्हारे पास।\" किस फ़िल्म का संवाद?",
+   "source": "2007"
+  },
+  {
+   "zone": "dialogues",
+   "type": "Dialogue film",
+   "answer": "KUCH KUCH HOTA HAI",
+   "emoji": "🏀💘",
+   "clue": "\"Pyaar dosti hai.\" Which film?",
+   "clueHi": "\"प्यार दोस्ती है।\" किस फ़िल्म का संवाद?",
    "source": "1998"
   }
  ]
