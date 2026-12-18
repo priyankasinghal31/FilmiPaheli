@@ -22,6 +22,7 @@ android {
         versionName "1.0.7"
         // Where new films are downloaded from. Needs a public link to a JSON file like puzzles.json.
         buildConfigField "String", "CHALLENGE_URL", "\"https://raw.githubusercontent.com/priyankasinghal31/FilmiPaheli/main/app/src/main/assets/challenge.json\""
+        buildConfigField "String", "TRAIL_URL", "\"https://raw.githubusercontent.com/priyankasinghal31/FilmiPaheli/main/app/src/main/assets/trail.json\""
         buildConfigField "String", "PACKS_URL", "\"https://raw.githubusercontent.com/priyankasinghal31/FilmiPaheli/main/app/src/main/assets/packs.json\""
         buildConfigField "String", "CONTENT_URL", "\"https://raw.githubusercontent.com/priyankasinghal31/FilmiPaheli/main/app/src/main/assets/puzzles.json\""
     }
@@ -53,11 +54,14 @@ android {
             // Google's public TEST ids: safe to tap while developing.
             manifestPlaceholders = [admobAppId: "ca-app-pub-3940256099942544~3347511713"]
             buildConfigField "String", "REWARDED_ID", "\"ca-app-pub-3940256099942544/5224354917\""
+            buildConfigField "String", "INTERSTITIAL_ID", "\"ca-app-pub-3940256099942544/1033173712\""
         }
         release {
             // Your real AdMob ids. Release builds only.
             manifestPlaceholders = [admobAppId: "ca-app-pub-1510739602043175~3609227386"]
             buildConfigField "String", "REWARDED_ID", "\"ca-app-pub-1510739602043175/5353408105\""
+            // Paste the id of an Interstitial ad unit from AdMob here. While it is empty, no interstitial ads are shown.
+            buildConfigField "String", "INTERSTITIAL_ID", "\"\""
             minifyEnabled true
             shrinkResources true
             if (keystoreFile.exists()) {

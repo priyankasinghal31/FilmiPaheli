@@ -11,11 +11,14 @@ import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.FullScreenContentCallback;
 import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.interstitial.InterstitialAd;
+import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 import com.google.android.gms.ads.rewarded.RewardedAd;
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback;
 
 /**
- * Loads and shows AdMob rewarded ads. Ads only appear when the player taps a button to watch one.
+ * Loads and shows AdMob ads. Rewarded ads appear only when the player taps a button to watch one.
+ * A short interstitial ad can appear between films, never during a puzzle or a challenge.
  * The ad unit id comes from BuildConfig: Google's test id in debug builds, your real id in release.
  */
 public final class AdManager {
@@ -25,6 +28,8 @@ public final class AdManager {
     private final Context app;
     private RewardedAd rewarded;
     private boolean loading;
+    private InterstitialAd interstitial;
+    private boolean loadingInterstitial;
 
     public static synchronized AdManager get(Context ctx) {
         if (instance == null) instance = new AdManager(ctx.getApplicationContext());
@@ -36,7 +41,10 @@ public final class AdManager {
     }
 
     public void init() {
-        MobileAds.initialize(app, status -> loadRewarded());
+        MobileAds.initialize(app, status -> {
+            loadRewarded();
+            loadInterstitial();
+        });
     }
 
     private void loadRewarded() {
@@ -55,6 +63,52 @@ public final class AdManager {
                 loading = false;
             }
         });
+    }
+
+    private void loadInterstitial() {
+        if (BuildConfig.INTERSTITIAL_ID.isEmpty() || loadingInterstitial || interstitial != null) return;
+        loadingInterstitial = true;
+        InterstitialAd.load(app, BuildConfig.INTERSTITIAL_ID, new AdRequest.Builder().build(), new InterstitialAdLoadCallback() {
+            @Override
+            public void onAdLoaded(@NonNull InterstitialAd ad) {
+                interstitial = ad;
+                loadingInterstitial = false;
+            }
+
+            @Override
+            public void onAdFailedToLoad(@NonNull LoadAdError error) {
+                interstitial = null;
+                loadingInterstitial = false;
+            }
+        });
+    }
+
+    /**
+     * Shows the between-films ad if one is loaded, then runs 'next'. If there is no ad, 'next' runs at once,
+     * so the player never waits for an ad that is not there.
+     */
+    public void showInterstitial(Activity activity, Runnable next) {
+        if (interstitial == null) {
+            loadInterstitial();
+            next.run();
+            return;
+        }
+        final InterstitialAd ad = interstitial;
+        interstitial = null;
+        ad.setFullScreenContentCallback(new FullScreenContentCallback() {
+            @Override
+            public void onAdDismissedFullScreenContent() {
+                loadInterstitial();
+                next.run();
+            }
+
+            @Override
+            public void onAdFailedToShowFullScreenContent(@NonNull AdError error) {
+                loadInterstitial();
+                next.run();
+            }
+        });
+        ad.show(activity);
     }
 
     /** True when a rewarded ad is loaded and can be shown right now. */

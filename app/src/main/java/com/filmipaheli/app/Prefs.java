@@ -387,6 +387,11 @@ public final class Prefs {
         o.put("spinAdCount", sp.getInt("spinAdCount", 0));
         o.put("rateDone", sp.getBoolean("rateDone", false));
         o.put("rateMark", sp.getInt("rateMark", 0));
+        JSONObject trail = new JSONObject();
+        for (java.util.Map.Entry<String, ?> en : sp.getAll().entrySet()) {
+            if (en.getKey().startsWith("ts_") && en.getValue() instanceof Integer) trail.put(en.getKey().substring(3), en.getValue());
+        }
+        o.put("trail", trail);
         return o;
     }
 
@@ -427,6 +432,14 @@ public final class Prefs {
         }
         e.putBoolean("rateDone", sp.getBoolean("rateDone", false) || r.optBoolean("rateDone", false));
         e.putInt("rateMark", Math.max(sp.getInt("rateMark", 0), r.optInt("rateMark", 0)));
+        JSONObject trail = r.optJSONObject("trail");
+        if (trail != null) {
+            java.util.Iterator<String> it = trail.keys();
+            while (it.hasNext()) {
+                String k = it.next();
+                e.putInt("ts_" + k, Math.max(sp.getInt("ts_" + k, 0), trail.optInt(k, 0)));
+            }
+        }
         e.apply();
     }
 
@@ -486,5 +499,46 @@ public final class Prefs {
             }
         }
         e.apply();
+    }
+
+    // ---- puzzle trail ----
+    /** Best stars (0 to 3) for a trail level. 0 means not solved yet. */
+    public int trailStars(int level) {
+        return sp.getInt("ts_" + level, 0);
+    }
+
+    public void setTrailStars(int level, int stars) {
+        if (stars > trailStars(level)) sp.edit().putInt("ts_" + level, stars).apply();
+    }
+
+    /** How many levels in a row from level 1 are solved. The next level to play is this plus one. */
+    public int trailSolved(int total) {
+        int n = 0;
+        while (n < total && trailStars(n + 1) > 0) n++;
+        return n;
+    }
+
+    public int trailStarTotal(int upToLevel) {
+        int t = 0;
+        for (int i = 1; i <= upToLevel; i++) t += trailStars(i);
+        return t;
+    }
+
+    // ---- interstitial ads between films ----
+    /** Counts a finished film. Returns true when an ad is due (every 2nd or 3rd film, and never in the first 2). */
+    public boolean filmFinishedAdDue() {
+        int done = sp.getInt("adFilms", 0) + 1;
+        int next = sp.getInt("adEvery", 0);
+        if (next == 0) next = 2 + (int) (Math.random() * 2);
+        sp.edit().putInt("adFilms", done).putInt("adEvery", next).apply();
+        return done >= next && sp.getInt("adTotal", 0) >= 2;
+    }
+
+    public void adShown() {
+        sp.edit().putInt("adFilms", 0).putInt("adEvery", 2 + (int) (Math.random() * 2)).apply();
+    }
+
+    public void countFilmForAds() {
+        sp.edit().putInt("adTotal", sp.getInt("adTotal", 0) + 1).apply();
     }
 }

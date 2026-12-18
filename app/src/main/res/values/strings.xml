@@ -219,4 +219,18 @@
 
     <!-- Play Games leaderboard id for the Daily Challenge. Leave 0 until the leaderboard exists. -->
     <string name="leaderboard_daily_id" translatable="false">0</string>
+
+    <!-- Bottom bar and Puzzle Trail -->
+    <string name="nav_home">Home</string>
+    <string name="nav_puzzles">Puzzles</string>
+    <string name="nav_challenges">Challenges</string>
+    <string name="nav_awards">Awards</string>
+    <string name="nav_settings">Settings</string>
+    <string name="trail_title">Puzzles</string>
+    <string name="trail_level">Level %1$d</string>
+    <string name="trail_locked">Finish the level before this one to open it.</string>
+    <string name="trail_info_title">How the trail works</string>
+    <string name="trail_info_message">Finish each level to open the next. Fill in the missing word of a song, a dialogue or a Bollywood fact. Hearts left give stars, up to 3 per level. The counter shows your stars out of the stars possible for the levels you have played. All levels: %1$d of %2$d stars.</string>
+    <string name="result_was_answer">The answer was</string>
+    <string name="share_trail">I cleared level %1$d of the Filmi Paheli puzzle trail with %2$s left. Can you? %3$s</string>
 </resources>

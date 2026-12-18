@@ -44,13 +44,17 @@ public class ResultActivity extends AppCompatActivity {
         String packId = in.getStringExtra(GameActivity.EX_PACK);
         String puzzleId = in.getStringExtra(GameActivity.EX_PUZZLE);
         boolean daily = in.getBooleanExtra(GameActivity.EX_DAILY, false);
-        Puzzle puzzle = repo.byId(puzzleId);
+        int trailLevel = in.getIntExtra(GameActivity.EX_TRAIL_LEVEL, 0);
+        TrailData trail = TrailData.get(this);
+        Puzzle puzzle = trailLevel > 0 && trail.level(trailLevel) != null
+                ? trail.level(trailLevel).puzzle : repo.byId(puzzleId);
 
         ((TextView) findViewById(R.id.rTitle)).setText(
                 stars == 3 ? R.string.result_win3 : stars == 2 ? R.string.result_win2 : R.string.result_win1);
-        ((TextView) findViewById(R.id.rSmall)).setText(R.string.result_was_win);
+        ((TextView) findViewById(R.id.rSmall)).setText(trailLevel > 0 ? R.string.result_was_answer : R.string.result_was_win);
         ((TextView) findViewById(R.id.rAnswer)).setText(puzzle.answer);
-        ((TextView) findViewById(R.id.rInfo)).setText(puzzle.category + ", " + puzzle.year);
+        ((TextView) findViewById(R.id.rInfo)).setText(puzzle.year == null || puzzle.year.isEmpty()
+                ? puzzle.category : puzzle.category + ", " + puzzle.year);
 
         View reward = findViewById(R.id.rReward);
         reward.setVisibility(gain > 0 ? View.VISIBLE : View.GONE);
@@ -61,32 +65,52 @@ public class ResultActivity extends AppCompatActivity {
         Achievements.checkAndAnnounce(this);
         CloudSave.sync(this, null);
 
+        // Every 2nd or 3rd finished film an ad can show, when the player moves on. Counted once per result.
+        if (savedInstanceState == null) {
+            prefs.countFilmForAds();
+            adDue = prefs.filmFinishedAdDue();
+        }
+
         // Happy moment, so ask for a rating (at 5, 25 and 75 solved films).
         if (stars >= 2 && prefs.shouldAskRating(repo.solvedFilmCount(prefs))) {
             new Handler(Looper.getMainLooper()).postDelayed(this::askForRating, 1600);
         }
 
         Button next = findViewById(R.id.btnNext);
-        next.setText(daily ? R.string.back_home : R.string.next_puzzle);
+        final boolean lastTrail = trailLevel > 0 && trailLevel >= trail.count();
+        next.setText(daily || lastTrail ? R.string.back_home : R.string.next_puzzle);
         next.setOnClickListener(v -> {
             Feedback.get(this).tap();
-            if (daily) {
-                goHome();
-                return;
-            }
-            Puzzle n = repo.next(packId, puzzleId, prefs);
-            Intent i = new Intent(this, GameActivity.class);
-            i.putExtra(GameActivity.EX_PACK, n.pack);
-            i.putExtra(GameActivity.EX_PUZZLE, n.id);
-            startActivity(i);
-            finish();
+            proceed(() -> {
+                if (trailLevel > 0) {
+                    if (lastTrail) {
+                        finish();
+                        return;
+                    }
+                    Intent i = new Intent(this, GameActivity.class);
+                    i.putExtra(GameActivity.EX_TRAIL_LEVEL, trailLevel + 1);
+                    startActivity(i);
+                    finish();
+                    return;
+                }
+                if (daily) {
+                    goHome();
+                    return;
+                }
+                Puzzle n = repo.next(packId, puzzleId, prefs);
+                Intent i = new Intent(this, GameActivity.class);
+                i.putExtra(GameActivity.EX_PACK, n.pack);
+                i.putExtra(GameActivity.EX_PUZZLE, n.id);
+                startActivity(i);
+                finish();
+            });
         });
 
         findViewById(R.id.btnShare).setOnClickListener(v -> {
             Feedback.get(this).tap();
             prefs.addStat("share");
             Achievements.checkAndAnnounce(this);
-            shareResult(stars, daily, packId);
+            shareResult(stars, daily, packId, trailLevel);
         });
 
         findViewById(R.id.btnHome).setOnClickListener(v -> {
@@ -118,12 +142,13 @@ public class ResultActivity extends AppCompatActivity {
     }
 
     /** Shares a message that does not reveal the answer. Hearts left equals stars earned. */
-    private void shareResult(int hearts, boolean daily, String packId) {
+    private void shareResult(int hearts, boolean daily, String packId, int trailLevel) {
         StringBuilder h = new StringBuilder();
         for (int i = 0; i < 3; i++) h.append(i < hearts ? "❤️" : "🖤");
         String link = "https://play.google.com/store/apps/details?id=" + getPackageName();
         String text = daily
                 ? getString(R.string.share_daily, h, link)
+                : trailLevel > 0 ? getString(R.string.share_trail, trailLevel, h, link)
                 : getString(R.string.share_pack, Pack.byId(this, packId).name(this), h, link);
         Intent send = new Intent(Intent.ACTION_SEND);
         send.setType("text/plain");
@@ -147,6 +172,19 @@ public class ResultActivity extends AppCompatActivity {
             s.setScaleY(0f);
             s.animate().scaleX(1f).scaleY(1f).setStartDelay(150L * i).setDuration(350)
                     .setInterpolator(new android.view.animation.OvershootInterpolator(3f)).start();
+        }
+    }
+
+    private boolean adDue;
+
+    /** Runs 'next', after a short ad if one is due. Never shows an ad if none is loaded. */
+    private void proceed(Runnable next) {
+        if (adDue) {
+            adDue = false;
+            Prefs.get(this).adShown();
+            AdManager.get(this).showInterstitial(this, next);
+        } else {
+            next.run();
         }
     }
 

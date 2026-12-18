@@ -31,6 +31,10 @@ public final class RemoteContent {
         return new File(ctx.getFilesDir(), "challenge_remote.json");
     }
 
+    static File trailFile(Context ctx) {
+        return new File(ctx.getFilesDir(), "trail_remote.json");
+    }
+
     static File packsFile(Context ctx) {
         return new File(ctx.getFilesDir(), "packs_remote.json");
     }
@@ -65,6 +69,15 @@ public final class RemoteContent {
                     }
                     if (!tmp.renameTo(challengeFile(app))) tmp.delete();
                 }
+                // The puzzle trail levels, so new levels can appear without an app update.
+                String trail = download(BuildConfig.TRAIL_URL);
+                if (trail != null && validTrail(trail)) {
+                    File tmp = new File(app.getFilesDir(), "trail_remote.tmp");
+                    try (FileOutputStream out = new FileOutputStream(tmp)) {
+                        out.write(trail.getBytes("UTF-8"));
+                    }
+                    if (!tmp.renameTo(trailFile(app))) tmp.delete();
+                }
                 // The pack list, so new packs can appear without an app update.
                 String packs = download(BuildConfig.PACKS_URL);
                 if (packs != null && validPacks(packs)) {
@@ -96,6 +109,29 @@ public final class RemoteContent {
             return out.toString("UTF-8");
         } finally {
             c.disconnect();
+        }
+    }
+
+    /** Only accepts a trail file that is shaped like trail.json. */
+    private static boolean validTrail(String json) {
+        try {
+            JSONObject o = new JSONObject(json);
+            JSONArray zones = o.getJSONArray("zones");
+            JSONArray levels = o.getJSONArray("levels");
+            if (zones.length() == 0 || levels.length() == 0 || levels.length() > 2000) return false;
+            for (int i = 0; i < zones.length(); i++) {
+                JSONObject z = zones.getJSONObject(i);
+                for (String k : new String[]{"id", "en", "top", "bottom", "path"}) if (z.optString(k, "").isEmpty()) return false;
+                for (String k : new String[]{"top", "bottom", "path"}) android.graphics.Color.parseColor(z.getString(k));
+            }
+            for (int i = 0; i < levels.length(); i++) {
+                JSONObject l = levels.getJSONObject(i);
+                for (String k : new String[]{"zone", "type", "answer", "emoji", "clue"}) if (l.optString(k, "").isEmpty()) return false;
+                if (!ANSWER.matcher(l.getString("answer")).matches()) return false;
+            }
+            return true;
+        } catch (Exception e) {
+            return false;
         }
     }
 

@@ -29,6 +29,7 @@ public class SettingsActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_settings);
+        BottomNav.attach(this, BottomNav.SETTINGS);
         Edge.apply(this);
         Prefs prefs = Prefs.get(this);
 

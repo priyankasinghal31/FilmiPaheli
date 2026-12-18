@@ -1,0 +1,300 @@
+{
+ "zones": [
+  {
+   "id": "salman",
+   "en": "Salman Khan",
+   "hi": "सलमान ख़ान",
+   "top": "#2B1A06",
+   "bottom": "#6B4208",
+   "path": "#FFB224"
+  },
+  {
+   "id": "srk",
+   "en": "Shah Rukh Khan",
+   "hi": "शाहरुख़ ख़ान",
+   "top": "#062829",
+   "bottom": "#0B5F5A",
+   "path": "#19C3A6"
+  },
+  {
+   "id": "preity",
+   "en": "Preity Zinta",
+   "hi": "प्रीति ज़िंटा",
+   "top": "#2B0A1E",
+   "bottom": "#7C1A4F",
+   "path": "#F0386B"
+  }
+ ],
+ "levels": [
+  {
+   "zone": "salman",
+   "type": "Song",
+   "answer": "DEEWANA",
+   "emoji": "🎶💘🌹",
+   "clue": "Dil ___ bin sajna ke maane na",
+   "clueHi": "दिल ___ बिन सजना के माने ना",
+   "source": "Maine Pyar Kiya"
+  },
+  {
+   "zone": "salman",
+   "type": "Dialogue",
+   "answer": "COMMITMENT",
+   "emoji": "🤝💪🔫",
+   "clue": "Ek baar jo maine ___ kar di, uske baad main apne aap ki bhi nahi sunta",
+   "clueHi": "एक बार जो मैंने ___ कर दी, उसके बाद मैं अपने आप की भी नहीं सुनता",
+   "source": "Wanted"
+  },
+  {
+   "zone": "salman",
+   "type": "Dialogue",
+   "answer": "SORRY",
+   "emoji": "🤗🚫🙏",
+   "clue": "Dosti ka ek usool hai madam: no ___, no thank you",
+   "clueHi": "दोस्ती का एक उसूल है मैडम: नो ___, नो थैंक यू",
+   "source": "Maine Pyar Kiya"
+  },
+  {
+   "zone": "salman",
+   "type": "Song",
+   "answer": "DEVAR",
+   "emoji": "💃👰🎶",
+   "clue": "Didi tera ___ deewana",
+   "clueHi": "दीदी तेरा ___ दीवाना",
+   "source": "Hum Aapke Hain Koun"
+  },
+  {
+   "zone": "salman",
+   "type": "Song",
+   "answer": "RAAT",
+   "emoji": "🌙🕺🎉",
+   "clue": "Jumme ki ___ hai",
+   "clueHi": "जुम्मे की ___ है",
+   "source": "Kick"
+  },
+  {
+   "zone": "salman",
+   "type": "Song",
+   "answer": "SELFIE",
+   "emoji": "🤳😄🎶",
+   "clue": "___ le le re",
+   "clueHi": "___ ले ले रे",
+   "source": "Bajrangi Bhaijaan"
+  },
+  {
+   "zone": "salman",
+   "type": "Character",
+   "answer": "PANDEY",
+   "emoji": "👮🕶️💥",
+   "clue": "The daring cop Chulbul ___ is played by Salman in Dabangg",
+   "clueHi": "दबंग में सलमान का किरदार पुलिसवाला चुलबुल ___ है",
+   "source": "Dabangg"
+  },
+  {
+   "zone": "salman",
+   "type": "Film title",
+   "answer": "TIGER",
+   "emoji": "🐯🕵️🔥",
+   "clue": "Ek Tha ___, the spy film with Katrina Kaif",
+   "clueHi": "एक था ___, कैटरीना कैफ़ के साथ जासूसी फ़िल्म",
+   "source": "2012"
+  },
+  {
+   "zone": "salman",
+   "type": "Film title",
+   "answer": "PAYO",
+   "emoji": "👑🎶🌸",
+   "clue": "Prem Ratan Dhan ___",
+   "clueHi": "प्रेम रतन धन ___",
+   "source": "2015"
+  },
+  {
+   "zone": "salman",
+   "type": "Film title",
+   "answer": "BHAIJAAN",
+   "emoji": "🙏🧒🇮🇳",
+   "clue": "Bajrangi ___, the story of a man and a lost little girl",
+   "clueHi": "बजरंगी ___, एक आदमी और खोई हुई बच्ची की कहानी",
+   "source": "2015"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "SENORITA",
+   "emoji": "💃🚂🌼",
+   "clue": "Bade bade deshon mein aisi chhoti chhoti baatein hoti rehti hain, ___",
+   "clueHi": "बड़े बड़े देशों में ऐसी छोटी छोटी बातें होती रहती हैं, ___",
+   "source": "Dilwale Dulhania Le Jayenge"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "SIMRAN",
+   "emoji": "🚂🏃‍♀️🌼",
+   "clue": "Ja ___, ja, jee le apni zindagi",
+   "clueHi": "जा ___, जा, जी ले अपनी ज़िंदगी",
+   "source": "Dilwale Dulhania Le Jayenge"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "DOST",
+   "emoji": "🎬🌟🤝",
+   "clue": "Picture abhi baaki hai mere ___",
+   "clueHi": "पिक्चर अभी बाक़ी है मेरे ___",
+   "source": "Om Shanti Om"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "HOTA",
+   "emoji": "💞🏀🌸",
+   "clue": "Kuch kuch ___ hai, Rahul, tum nahi samjhoge",
+   "clueHi": "कुछ कुछ ___ है, राहुल, तुम नहीं समझोगे",
+   "source": "Kuch Kuch Hota Hai"
+  },
+  {
+   "zone": "srk",
+   "type": "Film title",
+   "answer": "GHAM",
+   "emoji": "👨‍👩‍👦🪔🎶",
+   "clue": "Kabhi Khushi Kabhie ___",
+   "clueHi": "कभी ख़ुशी कभी ___",
+   "source": "2001"
+  },
+  {
+   "zone": "srk",
+   "type": "Song",
+   "answer": "JANNAT",
+   "emoji": "🚂🏔️🎶",
+   "clue": "Jinke sar ho ishq ki chhaon, paaon ke neeche ___ hogi",
+   "clueHi": "जिनके सर हो इश्क़ की छाँव, पाँव के नीचे ___ होगी",
+   "source": "Dil Se"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "NAMUMKIN",
+   "emoji": "🕶️🔫🏙️",
+   "clue": "Don ko pakadna mushkil hi nahi, ___ hai",
+   "clueHi": "डॉन को पकड़ना मुश्किल ही नहीं, ___ है",
+   "source": "Don"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "KIRAN",
+   "emoji": "😨🔪🌹",
+   "clue": "K-k-k-___",
+   "clueHi": "क-क-क-___",
+   "source": "Darr"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "SATTAR",
+   "emoji": "🏑⏱️🇮🇳",
+   "clue": "___ minute hain tumhare paas",
+   "clueHi": "___ मिनट हैं तुम्हारे पास",
+   "source": "Chak De India"
+  },
+  {
+   "zone": "srk",
+   "type": "Dialogue",
+   "answer": "BAAZIGAR",
+   "emoji": "🎲🔥😎",
+   "clue": "Haar kar jeetne waale ko ___ kehte hain",
+   "clueHi": "हार कर जीतने वाले को ___ कहते हैं",
+   "source": "Baazigar"
+  },
+  {
+   "zone": "preity",
+   "type": "Trivia",
+   "answer": "SE",
+   "emoji": "🎬🌟💃",
+   "clue": "Preity's first film in 1998 was Dil ___",
+   "clueHi": "प्रीति की पहली फ़िल्म 1998 में दिल ___ थी",
+   "source": "Preity Zinta"
+  },
+  {
+   "zone": "preity",
+   "type": "Character",
+   "answer": "NAINA",
+   "emoji": "💞🗽😢",
+   "clue": "In Kal Ho Naa Ho, Preity plays ___ Catherine Kapur",
+   "clueHi": "कल हो ना हो में प्रीति ___ कैथरीन कपूर बनी हैं",
+   "source": "Kal Ho Naa Ho"
+  },
+  {
+   "zone": "preity",
+   "type": "Character",
+   "answer": "NISHA",
+   "emoji": "👽🧠💘",
+   "clue": "In Koi Mil Gaya, Preity plays Rohit's love, ___",
+   "clueHi": "कोई मिल गया में प्रीति रोहित की प्रेमिका ___ बनी हैं",
+   "source": "Koi Mil Gaya"
+  },
+  {
+   "zone": "preity",
+   "type": "Trivia",
+   "answer": "TWENTY TWO",
+   "emoji": "⛓️🇵🇰⏳",
+   "clue": "In Veer-Zaara, Veer spends ___ years in a Pakistani jail",
+   "clueHi": "वीर-ज़ारा में वीर पाकिस्तानी जेल में ___ साल बिताता है",
+   "source": "Veer-Zaara"
+  },
+  {
+   "zone": "preity",
+   "type": "Trivia",
+   "answer": "AUSTRALIA",
+   "emoji": "🦘🏙️💑",
+   "clue": "Salaam Namaste, with Saif Ali Khan, is set in this country",
+   "clueHi": "सैफ़ अली ख़ान के साथ सलाम नमस्ते इस देश में बसी है। नाम बताइए",
+   "source": "Salaam Namaste"
+  },
+  {
+   "zone": "preity",
+   "type": "Character",
+   "answer": "SHALINI",
+   "emoji": "💍🚗🌅",
+   "clue": "In Dil Chahta Hai, Akash falls for ___",
+   "clueHi": "दिल चाहता है में आकाश ___ से प्यार करता है",
+   "source": "Dil Chahta Hai"
+  },
+  {
+   "zone": "preity",
+   "type": "Trivia",
+   "answer": "PUNJAB",
+   "emoji": "🏏🏆💃",
+   "clue": "Preity co-owns the IPL team ___ Kings",
+   "clueHi": "प्रीति आईपीएल टीम ___ किंग्स की सह-मालिक हैं",
+   "source": "Preity Zinta"
+  },
+  {
+   "zone": "preity",
+   "type": "Trivia",
+   "answer": "PERK",
+   "emoji": "🍫📺😊",
+   "clue": "Before films, Preity was famous in a TV ad for this chocolate bar ___",
+   "clueHi": "फ़िल्मों से पहले प्रीति एक चॉकलेट के विज्ञापन में मशहूर हुईं। उसका नाम ___",
+   "source": "Preity Zinta"
+  },
+  {
+   "zone": "preity",
+   "type": "Trivia",
+   "answer": "DIMPLES",
+   "emoji": "😊✨💖",
+   "clue": "Preity is famous for her sweet smile and her ___",
+   "clueHi": "प्रीति अपनी मीठी मुस्कान और ___ के लिए मशहूर हैं",
+   "source": "Preity Zinta"
+  },
+  {
+   "zone": "preity",
+   "type": "Film title",
+   "answer": "SOLDIER",
+   "emoji": "🎖️💥🏔️",
+   "clue": "___ (1998), an action film with Bobby Deol and Preity",
+   "clueHi": "___ (1998), बॉबी देओल और प्रीति के साथ एक्शन फ़िल्म",
+   "source": "1998"
+  }
+ ]
+}

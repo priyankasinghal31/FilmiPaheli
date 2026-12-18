@@ -59,6 +59,10 @@
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
+            android:name=".TrailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".ChallengeActivity"
             android:exported="false"
             android:screenOrientation="portrait" />

@@ -1,0 +1,40 @@
+# Puzzle Trail levels. Built into app/src/main/assets/trail.json by tools/build_trail.py
+#
+# A zone line starts with @ :   @zone|id|English name|Hindi name|top colour|bottom colour|path colour
+# A level line:                 zone|TYPE|ANSWER|emoji|English clue (with ___ for the blank)|Hindi clue|source (shown on the ticket)
+# TYPE is shown on the ticket: Song, Dialogue, Character, Film title, Trivia.
+# Levels are numbered in file order, so only ever add new levels at the end of the file.
+# Answers use A-Z and single spaces only. Each zone has 10 levels.
+@zone|salman|Salman Khan|सलमान ख़ान|#2B1A06|#6B4208|#FFB224
+@zone|srk|Shah Rukh Khan|शाहरुख़ ख़ान|#062829|#0B5F5A|#19C3A6
+@zone|preity|Preity Zinta|प्रीति ज़िंटा|#2B0A1E|#7C1A4F|#F0386B
+salman|Song|DEEWANA|🎶💘🌹|Dil ___ bin sajna ke maane na|दिल ___ बिन सजना के माने ना|Maine Pyar Kiya
+salman|Dialogue|COMMITMENT|🤝💪🔫|Ek baar jo maine ___ kar di, uske baad main apne aap ki bhi nahi sunta|एक बार जो मैंने ___ कर दी, उसके बाद मैं अपने आप की भी नहीं सुनता|Wanted
+salman|Dialogue|SORRY|🤗🚫🙏|Dosti ka ek usool hai madam: no ___, no thank you|दोस्ती का एक उसूल है मैडम: नो ___, नो थैंक यू|Maine Pyar Kiya
+salman|Song|DEVAR|💃👰🎶|Didi tera ___ deewana|दीदी तेरा ___ दीवाना|Hum Aapke Hain Koun
+salman|Song|RAAT|🌙🕺🎉|Jumme ki ___ hai|जुम्मे की ___ है|Kick
+salman|Song|SELFIE|🤳😄🎶|___ le le re|___ ले ले रे|Bajrangi Bhaijaan
+salman|Character|PANDEY|👮🕶️💥|The daring cop Chulbul ___ is played by Salman in Dabangg|दबंग में सलमान का किरदार पुलिसवाला चुलबुल ___ है|Dabangg
+salman|Film title|TIGER|🐯🕵️🔥|Ek Tha ___, the spy film with Katrina Kaif|एक था ___, कैटरीना कैफ़ के साथ जासूसी फ़िल्म|2012
+salman|Film title|PAYO|👑🎶🌸|Prem Ratan Dhan ___|प्रेम रतन धन ___|2015
+salman|Film title|BHAIJAAN|🙏🧒🇮🇳|Bajrangi ___, the story of a man and a lost little girl|बजरंगी ___, एक आदमी और खोई हुई बच्ची की कहानी|2015
+srk|Dialogue|SENORITA|💃🚂🌼|Bade bade deshon mein aisi chhoti chhoti baatein hoti rehti hain, ___|बड़े बड़े देशों में ऐसी छोटी छोटी बातें होती रहती हैं, ___|Dilwale Dulhania Le Jayenge
+srk|Dialogue|SIMRAN|🚂🏃‍♀️🌼|Ja ___, ja, jee le apni zindagi|जा ___, जा, जी ले अपनी ज़िंदगी|Dilwale Dulhania Le Jayenge
+srk|Dialogue|DOST|🎬🌟🤝|Picture abhi baaki hai mere ___|पिक्चर अभी बाक़ी है मेरे ___|Om Shanti Om
+srk|Dialogue|HOTA|💞🏀🌸|Kuch kuch ___ hai, Rahul, tum nahi samjhoge|कुछ कुछ ___ है, राहुल, तुम नहीं समझोगे|Kuch Kuch Hota Hai
+srk|Film title|GHAM|👨‍👩‍👦🪔🎶|Kabhi Khushi Kabhie ___|कभी ख़ुशी कभी ___|2001
+srk|Song|JANNAT|🚂🏔️🎶|Jinke sar ho ishq ki chhaon, paaon ke neeche ___ hogi|जिनके सर हो इश्क़ की छाँव, पाँव के नीचे ___ होगी|Dil Se
+srk|Dialogue|NAMUMKIN|🕶️🔫🏙️|Don ko pakadna mushkil hi nahi, ___ hai|डॉन को पकड़ना मुश्किल ही नहीं, ___ है|Don
+srk|Dialogue|KIRAN|😨🔪🌹|K-k-k-___|क-क-क-___|Darr
+srk|Dialogue|SATTAR|🏑⏱️🇮🇳|___ minute hain tumhare paas|___ मिनट हैं तुम्हारे पास|Chak De India
+srk|Dialogue|BAAZIGAR|🎲🔥😎|Haar kar jeetne waale ko ___ kehte hain|हार कर जीतने वाले को ___ कहते हैं|Baazigar
+preity|Trivia|SE|🎬🌟💃|Preity's first film in 1998 was Dil ___|प्रीति की पहली फ़िल्म 1998 में दिल ___ थी|Preity Zinta
+preity|Character|NAINA|💞🗽😢|In Kal Ho Naa Ho, Preity plays ___ Catherine Kapur|कल हो ना हो में प्रीति ___ कैथरीन कपूर बनी हैं|Kal Ho Naa Ho
+preity|Character|NISHA|👽🧠💘|In Koi Mil Gaya, Preity plays Rohit's love, ___|कोई मिल गया में प्रीति रोहित की प्रेमिका ___ बनी हैं|Koi Mil Gaya
+preity|Trivia|TWENTY TWO|⛓️🇵🇰⏳|In Veer-Zaara, Veer spends ___ years in a Pakistani jail|वीर-ज़ारा में वीर पाकिस्तानी जेल में ___ साल बिताता है|Veer-Zaara
+preity|Trivia|AUSTRALIA|🦘🏙️💑|Salaam Namaste, with Saif Ali Khan, is set in this country|सैफ़ अली ख़ान के साथ सलाम नमस्ते इस देश में बसी है। नाम बताइए|Salaam Namaste
+preity|Character|SHALINI|💍🚗🌅|In Dil Chahta Hai, Akash falls for ___|दिल चाहता है में आकाश ___ से प्यार करता है|Dil Chahta Hai
+preity|Trivia|PUNJAB|🏏🏆💃|Preity co-owns the IPL team ___ Kings|प्रीति आईपीएल टीम ___ किंग्स की सह-मालिक हैं|Preity Zinta
+preity|Trivia|PERK|🍫📺😊|Before films, Preity was famous in a TV ad for this chocolate bar ___|फ़िल्मों से पहले प्रीति एक चॉकलेट के विज्ञापन में मशहूर हुईं। उसका नाम ___|Preity Zinta
+preity|Trivia|DIMPLES|😊✨💖|Preity is famous for her sweet smile and her ___|प्रीति अपनी मीठी मुस्कान और ___ के लिए मशहूर हैं|Preity Zinta
+preity|Film title|SOLDIER|🎖️💥🏔️|___ (1998), an action film with Bobby Deol and Preity|___ (1998), बॉबी देओल और प्रीति के साथ एक्शन फ़िल्म|1998

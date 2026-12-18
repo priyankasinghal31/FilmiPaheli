@@ -43,6 +43,7 @@ public class ChallengeActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_challenge);
+        BottomNav.attach(this, BottomNav.CHALLENGES);
         Edge.apply(this);
         prefs = Prefs.get(this);
         repo = PuzzleRepository.get(this);

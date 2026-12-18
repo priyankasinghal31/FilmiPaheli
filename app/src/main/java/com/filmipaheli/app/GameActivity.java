@@ -31,6 +31,8 @@ public class GameActivity extends AppCompatActivity {
     public static final String EX_PACK = "pack";
     public static final String EX_PUZZLE = "puzzle";
     public static final String EX_DAILY = "daily";
+    /** Puzzle Trail level number (1 and up). 0 means a normal pack puzzle. */
+    public static final String EX_TRAIL_LEVEL = "trailLevel";
     // Challenge mode: five films in a row, timed, no hints.
     public static final String EX_CHALLENGE = "challenge";
     public static final String EX_CH_INDICES = "chIndices";
@@ -56,6 +58,8 @@ public class GameActivity extends AppCompatActivity {
     private boolean locked;
     private int lives = MAX_LIVES;
     private long lastFreeHint;
+
+    private int trailLevel;
 
     // challenge state
     private boolean challenge;
@@ -113,6 +117,14 @@ public class GameActivity extends AppCompatActivity {
                 return;
             }
             puzzle = data.puzzleAt(repo, chIndices[0]);
+        } else if (in.getIntExtra(EX_TRAIL_LEVEL, 0) > 0) {
+            trailLevel = in.getIntExtra(EX_TRAIL_LEVEL, 0);
+            TrailData.Level lv = TrailData.get(this).level(trailLevel);
+            if (lv == null) {
+                finish();
+                return;
+            }
+            puzzle = lv.puzzle;
         } else {
             puzzle = puzzleId != null ? repo.byId(puzzleId) : repo.firstToPlay(packId, prefs);
         }
@@ -175,6 +187,10 @@ public class GameActivity extends AppCompatActivity {
                     MODE_DAILY.equals(getIntent().getStringExtra(EX_CH_MODE))
                             ? getString(R.string.challenge_daily_title) : getString(R.string.challenge_friend_title));
             ((TextView) findViewById(R.id.countText)).setText(getString(R.string.challenge_film_of, chPos + 1, ChallengeData.FILMS));
+        } else if (trailLevel > 0) {
+            TrailData.Level lv = TrailData.get(this).level(trailLevel);
+            ((TextView) findViewById(R.id.packTitle)).setText(lv.zone.name(hindi));
+            ((TextView) findViewById(R.id.countText)).setText(getString(R.string.trail_level, trailLevel));
         } else {
             ((TextView) findViewById(R.id.packTitle)).setText(daily ? getString(R.string.daily_puzzle) : Pack.byId(this, puzzle.pack).name(this));
             List<Puzzle> inPack = repo.inPack(puzzle.pack);
@@ -186,7 +202,9 @@ public class GameActivity extends AppCompatActivity {
         ((TextView) findViewById(R.id.emojiText)).setText(puzzle.emoji);
         ((TextView) findViewById(R.id.clueText)).setText(puzzle.clueFor(hindi));
         ((TextView) findViewById(R.id.chipCat)).setText(puzzle.category);
-        ((TextView) findViewById(R.id.chipYear)).setText(puzzle.year);
+        TextView year = findViewById(R.id.chipYear);
+        year.setText(puzzle.year);
+        year.setVisibility(puzzle.year == null || puzzle.year.isEmpty() ? View.GONE : View.VISIBLE);
     }
 
     // ------------------------------------------------------------- challenge
@@ -407,7 +425,12 @@ public class GameActivity extends AppCompatActivity {
         // Stars follow the hearts left. Needing an ad for another chance leaves one heart at most.
         int stars = lives >= 3 ? 3 : lives == 2 ? 2 : 1;
         int gain = 0;
-        if (!repo.isSolved(prefs, puzzle)) gain += 10 * stars;
+        if (trailLevel > 0) {
+            if (prefs.trailStars(trailLevel) == 0) gain += 10 * stars;
+            prefs.setTrailStars(trailLevel, stars);
+        } else if (!repo.isSolved(prefs, puzzle)) {
+            gain += 10 * stars;
+        }
         if (stars == 3) prefs.addStat("three");
         if (daily) prefs.markDailyPlayed();
         if (daily && !prefs.dailyDone()) {
@@ -415,7 +438,7 @@ public class GameActivity extends AppCompatActivity {
             gain += 50;
             prefs.markDailyDone();
         }
-        prefs.markSolved(puzzle.id);
+        if (trailLevel == 0) prefs.markSolved(puzzle.id);
         prefs.markPlayedToday();
         prefs.addCoins(gain);
         prefs.clearPendingLoss();
@@ -426,6 +449,7 @@ public class GameActivity extends AppCompatActivity {
         i.putExtra(EX_PACK, puzzle.pack);
         i.putExtra(EX_PUZZLE, puzzle.id);
         i.putExtra(EX_DAILY, daily);
+        i.putExtra(EX_TRAIL_LEVEL, trailLevel);
         startActivity(i);
         finish();
     }
