@@ -215,6 +215,7 @@
     <string name="nav_settings">सेटिंग</string>
     <string name="trail_title">पहेलियाँ</string>
     <string name="trail_level">लेवल %1$d</string>
+    <string name="trail_stage">चरण %1$d</string>
     <string name="trail_locked">इसे खोलने के लिए पिछला लेवल पूरा करें।</string>
     <string name="trail_info_title">ट्रेल कैसे चलता है</string>
     <string name="trail_info_message">अगला लेवल खोलने के लिए हर लेवल पूरा करें। किसी गाने, संवाद या बॉलीवुड तथ्य का छूटा हुआ शब्द भरें। बचे हुए दिलों से सितारे मिलते हैं, हर लेवल पर 3 तक। काउंटर आपके खेले हुए लेवलों के संभव सितारों में से आपके सितारे दिखाता है। सभी लेवल: %2$d में से %1$d सितारे।</string>

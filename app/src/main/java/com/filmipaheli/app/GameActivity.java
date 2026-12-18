@@ -189,7 +189,7 @@ public class GameActivity extends AppCompatActivity {
             ((TextView) findViewById(R.id.countText)).setText(getString(R.string.challenge_film_of, chPos + 1, ChallengeData.FILMS));
         } else if (trailLevel > 0) {
             TrailData.Level lv = TrailData.get(this).level(trailLevel);
-            ((TextView) findViewById(R.id.packTitle)).setText(lv.zone.name(hindi));
+            ((TextView) findViewById(R.id.packTitle)).setText(getString(R.string.trail_stage, TrailData.get(this).zones().indexOf(lv.zone) + 1));
             ((TextView) findViewById(R.id.countText)).setText(getString(R.string.trail_level, trailLevel));
         } else {
             ((TextView) findViewById(R.id.packTitle)).setText(daily ? getString(R.string.daily_puzzle) : Pack.byId(this, puzzle.pack).name(this));

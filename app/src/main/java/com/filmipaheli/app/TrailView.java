@@ -139,7 +139,7 @@ public class TrailView extends View {
         c.drawRect(r, fill);
         fill.setShader(null);
 
-        Drawable pic = zonePicture(zone.id);
+        Drawable pic = zonePicture(zone.id, index);
         if (pic != null) {
             // A picture of the star of this zone, centred and cropped to fill the band, under a dark veil.
             int pw = Math.max(1, pic.getIntrinsicWidth()), ph = Math.max(1, pic.getIntrinsicHeight());
@@ -175,9 +175,33 @@ public class TrailView extends View {
         text.setAlpha(255);
     }
 
-    private Drawable zonePicture(String id) {
-        int res = getResources().getIdentifier("zone_" + id, "drawable", getContext().getPackageName());
-        return res == 0 ? null : getContext().getDrawable(res);
+    private final java.util.Map<Integer, Drawable> pictures = new java.util.HashMap<>();
+    private int pictureCount = -1;
+
+    /**
+     * Background pictures are decoration only: bg_1.jpg, bg_2.jpg ... in res/drawable-nodpi, used in a
+     * fixed shuffled order, one per stage, repeating when there are fewer pictures than stages.
+     * A picture named zone_<id> still wins for that stage.
+     */
+    private Drawable zonePicture(String id, int index) {
+        int own = getResources().getIdentifier("zone_" + id, "drawable", getContext().getPackageName());
+        if (own != 0) return getContext().getDrawable(own);
+        if (pictureCount < 0) {
+            pictureCount = 0;
+            while (getResources().getIdentifier("bg_" + (pictureCount + 1), "drawable", getContext().getPackageName()) != 0) pictureCount++;
+        }
+        if (pictureCount == 0) return null;
+        java.util.List<Integer> order = new java.util.ArrayList<>();
+        for (int i = 1; i <= pictureCount; i++) order.add(i);
+        java.util.Collections.shuffle(order, new Random(20240607L));
+        int pick = order.get(index % pictureCount);
+        Drawable d0 = pictures.get(pick);
+        if (d0 == null) {
+            int res = getResources().getIdentifier("bg_" + pick, "drawable", getContext().getPackageName());
+            d0 = res == 0 ? null : getContext().getDrawable(res);
+            if (d0 != null) pictures.put(pick, d0);
+        }
+        return d0 == null ? null : d0.mutate();
     }
 
     private void drawPath(Canvas canvas) {
@@ -219,7 +243,7 @@ public class TrailView extends View {
 
     private void drawZoneLabel(Canvas c, TrailData.Zone zone, int index, float w) {
         if (zone.first == 0) return;
-        String name = zone.name(hindi);
+        String name = getContext().getString(R.string.trail_stage, index + 1);
         text.setTextSize(16 * d);
         float tw = text.measureText(name);
         float cx = xs[zone.first - 1];
