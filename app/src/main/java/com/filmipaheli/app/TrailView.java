@@ -19,7 +19,7 @@ import java.util.Random;
 /**
  * The winding level path. Level 1 is at the bottom and the trail climbs upward, one background per zone.
  * If a picture named zone_<id> is placed in res/drawable-nodpi (for example zone_salman.jpg) it is used as
- * that zone's background. Otherwise a drawn background with the zone name is used.
+ * that zone's background. Otherwise a drawn background with film symbols is used.
  */
 public class TrailView extends View {
 
@@ -159,24 +159,9 @@ public class TrailView extends View {
         }
     }
 
-    /** The drawn background: a huge faded name and scattered film symbols. */
+    /** The drawn background (used until a zone picture is added): scattered film symbols only, no names. */
     private void drawDecor(Canvas c, TrailData.Zone zone, int index, RectF r) {
         Random rnd = new Random(zone.id.hashCode());
-        text.setColor(0x14FFFFFF);
-        text.setTextSize(r.width() * 0.34f);
-        String name = zone.name(hindi);
-        String[] words = name.split(" ");
-        c.save();
-        c.rotate(-12, r.centerX(), r.centerY());
-        float y = r.top + r.height() * 0.16f;
-        for (int i = 0; i < 6; i++) {
-            for (String word : words) {
-                c.drawText(word, r.centerX(), y, text);
-                y += r.width() * 0.36f;
-                if (y > r.bottom + r.width()) break;
-            }
-        }
-        c.restore();
         String[] glyphs = {"🎬", "⭐", "🎞️", "🎶", "✨", "🍿"};
         text.setTextSize(22 * d);
         text.setColor(0x44FFFFFF);
