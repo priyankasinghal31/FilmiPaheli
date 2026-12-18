@@ -19,7 +19,7 @@ import java.util.Random;
 /**
  * The winding level path. Level 1 is at the bottom and the trail climbs upward, one background per zone.
  * If a picture named zone_<id> is placed in res/drawable-nodpi (for example zone_salman.jpg) it is used as
- * that zone's background. Otherwise a drawn background with film symbols is used.
+ * that zone's background. Otherwise a drawn background (light rays, bokeh and film strips) is used.
  */
 public class TrailView extends View {
 
@@ -159,20 +159,64 @@ public class TrailView extends View {
         }
     }
 
-    /** The drawn background (used until a zone picture is added): scattered film symbols only, no names. */
+    /** The drawn background: soft light rays, glowing bokeh circles and film-strip edges. No text. */
     private void drawDecor(Canvas c, TrailData.Zone zone, int index, RectF r) {
-        Random rnd = new Random(zone.id.hashCode());
-        String[] glyphs = {"🎬", "⭐", "🎞️", "🎶", "✨", "🍿"};
-        text.setTextSize(22 * d);
-        text.setColor(0x44FFFFFF);
-        int count = Math.max(6, Math.round(r.height() / (130 * d)));
-        for (int i = 0; i < count * 3; i++) {
-            float x = rnd.nextFloat() * r.width();
-            float yy = r.top + rnd.nextFloat() * r.height();
-            text.setAlpha(60 + rnd.nextInt(60));
-            c.drawText(glyphs[rnd.nextInt(glyphs.length)], x, yy, text);
+        Random rnd = new Random(zone.id.hashCode() * 31L + index);
+        int glow = zone.path;
+        c.save();
+        c.clipRect(r);
+
+        // diagonal light rays
+        fill.setStyle(Paint.Style.FILL);
+        for (int i = 0; i < 4; i++) {
+            float x0 = r.width() * (0.1f + 0.3f * i) + rnd.nextFloat() * 40 * d;
+            Path ray = new Path();
+            ray.moveTo(x0, r.top);
+            ray.lineTo(x0 + 70 * d, r.top);
+            ray.lineTo(x0 + 70 * d + r.height() * 0.45f, r.bottom);
+            ray.lineTo(x0 + r.height() * 0.45f - 40 * d, r.bottom);
+            ray.close();
+            fill.setShader(new LinearGradient(0, r.top, 0, r.bottom,
+                    (glow & 0x00FFFFFF) | 0x26000000, (glow & 0x00FFFFFF), Shader.TileMode.CLAMP));
+            c.drawPath(ray, fill);
         }
-        text.setAlpha(255);
+        fill.setShader(null);
+
+        // glowing bokeh circles
+        int count = Math.max(8, Math.round(r.height() / (60 * d)));
+        for (int i = 0; i < count; i++) {
+            float cx = rnd.nextFloat() * r.width();
+            float cy = r.top + rnd.nextFloat() * r.height();
+            float rad = (10 + rnd.nextFloat() * 34) * d;
+            int alpha = 18 + rnd.nextInt(40);
+            fill.setColor((glow & 0x00FFFFFF) | (alpha << 24));
+            c.drawCircle(cx, cy, rad, fill);
+            stroke.setStyle(Paint.Style.STROKE);
+            stroke.setStrokeWidth(1.5f * d);
+            stroke.setColor(0x33FFFFFF);
+            c.drawCircle(cx, cy, rad, stroke);
+        }
+        stroke.setStyle(Paint.Style.FILL);
+
+        // film strips down both edges
+        float strip = 18 * d;
+        fill.setColor(0x66000000);
+        c.drawRect(0, r.top, strip, r.bottom, fill);
+        c.drawRect(r.width() - strip, r.top, r.width(), r.bottom, fill);
+        fill.setColor(0x55FFFFFF);
+        float hole = 7 * d, gap = 16 * d;
+        for (float y = r.top + gap / 2; y < r.bottom; y += hole + gap) {
+            c.drawRoundRect(new RectF(strip / 2 - hole / 2, y, strip / 2 + hole / 2, y + hole), 2 * d, 2 * d, fill);
+            c.drawRoundRect(new RectF(r.width() - strip / 2 - hole / 2, y, r.width() - strip / 2 + hole / 2, y + hole), 2 * d, 2 * d, fill);
+        }
+
+        // darker vignette at the top and bottom of the band so stages blend into each other
+        fill.setShader(new LinearGradient(0, r.top, 0, r.top + 80 * d, 0x66000000, 0x00000000, Shader.TileMode.CLAMP));
+        c.drawRect(r.left, r.top, r.right, r.top + 80 * d, fill);
+        fill.setShader(new LinearGradient(0, r.bottom - 80 * d, 0, r.bottom, 0x00000000, 0x66000000, Shader.TileMode.CLAMP));
+        c.drawRect(r.left, r.bottom - 80 * d, r.right, r.bottom, fill);
+        fill.setShader(null);
+        c.restore();
     }
 
     private final java.util.Map<Integer, Drawable> pictures = new java.util.HashMap<>();
