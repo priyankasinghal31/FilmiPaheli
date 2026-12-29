@@ -392,6 +392,11 @@ public final class Prefs {
             if (en.getKey().startsWith("ts_") && en.getValue() instanceof Integer) trail.put(en.getKey().substring(3), en.getValue());
         }
         o.put("trail", trail);
+        JSONObject ws = new JSONObject();
+        for (java.util.Map.Entry<String, ?> en : sp.getAll().entrySet()) {
+            if (en.getKey().startsWith("ws_") && en.getValue() instanceof Integer) ws.put(en.getKey().substring(3), en.getValue());
+        }
+        o.put("ws", ws);
         return o;
     }
 
@@ -438,6 +443,14 @@ public final class Prefs {
             while (it.hasNext()) {
                 String k = it.next();
                 e.putInt("ts_" + k, Math.max(sp.getInt("ts_" + k, 0), trail.optInt(k, 0)));
+            }
+        }
+        JSONObject ws = r.optJSONObject("ws");
+        if (ws != null) {
+            java.util.Iterator<String> it = ws.keys();
+            while (it.hasNext()) {
+                String k = it.next();
+                e.putInt("ws_" + k, Math.max(sp.getInt("ws_" + k, 0), ws.optInt(k, 0)));
             }
         }
         e.apply();
@@ -521,6 +534,28 @@ public final class Prefs {
     public int trailStarTotal(int upToLevel) {
         int t = 0;
         for (int i = 1; i <= upToLevel; i++) t += trailStars(i);
+        return t;
+    }
+
+    // ---- word search ----
+    /** Best stars (0 to 3) for a word search level. 0 means not solved yet. */
+    public int wsStars(int level) {
+        return sp.getInt("ws_" + level, 0);
+    }
+
+    public void setWsStars(int level, int stars) {
+        if (stars > wsStars(level)) sp.edit().putInt("ws_" + level, stars).apply();
+    }
+
+    public int wsSolved(int total) {
+        int n = 0;
+        while (n < total && wsStars(n + 1) > 0) n++;
+        return n;
+    }
+
+    public int wsStarTotal(int upToLevel) {
+        int t = 0;
+        for (int i = 1; i <= upToLevel; i++) t += wsStars(i);
         return t;
     }
 

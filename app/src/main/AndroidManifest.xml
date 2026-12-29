@@ -63,6 +63,14 @@
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
+            android:name=".WordSearchListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".WordSearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".ChallengeActivity"
             android:exported="false"
             android:screenOrientation="portrait" />

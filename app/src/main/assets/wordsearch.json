@@ -1,0 +1,904 @@
+{
+ "levels": [
+  {
+   "en": "Bollywood Villains",
+   "hi": "बॉलीवुड के खलनायक",
+   "words": [
+    "GABBAR",
+    "MOGAMBO",
+    "SHAKAAL",
+    "KANCHA",
+    "LOHA"
+   ]
+  },
+  {
+   "en": "Playback Singers",
+   "hi": "पार्श्वगायक",
+   "words": [
+    "KISHORE",
+    "MUKESH",
+    "ARIJIT",
+    "SHREYA",
+    "LATA"
+   ]
+  },
+  {
+   "en": "Music Directors",
+   "hi": "संगीतकार",
+   "words": [
+    "RAHMAN",
+    "PRITAM",
+    "SHANKAR",
+    "NAUSHAD",
+    "KHAYYAM"
+   ]
+  },
+  {
+   "en": "Famous Directors",
+   "hi": "मशहूर निर्देशक",
+   "words": [
+    "BHANSALI",
+    "HIRANI",
+    "KASHYAP",
+    "CHOPRA",
+    "BHARDWAJ"
+   ]
+  },
+  {
+   "en": "Films that start with Dil",
+   "hi": "दिल वाली फ़िल्में",
+   "words": [
+    "DILSE",
+    "DILWALE",
+    "DILLAGI",
+    "DILJALE",
+    "DILBAR"
+   ]
+  },
+  {
+   "en": "Black & White Classics",
+   "hi": "ब्लैक एंड व्हाइट क्लासिक्स",
+   "words": [
+    "AWARA",
+    "PYAASA",
+    "MADHUMATI",
+    "GUIDE",
+    "WAQT",
+    "SANGAM"
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "words": [
+    "ANAND",
+    "PAKEEZAH",
+    "BOBBY",
+    "AMARPREM",
+    "GOLMAAL",
+    "ARDHSATYA"
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "words": [
+    "AASHIQUI",
+    "SAAJAN",
+    "LAMHE",
+    "BETA",
+    "DAMINI",
+    "KHALNAYAK"
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "words": [
+    "BLACK",
+    "PARINEETA",
+    "SAWARIYA",
+    "GURU",
+    "YUVA",
+    "LAKSHYA"
+   ]
+  },
+  {
+   "en": "2010s",
+   "hi": "2010 का दशक",
+   "words": [
+    "DHADAK",
+    "MSDHONI",
+    "SANJU",
+    "MASAAN",
+    "NEWTON",
+    "TUMBBAD"
+   ]
+  },
+  {
+   "en": "Latest Hits",
+   "hi": "नई हिट्स",
+   "words": [
+    "ANIMAL",
+    "MIMI",
+    "SHERSHAAH",
+    "BHEDIYA",
+    "FIGHTER",
+    "CREW"
+   ]
+  },
+  {
+   "en": "Comedy",
+   "hi": "कॉमेडी",
+   "words": [
+    "ANGOOR",
+    "JOLLYLLB",
+    "DHOL",
+    "JAANEMAN",
+    "DEDANADAN",
+    "BHEJAFRY"
+   ]
+  },
+  {
+   "en": "Romance",
+   "hi": "रोमांस",
+   "words": [
+    "TWOSTATES",
+    "BEFIKRE",
+    "LOVEYATRI",
+    "KALANK",
+    "SAATHIYA",
+    "SAIYAARA"
+   ]
+  },
+  {
+   "en": "Horror & Thrillers",
+   "hi": "डर और थ्रिलर",
+   "words": [
+    "EKVILLAIN",
+    "TALAASH",
+    "PARI",
+    "PHOONK",
+    "KAUN",
+    "NHTEN"
+   ]
+  },
+  {
+   "en": "Sequels & Franchises",
+   "hi": "सीक्वल और सीरीज़",
+   "words": [
+    "RACETWO",
+    "RACETHREE",
+    "JUDWAATWO",
+    "DONTWO",
+    "OMGTWO",
+    "GADARTWO"
+   ]
+  },
+  {
+   "en": "Biopics & Sports",
+   "hi": "बायोपिक और खेल",
+   "words": [
+    "SARBJIT",
+    "SOORMA",
+    "AZHAR",
+    "PANGA",
+    "MAIDAAN",
+    "SHAHID"
+   ]
+  },
+  {
+   "en": "Patriotic & War",
+   "hi": "देशभक्ति और जंग",
+   "words": [
+    "HAQEEQAT",
+    "SHAHEED",
+    "KRANTI",
+    "KARMA",
+    "TIRANGA",
+    "LOCKARGIL"
+   ]
+  },
+  {
+   "en": "Shah Rukh Khan",
+   "hi": "शाहरुख़ ख़ान",
+   "words": [
+    "DEEWANA",
+    "BAAZIGAR",
+    "DARR",
+    "ANJAAM",
+    "PARDES",
+    "KOYLA"
+   ]
+  },
+  {
+   "en": "Aamir Khan",
+   "hi": "आमिर ख़ान",
+   "words": [
+    "BAAZI",
+    "RANGEELA",
+    "GHULAM",
+    "SARFAROSH",
+    "MANN",
+    "LAGAAN"
+   ]
+  },
+  {
+   "en": "Salman Khan",
+   "hi": "सलमान ख़ान",
+   "words": [
+    "JUDWAA",
+    "TERENAAM",
+    "NOENTRY",
+    "PARTNER",
+    "WANTED",
+    "DABANGG"
+   ]
+  },
+  {
+   "en": "Amitabh Bachchan",
+   "hi": "अमिताभ बच्चन",
+   "words": [
+    "ZANJEER",
+    "DEEWAAR",
+    "SHOLAY",
+    "TRISHUL",
+    "DOSTANA",
+    "KAALIA"
+   ]
+  },
+  {
+   "en": "Akshay Kumar",
+   "hi": "अक्षय कुमार",
+   "words": [
+    "KHILADI",
+    "MOHRA",
+    "SANGHARSH",
+    "AITRAAZ",
+    "WELCOME",
+    "HOUSEFULL"
+   ]
+  },
+  {
+   "en": "Leading Ladies",
+   "hi": "नायिकाएँ",
+   "words": [
+    "QUEEN",
+    "KAHAANI",
+    "PIKU",
+    "NEERJA",
+    "MARDAANI",
+    "MARYKOM"
+   ]
+  },
+  {
+   "en": "Govinda",
+   "hi": "गोविंदा",
+   "words": [
+    "ILZAAM",
+    "KHUDGARZ",
+    "SWARG",
+    "AAWARGI",
+    "KHUDDAR",
+    "SANDWICH"
+   ]
+  },
+  {
+   "en": "Hrithik Roshan",
+   "hi": "ऋतिक रोशन",
+   "words": [
+    "FIZAA",
+    "YAADEIN",
+    "GUZAARISH",
+    "KITES",
+    "KAABIL",
+    "KRRISH"
+   ]
+  },
+  {
+   "en": "Ranveer Singh",
+   "hi": "रणवीर सिंह",
+   "words": [
+    "LOOTERA",
+    "GUNDAY",
+    "KILLDIL",
+    "CIRCUS",
+    "PADMAAVAT",
+    "GULLYBOY"
+   ]
+  },
+  {
+   "en": "Ranbir Kapoor",
+   "hi": "रणबीर कपूर",
+   "words": [
+    "RAAJNEETI",
+    "BESHARAM",
+    "SHAMSHERA",
+    "WAKEUPSID",
+    "ROCKSTAR",
+    "BARFI"
+   ]
+  },
+  {
+   "en": "Deepika Padukone",
+   "hi": "दीपिका पादुकोण",
+   "words": [
+    "COCKTAIL",
+    "PIKU",
+    "PATHAAN",
+    "CHHAPAAK",
+    "FIGHTER"
+   ]
+  },
+  {
+   "en": "Madhuri Dixit",
+   "hi": "माधुरी दीक्षित",
+   "words": [
+    "RAMLAKHAN",
+    "PUKAR",
+    "LAJJA",
+    "PRAHAAR",
+    "TRIDEV",
+    "THANEDAAR"
+   ]
+  },
+  {
+   "en": "Sridevi",
+   "hi": "श्रीदेवी",
+   "words": [
+    "GUMRAH",
+    "TOHFA",
+    "MAWALI",
+    "JAANBAAZ",
+    "GURUDEV",
+    "MRINDIA"
+   ]
+  },
+  {
+   "en": "Sanjay Dutt",
+   "hi": "संजय दत्त",
+   "words": [
+    "ROCKY",
+    "SADAK",
+    "VAASTAV",
+    "KAANTE",
+    "PANIPAT",
+    "ZINDA"
+   ]
+  },
+  {
+   "en": "Dharmendra",
+   "hi": "धर्मेंद्र",
+   "words": [
+    "ANUPAMA",
+    "SATYAKAM",
+    "APNE",
+    "DOST",
+    "DHARMATMA",
+    "GHULAMI"
+   ]
+  },
+  {
+   "en": "Rajesh Khanna",
+   "hi": "राजेश खन्ना",
+   "words": [
+    "SAFAR",
+    "BAWARCHI",
+    "AVTAAR",
+    "DAAG",
+    "DORASTE",
+    "ROTI"
+   ]
+  },
+  {
+   "en": "Emoji Round",
+   "hi": "इमोजी राउंड",
+   "words": [
+    "KRRISH",
+    "DHOOM",
+    "DHOOMTWO",
+    "DRISHYAM",
+    "STREE",
+    "ANDHADHUN"
+   ]
+  },
+  {
+   "en": "Dialogues",
+   "hi": "संवाद",
+   "words": [
+    "SHOLAY",
+    "DEEWAAR",
+    "AMARPREM",
+    "ANAND",
+    "BAAZIGAR",
+    "DABANGG"
+   ]
+  },
+  {
+   "en": "Directors",
+   "hi": "निर्देशक",
+   "words": [
+    "SHOLAY",
+    "PYAASA",
+    "LAGAAN",
+    "DEVDAS",
+    "BLACK",
+    "DANGAL"
+   ]
+  },
+  {
+   "en": "Guess from the Song",
+   "hi": "गाने से फ़िल्म",
+   "words": [
+    "DILSE",
+    "SHOLAY",
+    "ANAND",
+    "PAKEEZAH",
+    "LAGAAN",
+    "DANGAL"
+   ]
+  },
+  {
+   "en": "Villains & Characters",
+   "hi": "खलनायक और किरदार",
+   "words": [
+    "SHOLAY",
+    "MRINDIA",
+    "AGNEEPATH",
+    "KARMA",
+    "DARR",
+    "KHALNAYAK"
+   ]
+  },
+  {
+   "en": "Holi Songs",
+   "hi": "होली के गाने",
+   "words": [
+    "SILSILA",
+    "SHOLAY",
+    "BAGHBAAN",
+    "WAQT",
+    "DARR"
+   ]
+  },
+  {
+   "en": "Valentine's Romance",
+   "hi": "वैलेंटाइन रोमांस",
+   "words": [
+    "VEERZAARA",
+    "JABWEMET",
+    "AASHIQUI",
+    "SILSILA",
+    "TAMASHA"
+   ]
+  },
+  {
+   "en": "Black & White Classics",
+   "hi": "ब्लैक एंड व्हाइट क्लासिक्स",
+   "words": [
+    "BANDINI",
+    "SUJATA",
+    "NAYADAUR",
+    "JUNGLEE",
+    "HUMDONO",
+    "ANARKALI"
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "words": [
+    "MASOOM",
+    "SAAGAR",
+    "MRINDIA",
+    "TEZAAB",
+    "CHANDNI",
+    "KARZ"
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "words": [
+    "BOMBAY",
+    "FIRE",
+    "TAAL",
+    "BORDER",
+    "GHATAK",
+    "SATYA"
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "words": [
+    "MAQBOOL",
+    "OMKARA",
+    "VIVAH",
+    "CORPORATE",
+    "JANNAT",
+    "GANGSTER"
+   ]
+  },
+  {
+   "en": "2010s",
+   "hi": "2010 का दशक",
+   "words": [
+    "BALA",
+    "DREAMGIRL",
+    "SIMMBA",
+    "SINGHAM",
+    "BANGBANG",
+    "BAAGHI"
+   ]
+  },
+  {
+   "en": "Latest Hits",
+   "hi": "नई हिट्स",
+   "words": [
+    "JERSEY",
+    "KAAGAZ",
+    "ATRANGIRE",
+    "BADHAIDO",
+    "DOCTORG",
+    "STREETWO"
+   ]
+  },
+  {
+   "en": "Horror & Thrillers",
+   "hi": "डर और थ्रिलर",
+   "words": [
+    "SHAITAAN",
+    "MUNJYA",
+    "ROOHI",
+    "GUMNAAM",
+    "JAANEJAAN"
+   ]
+  },
+  {
+   "en": "Biopics & Sports",
+   "hi": "बायोपिक और खेल",
+   "words": [
+    "ALIGARH",
+    "MANTO",
+    "TANHAJI",
+    "SAINA",
+    "JHUND"
+   ]
+  },
+  {
+   "en": "Patriotic & War",
+   "hi": "देशभक्ति और जंग",
+   "words": [
+    "PARMANU",
+    "DDAY",
+    "ZAMEEN",
+    "ATTACK",
+    "TEJAS",
+    "YODHA"
+   ]
+  },
+  {
+   "en": "Shah Rukh Khan",
+   "hi": "शाहरुख़ ख़ान",
+   "words": [
+    "DUPLICATE",
+    "DILSE",
+    "BAADSHAH",
+    "JOSH",
+    "ASOKA",
+    "DEVDAS"
+   ]
+  },
+  {
+   "en": "Salman Khan",
+   "hi": "सलमान ख़ान",
+   "words": [
+    "READY",
+    "BODYGUARD",
+    "JAIHO",
+    "KICK",
+    "SULTAN",
+    "TUBELIGHT"
+   ]
+  },
+  {
+   "en": "Amitabh Bachchan",
+   "hi": "अमिताभ बच्चन",
+   "words": [
+    "SILSILA",
+    "NASEEB",
+    "LAAWARIS",
+    "COOLIE",
+    "MAHAAN",
+    "SHARAABI"
+   ]
+  },
+  {
+   "en": "Akshay Kumar",
+   "hi": "अक्षय कुमार",
+   "words": [
+    "OHMYGOD",
+    "HOLIDAY",
+    "BABY",
+    "AIRLIFT",
+    "RUSTOM",
+    "PADMAN"
+   ]
+  },
+  {
+   "en": "Leading Ladies",
+   "hi": "नायिकाएँ",
+   "words": [
+    "RAAZI",
+    "HIGHWAY",
+    "THAPPAD",
+    "ZUBEIDAA",
+    "PARCHED",
+    "DARLINGS"
+   ]
+  },
+  {
+   "en": "Madhuri Dixit",
+   "hi": "माधुरी दीक्षित",
+   "words": [
+    "SANGEET",
+    "YAARANA",
+    "DAYAVAN",
+    "KHALNAYAK",
+    "DEVDAS"
+   ]
+  },
+  {
+   "en": "Emoji Round",
+   "hi": "इमोजी राउंड",
+   "words": [
+    "GULLYBOY",
+    "BARFI",
+    "ROCKSTAR",
+    "PADMAAVAT",
+    "RAMLEELA",
+    "KAIPOCHE"
+   ]
+  },
+  {
+   "en": "Dialogues",
+   "hi": "संवाद",
+   "words": [
+    "MRINDIA",
+    "DAMINI",
+    "KAALIA",
+    "WANTED",
+    "PAKEEZAH",
+    "JABWEMET"
+   ]
+  },
+  {
+   "en": "Directors",
+   "hi": "निर्देशक",
+   "words": [
+    "GULLYBOY",
+    "SATYA",
+    "BOMBAY",
+    "QUEEN",
+    "DRISHYAM",
+    "BARFI"
+   ]
+  },
+  {
+   "en": "Guess from the Song",
+   "hi": "गाने से फ़िल्म",
+   "words": [
+    "ROCKSTAR",
+    "JABWEMET",
+    "DABANGG",
+    "TEZAAB",
+    "RANGEELA",
+    "KHALNAYAK"
+   ]
+  },
+  {
+   "en": "Villains & Characters",
+   "hi": "खलनायक और किरदार",
+   "words": [
+    "BAAZIGAR",
+    "ZANJEER",
+    "DEEWAAR",
+    "HERAPHERI",
+    "DEVDAS",
+    "DABANGG"
+   ]
+  },
+  {
+   "en": "Black & White Classics",
+   "hi": "ब्लैक एंड व्हाइट क्लासिक्स",
+   "words": [
+    "PADOSAN",
+    "UPKAR",
+    "MERASAAYA",
+    "ANDAZ",
+    "MAHAL",
+    "BARSAAT"
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "words": [
+    "UMRAOJAAN",
+    "NAAM",
+    "SHAAN",
+    "HERO",
+    "BETAAB",
+    "PARINDA"
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "words": [
+    "ZAKHM",
+    "DUSHMAN",
+    "SOLDIER",
+    "GUPT",
+    "VIRASAT",
+    "JUDAAI"
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "words": [
+    "RAAZ",
+    "MURDER",
+    "BHOOT",
+    "DHADKAN",
+    "REFUGEE",
+    "GADAR"
+   ]
+  },
+  {
+   "en": "2010s",
+   "hi": "2010 का दशक",
+   "words": [
+    "RRAJKUMAR",
+    "FUKREY",
+    "DISHOOM",
+    "RAID",
+    "MULK",
+    "AIYYAA"
+   ]
+  },
+  {
+   "en": "Shah Rukh Khan",
+   "hi": "शाहरुख़ ख़ान",
+   "words": [
+    "VEERZAARA",
+    "SWADES",
+    "RAONE",
+    "DILWALE",
+    "RAEES",
+    "ZERO"
+   ]
+  },
+  {
+   "en": "Amitabh Bachchan",
+   "hi": "अमिताभ बच्चन",
+   "words": [
+    "AGNEEPATH",
+    "BAGHBAAN",
+    "KHAKEE",
+    "SARKAR",
+    "CHEENIKUM",
+    "BHOOTNATH"
+   ]
+  },
+  {
+   "en": "Emoji Round",
+   "hi": "इमोजी राउंड",
+   "words": [
+    "TAMASHA",
+    "JABWEMET",
+    "DEVD",
+    "LUNCHBOX",
+    "KAMINEY",
+    "ROCKON"
+   ]
+  },
+  {
+   "en": "Dialogues",
+   "hi": "संवाद",
+   "words": [
+    "WAQT",
+    "ZANJEER",
+    "AGNEEPATH",
+    "HERAPHERI",
+    "SINGHAM",
+    "WELCOME"
+   ]
+  },
+  {
+   "en": "Directors",
+   "hi": "निर्देशक",
+   "words": [
+    "SWADES",
+    "LUNCHBOX",
+    "ANDHADHUN",
+    "HERAPHERI",
+    "KAHAANI",
+    "ARDHSATYA"
+   ]
+  },
+  {
+   "en": "Villains & Characters",
+   "hi": "खलनायक और किरदार",
+   "words": [
+    "RAEES",
+    "GHAJINI",
+    "KRRISH",
+    "SINGHAM",
+    "BADLAPUR",
+    "KAHAANI"
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "words": [
+    "ARTH",
+    "SAARANSH",
+    "JULIE",
+    "MANTHAN",
+    "ANKUR",
+    "LOVESTORY"
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "words": [
+    "AAINA",
+    "JEET",
+    "MAACHIS",
+    "SAPNE",
+    "LAADLA",
+    "ISHQ"
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "words": [
+    "FIRAAQ",
+    "RACE",
+    "AANKHEN",
+    "HUNGAMA",
+    "DHAMAAL",
+    "AWARAPAN"
+   ]
+  },
+  {
+   "en": "Emoji Round",
+   "hi": "इमोजी राउंड",
+   "words": [
+    "WAKEUPSID",
+    "BADHAAIHO",
+    "BADLAPUR",
+    "HERAPHERI",
+    "HAIDER"
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "words": [
+    "SADMA",
+    "NAGINA",
+    "CHAALBAAZ",
+    "QURBANI",
+    "AANDHI",
+    "IJAAZAT"
+   ]
+  }
+ ]
+}

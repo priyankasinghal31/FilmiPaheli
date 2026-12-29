@@ -23,6 +23,7 @@ public class TrailActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_trail);
+        ((android.widget.FrameLayout) findViewById(R.id.modeHolder)).addView(ModeSwitch.create(this, ModeSwitch.TRAIL));
         BottomNav.attach(this, BottomNav.PUZZLES);
         Edge.apply(this);
         prefs = Prefs.get(this);

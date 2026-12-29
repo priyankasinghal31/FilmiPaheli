@@ -1,0 +1,6 @@
+# Hand-made Word Search levels: English theme|Hindi theme|WORD,WORD,... (5 or 6 words, 4 to 9 letters, A-Z only)
+Bollywood Villains|बॉलीवुड के खलनायक|GABBAR,MOGAMBO,SHAKAAL,KANCHA,LOHA
+Playback Singers|पार्श्वगायक|KISHORE,MUKESH,ARIJIT,SHREYA,LATA
+Music Directors|संगीतकार|RAHMAN,PRITAM,SHANKAR,NAUSHAD,KHAYYAM
+Famous Directors|मशहूर निर्देशक|BHANSALI,HIRANI,KASHYAP,CHOPRA,BHARDWAJ
+Films that start with Dil|दिल वाली फ़िल्में|DILSE,DILWALE,DILLAGI,DILJALE,DILBAR

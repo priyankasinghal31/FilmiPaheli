@@ -221,4 +221,15 @@
     <string name="trail_info_message">अगला लेवल खोलने के लिए हर लेवल पूरा करें। किसी गाने, संवाद या बॉलीवुड तथ्य का छूटा हुआ शब्द भरें। बचे हुए दिलों से सितारे मिलते हैं, हर लेवल पर 3 तक। काउंटर आपके खेले हुए लेवलों के संभव सितारों में से आपके सितारे दिखाता है। सभी लेवल: %2$d में से %1$d सितारे।</string>
     <string name="result_was_answer">जवाब था</string>
     <string name="share_trail">मैंने फ़िल्मी पहेली ट्रेल का लेवल %1$d %2$s दिल बचाकर पार किया। क्या आप कर सकते हैं? %3$s</string>
+    <string name="mode_trail">ट्रेल</string>
+    <string name="mode_words">शब्द खोज</string>
+    <string name="ws_title">शब्द खोज</string>
+    <string name="ws_found">%2$d में से %1$d मिले</string>
+    <string name="ws_levels">लेवल</string>
+    <string name="ws_next">अगला लेवल</string>
+    <string name="ws_done_title">लेवल पूरा!</string>
+    <string name="ws_hint_letter">अक्षर · %1$d सिक्के</string>
+    <string name="ws_hint_word">शब्द · %1$d सिक्के</string>
+    <string name="ws_no_coins">काफ़ी सिक्के नहीं हैं</string>
+    <string name="ws_earned">+%1$d सिक्के</string>
 </resources>

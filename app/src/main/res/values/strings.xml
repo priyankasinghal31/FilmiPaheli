@@ -234,4 +234,15 @@
     <string name="trail_info_message">Finish each level to open the next. Fill in the missing word of a song, a dialogue or a Bollywood fact. Hearts left give stars, up to 3 per level. The counter shows your stars out of the stars possible for the levels you have played. All levels: %1$d of %2$d stars.</string>
     <string name="result_was_answer">The answer was</string>
     <string name="share_trail">I cleared level %1$d of the Filmi Paheli puzzle trail with %2$s left. Can you? %3$s</string>
+    <string name="mode_trail">Trail</string>
+    <string name="mode_words">Word Search</string>
+    <string name="ws_title">Word Search</string>
+    <string name="ws_found">%1$d of %2$d found</string>
+    <string name="ws_levels">Levels</string>
+    <string name="ws_next">Next level</string>
+    <string name="ws_done_title">Level complete!</string>
+    <string name="ws_hint_letter">Letter · %1$d coins</string>
+    <string name="ws_hint_word">Word · %1$d coins</string>
+    <string name="ws_no_coins">Not enough coins</string>
+    <string name="ws_earned">+%1$d coins</string>
 </resources>

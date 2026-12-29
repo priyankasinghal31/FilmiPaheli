@@ -59,6 +59,11 @@
             android:tint="@color/marigold" />
     </LinearLayout>
 
+    <FrameLayout
+        android:id="@+id/modeHolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
     <ScrollView
         android:id="@+id/trailScroll"
         android:layout_width="match_parent"
