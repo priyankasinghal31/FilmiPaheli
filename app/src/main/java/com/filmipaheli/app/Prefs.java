@@ -365,7 +365,7 @@ public final class Prefs {
 
     // ---- cloud save: export and merge of the whole game progress ----
     private static final String[] SETS = {"solved", "days", "unlocked", "ach"};
-    private static final String[] STATS = {"three", "daily", "spin", "share", "ask"};
+    private static final String[] STATS = {"three", "daily", "spin", "share", "ask", "challenge", "chmax"};
 
     /** The progress that follows the player to another phone. Settings stay on each phone. */
     public JSONObject exportProgress() throws JSONException {
@@ -486,7 +486,7 @@ public final class Prefs {
     }
 
     public void setDailyBest(String day, int score) {
-        sp.edit().putInt("chBest_" + day, score).apply();
+        sp.edit().putInt("chBest_" + day, score).putInt("stat_chmax", Math.max(stat("chmax"), score)).apply();
     }
 
     public boolean challengeCodeUsed(String code) {
@@ -570,6 +570,25 @@ public final class Prefs {
         int t = 0;
         for (int i = 1; i <= upToLevel; i++) t += wsStars(i);
         return t;
+    }
+
+    // ---- counts used by achievements ----
+    /** How many levels of a mode ("ts_" trail, "ws_" word search, "cw_" crossword) have at least minStars stars. */
+    public int levelsWithStars(String prefix, int minStars) {
+        int n = 0;
+        for (java.util.Map.Entry<String, ?> en : sp.getAll().entrySet()) {
+            if (en.getKey().startsWith(prefix) && en.getValue() instanceof Integer && (Integer) en.getValue() >= minStars) n++;
+        }
+        return n;
+    }
+
+    /** All stars earned in a mode. */
+    public int starSum(String prefix) {
+        int n = 0;
+        for (java.util.Map.Entry<String, ?> en : sp.getAll().entrySet()) {
+            if (en.getKey().startsWith(prefix) && en.getValue() instanceof Integer) n += (Integer) en.getValue();
+        }
+        return n;
     }
 
     // ---- crossword ----

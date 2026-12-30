@@ -275,6 +275,7 @@ public class WordSearchActivity extends AppCompatActivity {
         prefs.countFilmForAds();
         adDue = prefs.filmFinishedAdDue();
         Feedback.get(this).win();
+        Achievements.checkAndAnnounce(this);
         StringBuilder star = new StringBuilder();
         for (int i = 0; i < 3; i++) star.append(i < stars ? "★" : "☆");
         boolean last = number >= WordSearchData.get(this).count();
