@@ -64,7 +64,7 @@ public class WordSearchListActivity extends AppCompatActivity {
         root.addView(ModeSwitch.create(this, ModeSwitch.WORDS));
 
         ScrollView scroll = new ScrollView(this);
-        scroll.setScrollbars(0);
+        scroll.setVerticalScrollBarEnabled(false);
         grid = new GridLayout(this);
         grid.setColumnCount(4);
         grid.setPadding(dp(10), dp(4), dp(10), dp(16));
