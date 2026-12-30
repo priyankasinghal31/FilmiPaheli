@@ -591,6 +591,16 @@ public final class Prefs {
         return n;
     }
 
+    // ---- unfinished puzzle progress (kept on this phone only) ----
+    public String progress(String key) {
+        return sp.getString("prog_" + key, "");
+    }
+
+    public void setProgress(String key, String value) {
+        if (value == null || value.isEmpty()) sp.edit().remove("prog_" + key).apply();
+        else sp.edit().putString("prog_" + key, value).apply();
+    }
+
     // ---- crossword ----
     public int cwStars(int level) {
         return sp.getInt("cw_" + level, 0);

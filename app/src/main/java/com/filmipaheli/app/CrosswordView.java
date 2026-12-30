@@ -184,6 +184,31 @@ public class CrosswordView extends View {
         return any;
     }
 
+    /** The letters typed so far, one row per segment ("." for an empty square), to be saved and restored. */
+    String state() {
+        StringBuilder sb = new StringBuilder();
+        for (int r = 0; r < level.rows; r++) {
+            if (r > 0) sb.append('/');
+            for (int c = 0; c < level.cols; c++) sb.append(input[r][c] == 0 ? '.' : input[r][c]);
+        }
+        return sb.toString();
+    }
+
+    void restore(String state) {
+        String[] rows = state.split("/");
+        if (rows.length != level.rows) return;
+        for (int r = 0; r < level.rows; r++) {
+            if (rows[r].length() != level.cols) return;
+        }
+        for (int r = 0; r < level.rows; r++) {
+            for (int c = 0; c < level.cols; c++) {
+                char ch = rows[r].charAt(c);
+                input[r][c] = ch >= 'A' && ch <= 'Z' && level.solution[r][c] != 0 ? ch : 0;
+            }
+        }
+        invalidate();
+    }
+
     boolean isFull() {
         for (int r = 0; r < level.rows; r++) {
             for (int c = 0; c < level.cols; c++) {

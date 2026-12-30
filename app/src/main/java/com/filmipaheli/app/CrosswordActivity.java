@@ -117,6 +117,20 @@ public class CrosswordActivity extends AppCompatActivity {
 
         view = new CrosswordView(this);
         view.setUp(level, this::onChanged);
+        // pick up where the player left off
+        String saved = prefs.progress("cw" + number);
+        if (!saved.isEmpty() && prefs.cwStars(number) == 0) {
+            String[] parts = saved.split("\\|", 3);
+            if (parts.length == 3) {
+                try {
+                    hintsUsed = Integer.parseInt(parts[0]);
+                    wrongChecks = Integer.parseInt(parts[1]);
+                } catch (NumberFormatException ignored) {
+                    // start the counters from zero
+                }
+                view.restore(parts[2]);
+            }
+        }
         body.addView(view, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         // clue bar with previous and next arrows
@@ -217,6 +231,17 @@ public class CrosswordActivity extends AppCompatActivity {
         return k;
     }
 
+    @Override
+    protected void onPause() {
+        super.onPause();
+        save();
+    }
+
+    private void save() {
+        if (view == null) return;
+        prefs.setProgress("cw" + number, finished ? "" : hintsUsed + "|" + wrongChecks + "|" + view.state());
+    }
+
     private void onChanged() {
         coinsText.setText(String.valueOf(prefs.coins()));
         CrosswordData.Entry e = view.selectedEntry();
@@ -256,6 +281,7 @@ public class CrosswordActivity extends AppCompatActivity {
     private void complete() {
         if (finished) return;
         finished = true;
+        prefs.setProgress("cw" + number, "");
         int stars = hintsUsed == 0 && wrongChecks == 0 ? 3 : hintsUsed <= 1 && wrongChecks <= 2 ? 2 : 1;
         int gain = prefs.cwStars(number) == 0 ? 10 * stars : 0;
         prefs.setCwStars(number, stars);

@@ -134,6 +134,23 @@ public class WordSearchActivity extends AppCompatActivity {
 
         view = new WordSearchView(this);
         view.setUp(gen.grid, this::onSelection);
+        // pick up where the player left off
+        String saved = prefs.progress("ws" + number);
+        if (!saved.isEmpty() && prefs.wsStars(number) == 0) {
+            String[] parts = saved.split("\\|", 2);
+            try {
+                hintsUsed = Integer.parseInt(parts[0]);
+            } catch (NumberFormatException ignored) {
+                // start the counter from zero
+            }
+            if (parts.length == 2) {
+                for (String w : parts[1].split(",")) {
+                    for (WordSearchGen.Placement p : gen.placements) {
+                        if (p.word.equals(w) && found.add(w)) view.addFound(p.row, p.col, p.dRow, p.dCol, w.length());
+                    }
+                }
+            }
+        }
         LinearLayout card = new LinearLayout(this);
         card.setBackgroundResource(R.drawable.bg_ticket);
         card.setPadding(dp(8), dp(8), dp(8), dp(8));
@@ -192,6 +209,14 @@ public class WordSearchActivity extends AppCompatActivity {
         lp.setMargins(dp(5), 0, dp(5), 0);
         b.setLayoutParams(lp);
         return b;
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        if (level != null && found.size() < level.words.size()) {
+            prefs.setProgress("ws" + number, hintsUsed + "|" + android.text.TextUtils.join(",", found));
+        }
     }
 
     private void refresh() {
@@ -268,6 +293,7 @@ public class WordSearchActivity extends AppCompatActivity {
     }
 
     private void complete() {
+        prefs.setProgress("ws" + number, "");
         int stars = hintsUsed == 0 ? 3 : hintsUsed <= 2 ? 2 : 1;
         int gain = prefs.wsStars(number) == 0 ? 10 * stars : 0;
         prefs.setWsStars(number, stars);
