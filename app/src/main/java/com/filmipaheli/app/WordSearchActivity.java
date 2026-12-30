@@ -170,7 +170,8 @@ public class WordSearchActivity extends AppCompatActivity {
         hints.addView(hintButton(getString(R.string.ws_hint_word, COST_WORD), v -> hintWord()));
         LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         hp.topMargin = dp(14);
-        body.addView(hints, hp);
+        // Hints are only offered on the first level, to teach the game. Later levels are found by the player alone.
+        if (number == 1) body.addView(hints, hp);
 
         setContentView(root);
         refresh();

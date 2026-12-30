@@ -92,7 +92,7 @@ public class WordSearchView extends View {
     protected void onDraw(Canvas c) {
         if (grid == null) return;
         cell = getWidth() / (float) size;
-        int ink = getContext().getColor(R.color.text);
+        int ink = getContext().getColor(R.color.ink); // the panel is always cream, so the letters are always dark
         int accent = getContext().getColor(R.color.accent);
         for (Segment s : found) drawCapsule(c, s.row, s.col, s.dRow, s.dCol, s.length, s.color, 0x66);
         if (dragging) drawCapsule(c, sr, sc, dr, dc, len, accent, 0x55);
