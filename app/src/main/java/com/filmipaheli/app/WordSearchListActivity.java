@@ -103,10 +103,10 @@ public class WordSearchListActivity extends AppCompatActivity {
             t.setGravity(Gravity.CENTER);
             t.setTextSize(16);
             t.setTypeface(Typeface.DEFAULT_BOLD);
-            t.setTextColor(getColor(open ? R.color.text : R.color.dim));
+            // every tile is cream or gold, so the text is always dark
+            t.setTextColor(getColor(open ? R.color.ink : R.color.marigold_dark));
             t.setAlpha(open ? 1f : 0.6f);
             t.setBackgroundResource(n == solved + 1 ? R.drawable.btn_gold : R.drawable.bg_ticket);
-            if (n == solved + 1) t.setTextColor(getColor(R.color.ink));
             GridLayout.LayoutParams lp = new GridLayout.LayoutParams(
                     GridLayout.spec(GridLayout.UNDEFINED, 1f), GridLayout.spec(GridLayout.UNDEFINED, 1f));
             lp.width = 0;
