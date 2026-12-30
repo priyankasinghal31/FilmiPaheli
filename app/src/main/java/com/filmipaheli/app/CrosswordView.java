@@ -241,7 +241,8 @@ public class CrosswordView extends View {
         cell = Math.min(getWidth() / (float) level.cols, 46 * d);
         left = (getWidth() - cell * level.cols) / 2f;
         CrosswordData.Entry sel = selectedEntry();
-        int cream = getContext().getColor(R.color.cream);
+        int cream = getContext().getColor(R.color.card);
+        int edge = getContext().getColor(R.color.card_stroke);
         int ink = getContext().getColor(R.color.ink);
         float pad = cell * 0.05f;
         for (int r = 0; r < level.rows; r++) {
@@ -259,6 +260,11 @@ public class CrosswordView extends View {
                 else if (inWord) color = 0xFFBFE0FF;
                 fill.setColor(color);
                 c.drawRoundRect(rect, cell * 0.16f, cell * 0.16f, fill);
+                fill.setColor(edge);
+                fill.setStyle(Paint.Style.STROKE);
+                fill.setStrokeWidth(1.5f * d);
+                c.drawRoundRect(rect, cell * 0.16f, cell * 0.16f, fill);
+                fill.setStyle(Paint.Style.FILL);
                 if (level.numbers[r][col] != 0) {
                     text.setTextSize(cell * 0.26f);
                     text.setColor(ink);

@@ -79,6 +79,7 @@ public class WordSearchActivity extends AppCompatActivity {
         back.setBackgroundResource(R.drawable.bg_iconbtn);
         back.setImageResource(R.drawable.ic_back);
         back.setContentDescription(getString(R.string.ws_levels));
+        back.setColorFilter(getColor(R.color.text));
         back.setPadding(dp(9), dp(9), dp(9), dp(9));
         back.setOnClickListener(v -> {
             Feedback.get(this).tap();
@@ -148,7 +149,7 @@ public class WordSearchActivity extends AppCompatActivity {
             TextView chip = new TextView(this);
             chip.setText(w);
             chip.setGravity(Gravity.CENTER);
-            chip.setTextColor(getColor(R.color.text));
+            chip.setTextColor(getColor(R.color.cream)); // the chip background is always dark
             chip.setTextSize(13);
             chip.setTypeface(Typeface.DEFAULT_BOLD);
             chip.setBackgroundResource(R.drawable.bg_chip);

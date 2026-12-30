@@ -68,6 +68,7 @@ public class CrosswordActivity extends AppCompatActivity {
         back.setBackgroundResource(R.drawable.bg_iconbtn);
         back.setImageResource(R.drawable.ic_back);
         back.setContentDescription(getString(R.string.ws_levels));
+        back.setColorFilter(getColor(R.color.text));
         back.setPadding(dp(9), dp(9), dp(9), dp(9));
         back.setOnClickListener(v -> {
             Feedback.get(this).tap();
