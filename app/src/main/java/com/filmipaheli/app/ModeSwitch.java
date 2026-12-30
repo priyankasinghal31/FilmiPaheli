@@ -12,7 +12,7 @@ import android.widget.TextView;
 /** Two pills at the top of the Puzzles tab to switch between the Trail and Word Search. */
 final class ModeSwitch {
 
-    static final int TRAIL = 0, WORDS = 1;
+    static final int TRAIL = 0, WORDS = 1, CROSS = 2;
 
     private ModeSwitch() {
     }
@@ -22,13 +22,13 @@ final class ModeSwitch {
         LinearLayout row = new LinearLayout(a);
         row.setGravity(Gravity.CENTER);
         row.setPadding(Math.round(14 * d), 0, Math.round(14 * d), Math.round(8 * d));
-        int[] labels = {R.string.mode_trail, R.string.mode_words};
-        for (int i = 0; i < 2; i++) {
+        int[] labels = {R.string.mode_trail, R.string.mode_words, R.string.mode_cross};
+        for (int i = 0; i < 3; i++) {
             final int mode = i;
             TextView t = new TextView(a);
             t.setText(labels[i]);
             t.setGravity(Gravity.CENTER);
-            t.setTextSize(14);
+            t.setTextSize(13);
             t.setTypeface(Typeface.DEFAULT_BOLD);
             boolean on = i == current;
             t.setTextColor(a.getColor(on ? R.color.ink : R.color.text));
@@ -40,7 +40,8 @@ final class ModeSwitch {
             if (!on) {
                 t.setOnClickListener(v -> {
                     Feedback.get(a).tap();
-                    Intent in = new Intent(a, mode == TRAIL ? TrailActivity.class : WordSearchListActivity.class);
+                    Intent in = new Intent(a, mode == TRAIL ? TrailActivity.class
+                            : mode == WORDS ? WordSearchListActivity.class : CrosswordListActivity.class);
                     in.addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION);
                     a.startActivity(in);
                     a.finish();

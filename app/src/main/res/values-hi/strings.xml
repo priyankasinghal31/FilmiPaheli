@@ -232,4 +232,9 @@
     <string name="ws_hint_word">शब्द · %1$d सिक्के</string>
     <string name="ws_no_coins">काफ़ी सिक्के नहीं हैं</string>
     <string name="ws_earned">+%1$d सिक्के</string>
+    <string name="mode_cross">वर्ग पहेली</string>
+    <string name="cw_title">वर्ग पहेली</string>
+    <string name="cw_across">%1$d आड़े (%2$d)</string>
+    <string name="cw_down">%1$d खड़े (%2$d)</string>
+    <string name="cw_wrong">कुछ अक्षर ग़लत हैं</string>
 </resources>

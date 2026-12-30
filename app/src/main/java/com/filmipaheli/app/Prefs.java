@@ -397,6 +397,11 @@ public final class Prefs {
             if (en.getKey().startsWith("ws_") && en.getValue() instanceof Integer) ws.put(en.getKey().substring(3), en.getValue());
         }
         o.put("ws", ws);
+        JSONObject cw = new JSONObject();
+        for (java.util.Map.Entry<String, ?> en : sp.getAll().entrySet()) {
+            if (en.getKey().startsWith("cw_") && en.getValue() instanceof Integer) cw.put(en.getKey().substring(3), en.getValue());
+        }
+        o.put("cw", cw);
         return o;
     }
 
@@ -451,6 +456,14 @@ public final class Prefs {
             while (it.hasNext()) {
                 String k = it.next();
                 e.putInt("ws_" + k, Math.max(sp.getInt("ws_" + k, 0), ws.optInt(k, 0)));
+            }
+        }
+        JSONObject cw = r.optJSONObject("cw");
+        if (cw != null) {
+            java.util.Iterator<String> it = cw.keys();
+            while (it.hasNext()) {
+                String k = it.next();
+                e.putInt("cw_" + k, Math.max(sp.getInt("cw_" + k, 0), cw.optInt(k, 0)));
             }
         }
         e.apply();
@@ -556,6 +569,27 @@ public final class Prefs {
     public int wsStarTotal(int upToLevel) {
         int t = 0;
         for (int i = 1; i <= upToLevel; i++) t += wsStars(i);
+        return t;
+    }
+
+    // ---- crossword ----
+    public int cwStars(int level) {
+        return sp.getInt("cw_" + level, 0);
+    }
+
+    public void setCwStars(int level, int stars) {
+        if (stars > cwStars(level)) sp.edit().putInt("cw_" + level, stars).apply();
+    }
+
+    public int cwSolved(int total) {
+        int n = 0;
+        while (n < total && cwStars(n + 1) > 0) n++;
+        return n;
+    }
+
+    public int cwStarTotal(int upToLevel) {
+        int t = 0;
+        for (int i = 1; i <= upToLevel; i++) t += cwStars(i);
         return t;
     }
 

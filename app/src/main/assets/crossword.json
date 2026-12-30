@@ -1,0 +1,3446 @@
+{
+ "levels": [
+  {
+   "en": "Black & White Classics",
+   "hi": "ब्लैक एंड व्हाइट क्लासिक्स",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "a": "SANGAM",
+     "clue": "Two best friends love the same woman. Raj Kapoor's first colour film.",
+     "clueHi": "दो पक्के दोस्त एक ही लड़की से प्यार करते हैं। राज कपूर की पहली रंगीन फ़िल्म।"
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "SUJATA",
+     "clue": "A girl from the untouchable community is raised in a Brahmin home. Nutan plays her.",
+     "clueHi": "अछूत समाज की एक लड़की ब्राह्मण परिवार में पलती है। नूतन ने उसे निभाया।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "a": "BANDINI",
+     "clue": "A woman in jail for murder remembers her past. Nutan stars in Bimal Roy's drama.",
+     "clueHi": "हत्या के जुर्म में जेल गई एक औरत अपना अतीत याद करती है। बिमल रॉय की फ़िल्म में नूतन।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "JUNGLEE",
+     "clue": "Shammi Kapoor shouts a famous yodel in the snows of Kashmir.",
+     "clueHi": "शम्मी कपूर कश्मीर की बर्फ़ में मशहूर आवाज़ लगाते हैं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 2,
+     "a": "NAYADAUR",
+     "clue": "A tonga driver races a bus to save the jobs of his village. Dilip Kumar stars.",
+     "clueHi": "एक तांगेवाला गाँववालों की रोज़ी बचाने के लिए बस से रेस लगाता है। दिलीप कुमार।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 7,
+     "a": "PYAASA",
+     "clue": "A poet's verses are ignored while he lives and loved only after he is thought dead.",
+     "clueHi": "एक कवि की कविताओं को जीते जी कोई नहीं पूछता, और मरा समझे जाने पर सब सराहते हैं।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "AWARA",
+     "clue": "Raj Kapoor plays a judge's son raised by a criminal. He sings of a drifter with no home.",
+     "clueHi": "राज कपूर एक जज के बेटे बने हैं, जिसे अपराधी ने पाला। वो बेघर आवारा की तरह गाता है।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "a": "MADHUMATI",
+     "clue": "A man in the hills hears a woman's story across lives. Dilip Kumar and Vyjayanthimala star.",
+     "clueHi": "पहाड़ों में एक आदमी को कई जन्मों की एक औरत की कहानी सुनाई देती है। दिलीप कुमार और वैजयंतीमाला।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 6,
+     "a": "WAQT",
+     "clue": "An earthquake splits a rich family. Years later the brothers meet again as strangers.",
+     "clueHi": "एक भूकंप अमीर परिवार को बिखेर देता है। सालों बाद भाई अजनबियों की तरह मिलते हैं।"
+    }
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "GOLMAAL",
+     "clue": "Amol Palekar pretends to have a twin to keep his strict boss happy.",
+     "clueHi": "अमोल पालेकर सख़्त बॉस को ख़ुश रखने के लिए जुड़वाँ भाई होने का झूठ बोलते हैं।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "a": "MRINDIA",
+     "clue": "A man with an invisible wristwatch fights Mogambo. Sridevi sings Kate Nahin Kat Te.",
+     "clueHi": "अदृश्य घड़ी वाला आदमी मोगैम्बो से लड़ता है। श्रीदेवी गाती हैं 'काटे नहीं कटते'।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "BOBBY",
+     "clue": "A teenage romance between a rich boy and a fisherman's daughter. Rishi Kapoor's first film as a hero.",
+     "clueHi": "एक अमीर लड़के और मछुआरे की बेटी की किशोर प्रेम कहानी। ऋषि कपूर की हीरो के रूप में पहली फ़िल्म।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 4,
+     "a": "MASOOM",
+     "clue": "A married man learns he has a son from an old affair. Tujhse Naraaz Nahin Zindagi is the song.",
+     "clueHi": "शादीशुदा आदमी को पता चलता है कि पुराने रिश्ते से उसका एक बेटा है। 'तुझसे नाराज़ नहीं ज़िंदगी' गीत।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "ARDHSATYA",
+     "clue": "Om Puri plays an angry cop trapped in a corrupt system.",
+     "clueHi": "ओम पुरी एक ग़ुस्सैल पुलिसवाला है जो भ्रष्ट व्यवस्था में फँसा है।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 4,
+     "c": 4,
+     "a": "SAAGAR",
+     "clue": "Rishi Kapoor, Dimple Kapadia and Kamal Haasan in a coastal love triangle.",
+     "clueHi": "ऋषि कपूर, डिंपल कपाड़िया और कमल हासन का समुद्र किनारे का प्रेम त्रिकोण।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "a": "AMARPREM",
+     "clue": "Rajesh Khanna and Sharmila Tagore. A man says that people will always talk.",
+     "clueHi": "राजेश खन्ना और शर्मिला टैगोर। एक आदमी कहता है कि लोग तो कुछ न कुछ कहेंगे ही।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 4,
+     "a": "ANAND",
+     "clue": "Rajesh Khanna plays a cheerful man with a serious illness. \"Babumoshai, zindagi badi honi chahiye.\"",
+     "clueHi": "राजेश खन्ना एक गंभीर बीमारी वाले हँसमुख इंसान बने हैं। \"बाबूमोशाय, ज़िंदगी बड़ी होनी चाहिए।\""
+    }
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "rows": 9,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "BETA",
+     "clue": "Anil Kapoor marries a woman and his stepmother's trouble begins. Madhuri's Dhak Dhak song.",
+     "clueHi": "अनिल कपूर शादी करता है और सौतेली माँ की मुसीबत शुरू हो जाती है। माधुरी का 'धक धक' गीत।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "SAAJAN",
+     "clue": "Two best friends love the same woman, and one of them writes her anonymous poems. Sanjay Dutt and Salman Khan.",
+     "clueHi": "दो पक्के दोस्त एक ही औरत से प्यार करते हैं और उनमें एक गुमनाम शायर बनकर ख़त लिखता है। संजय दत्त और सलमान ख़ान।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "AASHIQUI",
+     "clue": "A young singer rises while his lover waits. Nadeem Shravan's songs ruled 1990.",
+     "clueHi": "एक जवान गायक आगे बढ़ता है और उसकी प्रेमिका इंतज़ार करती है। नदीम श्रवण के गाने 1990 में छाए रहे।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 4,
+     "a": "BOMBAY",
+     "clue": "A Hindu boy and a Muslim girl marry. Riots follow in the city. A. R. Rahman's score.",
+     "clueHi": "एक हिंदू लड़का और मुस्लिम लड़की शादी करते हैं। फिर शहर में दंगे होते हैं। ए. आर. रहमान का संगीत।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "TAAL",
+     "clue": "A musician from Chandigarh and a village girl. A. R. Rahman's music and Aishwarya Rai.",
+     "clueHi": "चंडीगढ़ का एक संगीतकार और गाँव की लड़की। ए. आर. रहमान का संगीत और ऐश्वर्या राय।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 6,
+     "a": "DAMINI",
+     "clue": "A woman fights for justice for her maid. \"Tareekh pe tareekh\" says Sunny Deol.",
+     "clueHi": "एक औरत अपनी नौकरानी के लिए इंसाफ़ की लड़ाई लड़ती है। \"तारीख़ पे तारीख़\" कहते हैं सनी देओल।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "a": "KHALNAYAK",
+     "clue": "Sanjay Dutt is the villain with a gun. Choli Ke Peeche was a huge hit.",
+     "clueHi": "संजय दत्त बंदूक वाला बदमाश है। 'चोली के पीछे' बहुत बड़ा हिट बना।"
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 4,
+     "a": "LAMHE",
+     "clue": "Sridevi plays a mother and daughter in Rajasthan and London. Anil Kapoor falls for both.",
+     "clueHi": "श्रीदेवी राजस्थान और लंदन में माँ और बेटी बनीं। अनिल कपूर दोनों को चाहने लगता है।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "a": "FIRE",
+     "clue": "Two women in a joint family find love in each other. Controversial in India in 1998.",
+     "clueHi": "संयुक्त परिवार की दो औरतें एक-दूसरे में प्यार पाती हैं। 1998 में भारत में विवादित रही।"
+    }
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "a": "OMKARA",
+     "clue": "Othello set in Uttar Pradesh. Ajay Devgn, Saif Ali Khan and Kareena Kapoor.",
+     "clueHi": "उत्तर प्रदेश में रचा गया ओथेलो। अजय देवगन, सैफ़ अली ख़ान और करीना कपूर।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "a": "MAQBOOL",
+     "clue": "A Mumbai gangster story based on Macbeth. Irrfan Khan and Tabu.",
+     "clueHi": "मैकबेथ पर आधारित मुंबई के गैंगस्टर की कहानी। इरफ़ान ख़ान और तब्बू।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "GURU",
+     "clue": "A small-town man becomes a business tycoon. Abhishek Bachchan and Aishwarya Rai. Barso Re is the song.",
+     "clueHi": "छोटे शहर का एक आदमी बड़ा कारोबारी बनता है। अभिषेक बच्चन और ऐश्वर्या राय। 'बरसो रे' गीत।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "PARINEETA",
+     "clue": "A girl and her neighbour in 1960s Calcutta. Vidya Balan's debut.",
+     "clueHi": "1960 के दशक के कलकत्ता में एक लड़की और उसका पड़ोसी। विद्या बालन की पहली फ़िल्म।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 6,
+     "a": "YUVA",
+     "clue": "Three young men's lives cross in Calcutta. Ajay Devgn, Abhishek Bachchan and Vivek Oberoi.",
+     "clueHi": "कलकत्ता में तीन जवानों की ज़िंदगी टकराती है। अजय देवगन, अभिषेक बच्चन और विवेक ओबेरॉय।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "LAKSHYA",
+     "clue": "Hrithik Roshan plays a directionless young man who joins the army and fights in Kargil.",
+     "clueHi": "ऋतिक रोशन एक दिशाहीन नौजवान बने हैं जो फ़ौज में जाकर कारगिल में लड़ता है।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 1,
+     "a": "BLACK",
+     "clue": "A teacher helps a girl who is deaf and blind. Rani Mukerji and Amitabh Bachchan star.",
+     "clueHi": "एक टीचर बहरी और अंधी लड़की की मदद करता है। रानी मुखर्जी और अमिताभ बच्चन।"
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 5,
+     "a": "VIVAH",
+     "clue": "Shahid Kapoor and Amrita Rao in a simple arranged marriage story.",
+     "clueHi": "शाहिद कपूर और अमृता राव की सीधी-सादी तय शादी की कहानी।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 2,
+     "a": "SAWARIYA",
+     "clue": "Ranbir Kapoor and Sonam Kapoor debut in a Sanjay Leela Bhansali film.",
+     "clueHi": "रणबीर कपूर और सोनम कपूर ने संजय लीला भंसाली की फ़िल्म से शुरुआत की।"
+    }
+   ]
+  },
+  {
+   "en": "2010s",
+   "hi": "2010 का दशक",
+   "rows": 10,
+   "cols": 9,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 1,
+     "a": "NEWTON",
+     "clue": "A clerk insists on following rules at a polling booth in a Naxal forest.",
+     "clueHi": "एक क्लर्क नक्सल जंगल के मतदान केंद्र पर नियम मानने की ज़िद करता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "TUMBBAD",
+     "clue": "A greedy man hunts for gold in a cursed village. A horror film with a dark fable.",
+     "clueHi": "एक लालची आदमी शापित गाँव में सोना ढूँढता है। गहरी लोककथा वाली डरावनी फ़िल्म।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "BALA",
+     "clue": "Ayushmann Khurrana plays a man who is losing his hair too young.",
+     "clueHi": "आयुष्मान खुराना जवानी में ही बाल खो रहे आदमी के किरदार में।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "DREAMGIRL",
+     "clue": "Ayushmann Khurrana can speak in a woman's voice. Everyone falls for the voice on the phone.",
+     "clueHi": "आयुष्मान खुराना औरत की आवाज़ में बोल सकता है। फ़ोन की आवाज़ पर सब मर मिटते हैं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 0,
+     "a": "DHADAK",
+     "clue": "Janhvi Kapoor and Ishaan Khatter in a love story that crosses a caste line. Remake of a Marathi hit.",
+     "clueHi": "जाह्नवी कपूर और ईशान खट्टर की जाति की दीवार पार करने वाली प्रेम कहानी। एक मराठी हिट का रीमेक।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 2,
+     "a": "SIMMBA",
+     "clue": "Ranveer Singh plays a corrupt cop who changes after a crime.",
+     "clueHi": "रणवीर सिंह एक भ्रष्ट पुलिसवाला है जो एक अपराध के बाद बदल जाता है।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 4,
+     "c": 7,
+     "a": "SANJU",
+     "clue": "Ranbir Kapoor plays a film star and the troubles in his life.",
+     "clueHi": "रणबीर कपूर एक फ़िल्म स्टार बने हैं और उनकी ज़िंदगी की मुसीबतें।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "a": "MSDHONI",
+     "clue": "Sushant Singh Rajput plays the cricketer from a railway ticket checker to a World Cup winner.",
+     "clueHi": "सुशांत सिंह राजपूत उस क्रिकेटर का किरदार निभाते हैं जो रेलवे टिकट चेकर से विश्व कप विजेता बना।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "a": "MASAAN",
+     "clue": "Two love stories on the ghats of Varanasi. Richa Chadha and Vicky Kaushal.",
+     "clueHi": "बनारस के घाटों पर दो प्रेम कहानियाँ। ऋचा चड्ढा और विकी कौशल।"
+    }
+   ]
+  },
+  {
+   "en": "Latest Hits",
+   "hi": "नई हिट्स",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "a": "SHERSHAAH",
+     "clue": "Sidharth Malhotra plays Vikram Batra, a Kargil war hero known for a famous phrase.",
+     "clueHi": "सिद्धार्थ मल्होत्रा कारगिल के उस हीरो विक्रम बत्रा बने हैं जिनका एक जुमला मशहूर है।"
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "STREETWO",
+     "clue": "A headless ghost troubles Chanderi again. A horror comedy with Rajkummar Rao and Shraddha Kapoor.",
+     "clueHi": "बिना सिर वाला भूत फिर चंदेरी को परेशान करता है। राजकुमार राव और श्रद्धा कपूर की हॉरर कॉमेडी।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "ATRANGIRE",
+     "clue": "Sara Ali Khan, Dhanush and Akshay Kumar in a love triangle with magic.",
+     "clueHi": "सारा अली ख़ान, धनुष और अक्षय कुमार का जादू वाला प्रेम त्रिकोण।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "ANIMAL",
+     "clue": "Ranbir Kapoor in an intense story of a son and his father.",
+     "clueHi": "बेटे और पिता के रिश्ते की एक तीव्र कहानी। रणबीर कपूर।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 6,
+     "a": "CREW",
+     "clue": "Tabu, Kareena Kapoor and Kriti Sanon play three air hostesses who get into a mess.",
+     "clueHi": "तब्बू, करीना कपूर और कृति सेनन तीन एयर होस्टेस बनी हैं जो मुसीबत में फँसती हैं।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 5,
+     "a": "FIGHTER",
+     "clue": "Hrithik Roshan and Deepika Padukone as Air Force pilots in a war film.",
+     "clueHi": "ऋतिक रोशन और दीपिका पादुकोण वायुसेना के पायलट के रूप में युद्ध फ़िल्म में।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 2,
+     "a": "MIMI",
+     "clue": "Kriti Sanon plays a young woman who becomes a surrogate mother in Rajasthan.",
+     "clueHi": "कृति सेनन राजस्थान में सरोगेट माँ बनने वाली युवती का किरदार निभाती हैं।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "a": "BADHAIDO",
+     "clue": "Rajkummar Rao and Bhumi Pednekar marry to hide the truth about themselves.",
+     "clueHi": "राजकुमार राव और भूमि पेडनेकर अपने बारे में सच छिपाने के लिए शादी करते हैं।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "a": "DOCTORG",
+     "clue": "A male student ends up in the women's health department. Ayushmann Khurrana stars.",
+     "clueHi": "एक पुरुष छात्र महिला स्वास्थ्य विभाग में पहुँच जाता है। आयुष्मान खुराना।"
+    }
+   ]
+  },
+  {
+   "en": "Comedy",
+   "hi": "कॉमेडी",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 6,
+     "a": "DHOL",
+     "clue": "Four friends and a big plan to get rich. A Priyadarshan comedy with Rajpal Yadav.",
+     "clueHi": "चार दोस्त और अमीर बनने की बड़ी योजना। राजपाल यादव के साथ प्रियदर्शन की कॉमेडी।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "HULCHUL",
+     "clue": "Two families, two lovers and one very stubborn old man. Akshaye Khanna and Kareena Kapoor.",
+     "clueHi": "दो परिवार, दो प्रेमी और एक बेहद ज़िद्दी बुज़ुर्ग। अक्षय खन्ना और करीना कपूर।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "a": "JAANEMAN",
+     "clue": "Salman Khan, Akshay Kumar and Preity Zinta in a love triangle comedy.",
+     "clueHi": "सलमान ख़ान, अक्षय कुमार और प्रीति ज़िंटा का प्रेम त्रिकोण वाली कॉमेडी।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 3,
+     "a": "GOGOAGONE",
+     "clue": "Three friends on a Goa party island meet a zombie problem. A horror comedy with Saif Ali Khan.",
+     "clueHi": "गोवा के एक पार्टी द्वीप पर तीन दोस्तों का सामना ज़ॉम्बी से होता है। सैफ़ अली ख़ान की हॉरर कॉमेडी।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 2,
+     "a": "JOLLYLLB",
+     "clue": "A struggling lawyer takes on a rich man in a hit-and-run case. Arshad Warsi stars.",
+     "clueHi": "संघर्ष कर रहा एक वकील हिट-एंड-रन के मामले में एक अमीर आदमी से भिड़ता है। अरशद वारसी।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "a": "BHEJAFRY",
+     "clue": "A rich man invites an annoying stranger for dinner, to laugh at him. It goes wrong. Vinay Pathak stars.",
+     "clueHi": "एक अमीर आदमी एक खिजाने वाले अजनबी को खाने पर बुलाता है, मज़ाक उड़ाने के लिए। पर उलटा पड़ता है। विनय पाठक।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "a": "ANGOOR",
+     "clue": "Two pairs of identical twins get mixed up in a comedy of errors. Sanjeev Kumar and Deven Verma star.",
+     "clueHi": "दो जोड़ी हमशक्ल जुड़वाँ आपस में गड़बड़ा जाते हैं। संजीव कुमार और देवेन वर्मा की ग़लतफ़हमियों वाली कॉमेडी।"
+    }
+   ]
+  },
+  {
+   "en": "Romance",
+   "hi": "रोमांस",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "TUMBIN",
+     "clue": "A love story, a tragic accident and a second chance. Priyanshu Chatterjee and Sandali Sinha.",
+     "clueHi": "एक प्रेम कहानी, एक दर्दनाक हादसा और दूसरा मौक़ा। प्रियांशु चटर्जी और संदली सिन्हा।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "BEFIKRE",
+     "clue": "Ranveer Singh and Vaani Kapoor in a love story set in Paris.",
+     "clueHi": "रणवीर सिंह और वाणी कपूर की पेरिस में बसी प्रेम कहानी।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 4,
+     "a": "SAIYAARA",
+     "clue": "A singer and a lyric writer fall in love in a musical drama. Ahaan Panday and Aneet Padda debut.",
+     "clueHi": "एक गायक और एक गीतकार लड़की का संगीत भरा प्रेम। अहान पांडे और अनीत पड्डा की पहली फ़िल्म।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 3,
+     "c": 0,
+     "a": "KALANK",
+     "clue": "A love story set in 1945 Lahore with big sets and big stars. Varun Dhawan, Alia Bhatt and Madhuri Dixit.",
+     "clueHi": "1945 के लाहौर में बसी प्रेम कहानी, बड़े सेट और बड़े सितारे। वरुण धवन, आलिया भट्ट और माधुरी दीक्षित।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 2,
+     "a": "SAATHIYA",
+     "clue": "A young couple who elope face the real world of bills and quarrels. Vivek Oberoi and Rani Mukerji.",
+     "clueHi": "भागकर शादी करने वाले जोड़े का सामना असली दुनिया की परेशानियों से होता है। विवेक ओबेरॉय और रानी मुखर्जी।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "LOVEYATRI",
+     "clue": "A Gujarati garba love story. Aayush Sharma and Warina Hussain debut.",
+     "clueHi": "गुजराती गरबा वाली प्रेम कहानी। आयुष शर्मा और वारिना हुसैन की पहली फ़िल्म।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "a": "CHHALIYA",
+     "clue": "A woman, a child who is not hers and a husband who returns. Raj Kapoor and Nutan star in a classic.",
+     "clueHi": "एक औरत, एक पराया बच्चा और लौट आया पति। राज कपूर और नूतन की पुरानी क्लासिक।"
+    }
+   ]
+  },
+  {
+   "en": "Horror & Thrillers",
+   "hi": "डर और थ्रिलर",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "a": "MUNJYA",
+     "clue": "A village boy who died young returns from a tree and wants a bride. Sharvari and Abhay Verma.",
+     "clueHi": "कम उम्र में मरा गाँव का लड़का पेड़ से लौटकर दुल्हन माँगता है। शरवरी और अभय वर्मा।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "NHTEN",
+     "clue": "A couple on a late-night drive is chased on a highway. Anushka Sharma stars.",
+     "clueHi": "देर रात हाईवे पर एक जोड़े का पीछा किया जाता है। अनुष्का शर्मा।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "GUMNAAM",
+     "clue": "Seven strangers are stranded on an island with a killer. A classic mystery.",
+     "clueHi": "सात अजनबी एक द्वीप पर फँस जाते हैं और उनके बीच एक क़ातिल है। पुरानी रहस्य क्लासिक।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "a": "SHAITAAN",
+     "clue": "A stranger takes over a family's daughter with black magic. Ajay Devgn, R. Madhavan and Jyotika.",
+     "clueHi": "एक अजनबी काले जादू से एक परिवार की बेटी को अपने वश में कर लेता है। अजय देवगन, आर. माधवन और ज्योतिका।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "TALAASH",
+     "clue": "A police officer investigates a car that drove into the sea. Aamir Khan, Rani Mukerji and Kareena Kapoor.",
+     "clueHi": "एक पुलिस अफ़सर समुद्र में गिरी कार की जाँच करता है। आमिर ख़ान, रानी मुखर्जी और करीना कपूर।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 1,
+     "a": "JAANEJAAN",
+     "clue": "A mother whose neighbour is a maths teacher and a missing body. Kareena Kapoor, Vijay Varma and Jaideep Ahlawat.",
+     "clueHi": "एक माँ, उसका गणित पढ़ाने वाला पड़ोसी और एक लाश का रहस्य। करीना कपूर, विजय वर्मा और जयदीप अहलावत।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "a": "PARI",
+     "clue": "A man finds a woman chained in a forest and a dark secret follows. Anushka Sharma stars.",
+     "clueHi": "एक आदमी को जंगल में एक जंजीरों से बँधी औरत मिलती है और एक काला राज़ सामने आता है। अनुष्का शर्मा।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "a": "KAUN",
+     "clue": "One woman, one stranger at the door, one rainy night. Urmila Matondkar and Manoj Bajpayee.",
+     "clueHi": "एक औरत, दरवाज़े पर एक अजनबी, और एक बरसाती रात। उर्मिला मातोंडकर और मनोज बाजपेयी।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "ROOHI",
+     "clue": "A ghost keeps stealing brides before the wedding night. Rajkummar Rao, Janhvi Kapoor and Varun Sharma.",
+     "clueHi": "एक भूत शादी की रात से पहले दुल्हनें उठा ले जाता है। राजकुमार राव, जाह्नवी कपूर और वरुण शर्मा।"
+    }
+   ]
+  },
+  {
+   "en": "Biopics & Sports",
+   "hi": "बायोपिक और खेल",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "SAINA",
+     "clue": "The journey of an Indian badminton star who won an Olympic medal. Parineeti Chopra stars.",
+     "clueHi": "ओलंपिक पदक जीतने वाली भारतीय बैडमिंटन स्टार का सफ़र। परिणीति चोपड़ा।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "TANHAJI",
+     "clue": "A Maratha warrior and the capture of a fort for Shivaji. Ajay Devgn and Saif Ali Khan.",
+     "clueHi": "शिवाजी के लिए क़िला जीतने वाला मराठा योद्धा। अजय देवगन और सैफ़ अली ख़ान।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "JHUND",
+     "clue": "A retired professor trains slum children to play football. Amitabh Bachchan stars.",
+     "clueHi": "एक रिटायर प्रोफ़ेसर झुग्गी के बच्चों को फुटबॉल सिखाते हैं। अमिताभ बच्चन।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "a": "ALIGARH",
+     "clue": "A professor is suspended for who he loves, and fights back. Manoj Bajpayee stars.",
+     "clueHi": "एक प्रोफ़ेसर को उसकी निजी ज़िंदगी के कारण निकाला जाता है और वह लड़ता है। मनोज बाजपेयी।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 8,
+     "a": "SARBJIT",
+     "clue": "A sister fights for her brother jailed in Pakistan. Aishwarya Rai and Randeep Hooda.",
+     "clueHi": "एक बहन पाकिस्तान की जेल में बंद अपने भाई के लिए लड़ती है। ऐश्वर्या राय और रणदीप हुड्डा।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 3,
+     "a": "MAIDAAN",
+     "clue": "A coach builds India's golden football team in the 1950s. Ajay Devgn stars.",
+     "clueHi": "1950 के दशक में भारत की सुनहरी फुटबॉल टीम बनाने वाला कोच। अजय देवगन।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 5,
+     "c": 2,
+     "a": "PANGA",
+     "clue": "A former kabaddi captain returns to the game as a mother. Kangana Ranaut stars.",
+     "clueHi": "कबड्डी की पूर्व कप्तान माँ बनकर खेल में वापस लौटती है। कंगना रनौत।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "a": "SHAHID",
+     "clue": "A lawyer fights for those held without trial, and pays a price. Rajkummar Rao stars.",
+     "clueHi": "बिना मुक़दमे के जेल में बंद लोगों के लिए लड़ने वाला वकील। राजकुमार राव।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 9,
+     "c": 5,
+     "a": "MANTO",
+     "clue": "A great Urdu writer in the years before and after Partition. Nawazuddin Siddiqui stars.",
+     "clueHi": "बँटवारे के पहले और बाद के सालों में उर्दू के महान लेखक की ज़िंदगी। नवाज़ुद्दीन सिद्दीक़ी।"
+    }
+   ]
+  },
+  {
+   "en": "Patriotic & War",
+   "hi": "देशभक्ति और जंग",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "ZAMEEN",
+     "clue": "An air-force man and a hijack with a deadly threat. Ajay Devgn and Abhishek Bachchan.",
+     "clueHi": "एक वायुसेना जवान और एक ख़तरनाक अपहरण का मामला। अजय देवगन और अभिषेक बच्चन।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "TEJAS",
+     "clue": "A woman fighter pilot on a rescue mission. Kangana Ranaut stars.",
+     "clueHi": "एक महिला लड़ाकू पायलट और एक बचाव अभियान। कंगना रनौत।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "a": "KARMA",
+     "clue": "Dilip Kumar plays a jailer who forms a team of prisoners to fight terror.",
+     "clueHi": "दिलीप कुमार जेलर हैं जो आतंक से लड़ने के लिए क़ैदियों की टोली बनाते हैं।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "a": "KRANTI",
+     "clue": "Freedom fighters against British rule in a big historical drama. Dilip Kumar, Manoj Kumar and Shashi Kapoor.",
+     "clueHi": "अंग्रेज़ी राज के ख़िलाफ़ क्रांतिकारी, एक बड़े ऐतिहासिक ड्रामा में। दिलीप कुमार, मनोज कुमार और शशि कपूर।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 6,
+     "a": "YODHA",
+     "clue": "A commando team and a hijacked plane. Sidharth Malhotra, Disha Patani and Raashii Khanna.",
+     "clueHi": "एक कमांडो दल और अपहृत विमान। सिद्धार्थ मल्होत्रा, दिशा पटानी और राशि खन्ना।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 2,
+     "a": "PARMANU",
+     "clue": "India's secret nuclear tests in 1998. John Abraham stars.",
+     "clueHi": "1998 के भारत के गुप्त परमाणु परीक्षण। जॉन अब्राहम।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 6,
+     "a": "DDAY",
+     "clue": "Four agents plan to capture a most-wanted man in Karachi. Irrfan Khan and Arjun Rampal.",
+     "clueHi": "चार एजेंट कराची में एक वांछित अपराधी को पकड़ने की योजना बनाते हैं। इरफ़ान ख़ान और अर्जुन रामपाल।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "TIRANGA",
+     "clue": "Raaj Kumar and Nana Patekar play two men on opposite sides of the enemy.",
+     "clueHi": "राज कुमार और नाना पाटेकर दुश्मन के ख़िलाफ़ आमने-सामने दो आदमी बने हैं।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "a": "HAQEEQAT",
+     "clue": "Indian soldiers fight in the 1962 war in this classic war film. Balraj Sahni and Dharmendra.",
+     "clueHi": "1962 की जंग में भारतीय सैनिक लड़ते हैं, इस क्लासिक युद्ध फ़िल्म में। बलराज साहनी और धर्मेंद्र।"
+    }
+   ]
+  },
+  {
+   "en": "Shah Rukh Khan",
+   "hi": "शाहरुख़ ख़ान",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "a": "PARDES",
+     "clue": "An NRI's friend wins the love of a village girl. Ye Dil Deewana plays.",
+     "clueHi": "एक एनआरआई के दोस्त को गाँव की लड़की का प्यार मिलता है। 'ये दिल दीवाना' बजता है।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 5,
+     "a": "KOYLA",
+     "clue": "Shah Rukh Khan plays a mute man in a mine. Madhuri Dixit is the girl he loves.",
+     "clueHi": "शाहरुख़ ख़ान एक खदान में गूँगा आदमी है। माधुरी दीक्षित उसकी चाहत है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "ANJAAM",
+     "clue": "Shah Rukh Khan plays an obsessed villain who is after Madhuri Dixit.",
+     "clueHi": "शाहरुख़ ख़ान एक सनकी खलनायक बने हैं जो माधुरी दीक्षित के पीछे पड़ा है।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "DARR",
+     "clue": "An obsessed lover stalks Juhi Chawla and stammers a name.",
+     "clueHi": "एक सनकी आशिक़ जूही चावला का पीछा करता है और एक नाम हकलाकर बोलता है।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "a": "BAADSHAH",
+     "clue": "A detective with an odd method takes a case of a missing lady. Shah Rukh Khan and Twinkle Khanna.",
+     "clueHi": "अजीब तरीक़े वाला जासूस एक लापता औरत का केस संभालता है। शाहरुख़ ख़ान और ट्विंकल खन्ना।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 3,
+     "a": "DEEWANA",
+     "clue": "Shah Rukh Khan's first film to release. A young man loves a widow. Divya Bharti stars.",
+     "clueHi": "शाहरुख़ ख़ान की पहली रिलीज़ हुई फ़िल्म। एक नौजवान एक विधवा से प्यार करता है। दिव्या भारती।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "DILSE",
+     "clue": "Shah Rukh Khan chases Manisha Koirala. Chaiyya Chaiyya plays on top of a train.",
+     "clueHi": "शाहरुख़ ख़ान मनीषा कोइराला के पीछे भागते हैं। ट्रेन की छत पर 'छइयाँ छइयाँ' बजता है।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 5,
+     "a": "JOSH",
+     "clue": "Shah Rukh Khan and Aishwarya Rai play brother and sister in a gang fight in Goa.",
+     "clueHi": "शाहरुख़ ख़ान और ऐश्वर्या राय गोवा में गिरोहों की लड़ाई में भाई-बहन बने हैं।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "a": "DUPLICATE",
+     "clue": "Shah Rukh Khan plays a gentle chef and a killer who look alike.",
+     "clueHi": "शाहरुख़ ख़ान एक सीधा बावर्ची और एक हमशक्ल क़ातिल दोनों बने हैं।"
+    }
+   ]
+  },
+  {
+   "en": "Aamir Khan",
+   "hi": "आमिर ख़ान",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "DANGAL",
+     "clue": "A father trains his two daughters to become wrestling champions.",
+     "clueHi": "एक पिता अपनी दो बेटियों को कुश्ती का चैम्पियन बनाने की ट्रेनिंग देता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "GHAJINI",
+     "clue": "A man with short-term memory loss tattoos clues on his body to find the killer.",
+     "clueHi": "शॉर्ट टर्म मेमोरी खोया आदमी क़ातिल की तलाश में शरीर पर सुराग गुदवाता है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "LAGAAN",
+     "clue": "Villagers play cricket against the British to cancel their tax.",
+     "clueHi": "गाँव वाले टैक्स माफ़ कराने के लिए अंग्रेज़ों के ख़िलाफ़ क्रिकेट खेलते हैं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "a": "SARFAROSH",
+     "clue": "An IPS officer fights cross-border arms smugglers. Jagjit Singh sings a ghazal.",
+     "clueHi": "एक आईपीएस अफ़सर सरहद पार के हथियार तस्करों से लड़ता है। जगजीत सिंह ने ग़ज़ल गाई।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "RANGEELA",
+     "clue": "Aamir Khan is a street smart tapori in this A. R. Rahman musical. Urmila Matondkar wants to be a star.",
+     "clueHi": "आमिर ख़ान ए. आर. रहमान के इस म्यूज़िकल में सड़कछाप टपोरी हैं। उर्मिला मातोंडकर स्टार बनना चाहती हैं।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "GHULAM",
+     "clue": "Aamir Khan plays a boxer who falls in love with Rani Mukerji. Aati Kya Khandala.",
+     "clueHi": "आमिर ख़ान एक मुक्केबाज़ हैं जिन्हें रानी मुखर्जी से प्यार हो जाता है। 'आती क्या खंडाला'।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 5,
+     "c": 5,
+     "a": "FANAA",
+     "clue": "A blind girl and a tour guide in Kashmir. Aamir Khan and Kajol.",
+     "clueHi": "कश्मीर में एक अंधी लड़की और टूर गाइड। आमिर ख़ान और काजोल।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 7,
+     "c": 3,
+     "a": "MANN",
+     "clue": "Aamir Khan and Manisha Koirala in a love story with a twist about a broken engagement.",
+     "clueHi": "आमिर ख़ान और मनीषा कोइराला की टूटी सगाई वाले मोड़ की प्रेम कहानी।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 9,
+     "c": 3,
+     "a": "BAAZI",
+     "clue": "Aamir Khan plays a tough cop in a crime thriller.",
+     "clueHi": "आमिर ख़ान एक सख़्त पुलिसवाले बने हैं इस क्राइम थ्रिलर में।"
+    }
+   ]
+  },
+  {
+   "en": "Salman Khan",
+   "hi": "सलमान ख़ान",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "KICK",
+     "clue": "A man who lives for thrills becomes a thief for good.",
+     "clueHi": "रोमांच के लिए जीने वाला आदमी भलाई के लिए चोर बनता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "BHARAT",
+     "clue": "Salman Khan plays a man whose life spans 70 years of modern India.",
+     "clueHi": "सलमान ख़ान आधुनिक भारत के 70 साल की ज़िंदगी जीने वाला आदमी हैं।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "a": "TUBELIGHT",
+     "clue": "A simple man believes that he can change the war with faith. Salman Khan and his real brother.",
+     "clueHi": "एक सीधा आदमी मानता है कि यक़ीन से युद्ध भी बदल सकता है। सलमान ख़ान और उनके असली भाई।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "a": "TERENAAM",
+     "clue": "Salman Khan plays a hot-tempered man with long hair and a broken love story.",
+     "clueHi": "सलमान ख़ान लंबे बालों वाले ग़ुस्सैल आदमी हैं जिसकी प्रेम कहानी टूट जाती है।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "BODYGUARD",
+     "clue": "Salman Khan guards a girl who falls for a voice on the phone.",
+     "clueHi": "सलमान ख़ान लड़की की हिफ़ाज़त करता है जिसे फ़ोन की आवाज़ से प्यार हो जाता है।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "a": "READY",
+     "clue": "Salman Khan and Asin in a comedy of two families who love money.",
+     "clueHi": "सलमान ख़ान और असिन की दो पैसे वाले परिवारों पर कॉमेडी।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 4,
+     "a": "WANTED",
+     "clue": "Salman Khan returns as a stylish action star. \"Ek baar maine commitment kar di...\"",
+     "clueHi": "सलमान ख़ान स्टाइलिश एक्शन स्टार बनकर लौटे। \"एक बार मैंने कमिटमेंट कर दी...\""
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 7,
+     "c": 2,
+     "a": "ANTIM",
+     "clue": "Salman Khan plays a Sikh cop who fights a gangster played by his brother-in-law.",
+     "clueHi": "सलमान ख़ान सिख पुलिसवाले हैं जो अपने जीजा बने गैंगस्टर से लड़ते हैं।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 2,
+     "a": "DABANGG",
+     "clue": "Chulbul Pandey is a corrupt but loved cop. Munni Badnaam Hui.",
+     "clueHi": "चुलबुल पांडे भ्रष्ट लेकिन चहेता पुलिसवाला है। 'मुन्नी बदनाम हुई'।"
+    }
+   ]
+  },
+  {
+   "en": "Amitabh Bachchan",
+   "hi": "अमिताभ बच्चन",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 1,
+     "a": "KAALIA",
+     "clue": "Amitabh Bachchan plays a prisoner. \"Hum jahan khade hote hain, line wahin se shuru hoti hai.\"",
+     "clueHi": "अमिताभ बच्चन क़ैदी बने हैं। \"हम जहाँ खड़े होते हैं, लाइन वहीं से शुरू होती है।\""
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "LAAWARIS",
+     "clue": "A boy raised in poverty finds his real father. Zeenat Aman and Amitabh Bachchan.",
+     "clueHi": "ग़रीबी में पला लड़का अपने असली पिता को ढूँढता है। ज़ीनत अमान और अमिताभ बच्चन।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "a": "SILSILA",
+     "clue": "Amitabh Bachchan, Rekha and Jaya Bachchan. The film mirrored real gossip.",
+     "clueHi": "अमिताभ बच्चन, रेखा और जया बच्चन। फ़िल्म असली गपशप का आईना बनी।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "a": "DEEWAAR",
+     "clue": "Two brothers on opposite sides of the law. \"Mere paas maa hai.\"",
+     "clueHi": "दो भाई क़ानून के दो अलग पलड़ों पर। \"मेरे पास माँ है।\""
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "a": "TRISHUL",
+     "clue": "Amitabh Bachchan plays a son who takes revenge on his own father.",
+     "clueHi": "अमिताभ बच्चन एक बेटा बने हैं जो अपने ही पिता से बदला लेता है।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 3,
+     "a": "ZANJEER",
+     "clue": "Amitabh Bachchan became the angry young man. A police inspector with a dream about a horse.",
+     "clueHi": "अमिताभ बच्चन 'एंग्री यंग मैन' बने। एक पुलिस इंस्पेक्टर जिसे घोड़े का सपना आता है।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 3,
+     "c": 2,
+     "a": "DOSTANA",
+     "clue": "Two friends, Amitabh Bachchan and Shatrughan Sinha, are in love with the same woman.",
+     "clueHi": "अमिताभ बच्चन और शत्रुघ्न सिन्हा दो दोस्त एक ही औरत को चाहते हैं।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "SHOLAY",
+     "clue": "Gabbar Singh asks, \"Kitne aadmi the?\" in this blockbuster.",
+     "clueHi": "गब्बर सिंह पूछता है, \"कितने आदमी थे?\" इस ब्लॉकबस्टर में।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "a": "NASEEB",
+     "clue": "Many stars and one lost-and-found story. Amitabh Bachchan and Rishi Kapoor. Mohan Desai directs.",
+     "clueHi": "कई सितारे और खोने-पाने की एक कहानी। अमिताभ बच्चन और ऋषि कपूर। मनमोहन देसाई निर्देशक।"
+    }
+   ]
+  },
+  {
+   "en": "Akshay Kumar",
+   "hi": "अक्षय कुमार",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "RAMSETU",
+     "clue": "An archaeologist studies the bridge from Ram's story. Akshay Kumar stars.",
+     "clueHi": "एक पुरातत्वविद् राम की कथा के पुल का अध्ययन करता है। अक्षय कुमार।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 1,
+     "c": 1,
+     "a": "HOLIDAY",
+     "clue": "A soldier on leave hunts for a sleeper cell in Mumbai.",
+     "clueHi": "छुट्टी पर आया सैनिक मुंबई में स्लीपर सेल ढूँढता है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "a": "AITRAAZ",
+     "clue": "A woman accuses her boss of a crime. Priyanka Chopra and Akshay Kumar.",
+     "clueHi": "एक औरत अपने बॉस पर जुर्म का इल्ज़ाम लगाती है। प्रियंका चोपड़ा और अक्षय कुमार।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 3,
+     "c": 4,
+     "a": "KESARI",
+     "clue": "Twenty-one Sikh soldiers hold off ten thousand attackers at Saragarhi.",
+     "clueHi": "इक्कीस सिख सैनिक सारागढ़ी में दस हज़ार हमलावरों को रोकते हैं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 3,
+     "c": 4,
+     "a": "KHILADI",
+     "clue": "Akshay Kumar's first big hit. A college prank turns into a murder case.",
+     "clueHi": "अक्षय कुमार की पहली बड़ी हिट। कॉलेज की शरारत क़त्ल के मामले में बदल जाती है।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 0,
+     "a": "BABY",
+     "clue": "A secret squad hunts a terrorist across countries. Akshay Kumar leads.",
+     "clueHi": "एक गुप्त दस्ता कई देशों में आतंकवादी का पीछा करता है। अक्षय कुमार मुख्य भूमिका में।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "AIRLIFT",
+     "clue": "A businessman helps 170,000 Indians escape Kuwait in 1990.",
+     "clueHi": "एक कारोबारी 1990 में कुवैत से 1,70,000 भारतीयों को निकालने में मदद करता है।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "a": "GOODNEWWZ",
+     "clue": "Two couples with the same surname get a mix up at a fertility clinic.",
+     "clueHi": "एक ही सरनेम वाले दो जोड़ों की फ़र्टिलिटी क्लिनिक में गड़बड़ी हो जाती है।"
+    }
+   ]
+  },
+  {
+   "en": "Leading Ladies",
+   "hi": "नायिकाएँ",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "RAAZI",
+     "clue": "Alia Bhatt plays a young woman who marries into a Pakistani family as a spy.",
+     "clueHi": "आलिया भट्ट एक जवान औरत है जो जासूस बनकर पाकिस्तानी परिवार में ब्याही जाती है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "ZUBEIDAA",
+     "clue": "A woman remembers her life as a film star and a royal wife. Karisma Kapoor stars.",
+     "clueHi": "एक औरत अपनी ज़िंदगी याद करती है, फ़िल्म स्टार और शाही पत्नी के रूप में। करिश्मा कपूर।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "a": "QUEEN",
+     "clue": "Kangana Ranaut plays a woman who goes on her honeymoon alone after her wedding is called off.",
+     "clueHi": "कंगना रनौत की शादी टूटती है तो वो अकेले हनीमून पर चली जाती है।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "a": "MARDAANI",
+     "clue": "A police officer takes on a gang of child traffickers. Rani Mukerji stars.",
+     "clueHi": "एक पुलिस अफ़सर बाल तस्करी करने वाले गिरोह से भिड़ती है। रानी मुखर्जी।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "a": "MARYKOM",
+     "clue": "Priyanka Chopra plays a boxer from Manipur who fights for her dream.",
+     "clueHi": "प्रियंका चोपड़ा मणिपुर की मुक्केबाज़ हैं जो अपने सपने के लिए लड़ती है।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "a": "NEERJA",
+     "clue": "A flight attendant saves passengers when a plane is hijacked. Sonam Kapoor stars.",
+     "clueHi": "एयर होस्टेस विमान अपहरण में यात्रियों की जान बचाती है। सोनम कपूर।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "a": "PIKU",
+     "clue": "A woman and her father drive from Delhi to Kolkata. Deepika Padukone and Amitabh Bachchan.",
+     "clueHi": "एक औरत और उसके पिता दिल्ली से कोलकाता गाड़ी से जाते हैं। दीपिका पादुकोण और अमिताभ बच्चन।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "a": "CHHAPAAK",
+     "clue": "A woman survives an acid attack and fights for justice. Deepika Padukone stars.",
+     "clueHi": "तेज़ाब हमले से बची औरत इंसाफ़ के लिए लड़ती है। दीपिका पादुकोण।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "KAHAANI",
+     "clue": "A pregnant woman searches Kolkata for her missing husband. Vidya Balan stars.",
+     "clueHi": "एक गर्भवती औरत कोलकाता में अपने लापता पति को ढूँढती है। विद्या बालन।"
+    }
+   ]
+  },
+  {
+   "en": "Ranbir Kapoor",
+   "hi": "रणबीर कपूर",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "WAKEUPSID",
+     "clue": "A lazy rich kid and a girl from Kolkata who changes his view of life.",
+     "clueHi": "एक आलसी अमीर लड़का और कोलकाता से आई लड़की जो उसकी सोच बदल देती है।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "BARFI",
+     "clue": "A deaf and mute man, a girl and a world of silent smiles. Ranbir Kapoor and Priyanka Chopra.",
+     "clueHi": "एक बोल और सुन न पाने वाला आदमी, एक लड़की और ख़ामोशी की मुस्कानें। रणबीर कपूर और प्रियंका चोपड़ा।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "RAAJNEETI",
+     "clue": "Two political families fight for power, in a modern take on the Mahabharata. Ranbir Kapoor and Arjun Rampal.",
+     "clueHi": "दो सियासी परिवार सत्ता के लिए लड़ते हैं, महाभारत के आधुनिक रूप में। रणबीर कपूर और अर्जुन रामपाल।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 4,
+     "a": "ROCKSTAR",
+     "clue": "A college boy wants to hurt his heart to write great songs, and becomes a legend.",
+     "clueHi": "एक कॉलेज का लड़का दर्द पाकर बड़े गाने लिखना चाहता है और रॉकस्टार बन जाता है।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 8,
+     "a": "BESHARAM",
+     "clue": "A car thief and a cop in a masala film. Ranbir Kapoor and Pallavi Sharda.",
+     "clueHi": "एक कार चोर और एक पुलिसवाला, मसाला फ़िल्म में। रणबीर कपूर और पल्लवी शारदा।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 5,
+     "c": 2,
+     "a": "SANJU",
+     "clue": "Ranbir plays a film star whose life is full of fame, addiction and prison.",
+     "clueHi": "रणबीर एक फ़िल्म सितारे बने हैं जिसकी ज़िंदगी शोहरत, नशे और जेल से भरी रही।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "a": "SHAMSHERA",
+     "clue": "A tribe fights to be free from an evil ruler in an action epic. Ranbir Kapoor and Sanjay Dutt.",
+     "clueHi": "एक क़बीला क्रूर शासक से आज़ादी के लिए लड़ता है। रणबीर कपूर और संजय दत्त।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 4,
+     "a": "ANIMAL",
+     "clue": "Ranbir plays a son whose love for his father turns violent.",
+     "clueHi": "रणबीर एक बेटा बने हैं जिसका पिता के प्रति प्यार हिंसक हो जाता है।"
+    }
+   ]
+  },
+  {
+   "en": "Madhuri Dixit",
+   "hi": "माधुरी दीक्षित",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "a": "KHALNAYAK",
+     "clue": "A famous dance song and a gangster chased by a cop. Sanjay Dutt, Jackie Shroff and Madhuri.",
+     "clueHi": "एक मशहूर नाच-गाना और पुलिस के पीछे भागता गैंगस्टर। संजय दत्त, जैकी श्रॉफ़ और माधुरी।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 1,
+     "c": 4,
+     "a": "YAARANA",
+     "clue": "A musical drama whose songs became big hits. Rishi Kapoor and Madhuri Dixit star.",
+     "clueHi": "गानों के कारण मशहूर हुई संगीत भरी फ़िल्म। ऋषि कपूर और माधुरी दीक्षित।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "a": "DAYAVAN",
+     "clue": "An underworld drama with Vinod Khanna and Madhuri Dixit.",
+     "clueHi": "अंडरवर्ल्ड पर बनी फ़िल्म। विनोद खन्ना और माधुरी दीक्षित।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 4,
+     "c": 6,
+     "a": "TRIDEV",
+     "clue": "Three heroes, one cause. A star-studded action film with Madhuri Dixit.",
+     "clueHi": "तीन नायक, एक मक़सद। माधुरी दीक्षित के साथ सितारों से भरी एक्शन फ़िल्म।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "PRAHAAR",
+     "clue": "A tough army commando training and a love story. Nana Patekar and Madhuri Dixit.",
+     "clueHi": "एक सख़्त कमांडो ट्रेनिंग और एक प्रेम कहानी। नाना पाटेकर और माधुरी दीक्षित।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 5,
+     "c": 0,
+     "a": "PUKAR",
+     "clue": "A soldier is jailed and framed. Anil Kapoor and Madhuri Dixit.",
+     "clueHi": "एक सैनिक जेल में डाला जाता है और फँसाया जाता है। अनिल कपूर और माधुरी दीक्षित।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 5,
+     "c": 8,
+     "a": "LAJJA",
+     "clue": "Four women face injustice. Madhuri Dixit, Manisha Koirala and Mahima Chaudhry.",
+     "clueHi": "चार औरतें अन्याय का सामना करती हैं। माधुरी दीक्षित, मनीषा कोइराला और महिमा चौधरी।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 9,
+     "c": 4,
+     "a": "DEVDAS",
+     "clue": "Madhuri plays a courtesan in a grand and sad love story.",
+     "clueHi": "माधुरी एक तवायफ़ बनी हैं एक भव्य और उदास प्रेम कहानी में।"
+    }
+   ]
+  },
+  {
+   "en": "Sridevi",
+   "hi": "श्रीदेवी",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "CHANDNI",
+     "clue": "A white-clad heroine in a love story with great songs. Rishi Kapoor and Vinod Khanna.",
+     "clueHi": "सफ़ेद कपड़ों में एक नायिका और बेहतरीन गानों वाली प्रेम कहानी। ऋषि कपूर और विनोद खन्ना।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "CHAALBAAZ",
+     "clue": "Sridevi in a double role as twin sisters, one meek and one fierce.",
+     "clueHi": "श्रीदेवी जुड़वाँ बहनों की दोहरी भूमिका में, एक दब्बू और एक तेज़।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 2,
+     "a": "LAMHE",
+     "clue": "A man falls for a woman and then for her daughter, in a bold story. Sridevi in a double role.",
+     "clueHi": "एक आदमी एक औरत से और फिर उसकी बेटी से प्यार करता है। श्रीदेवी दोहरी भूमिका में।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "a": "GURUDEV",
+     "clue": "Rishi Kapoor, Anil Kapoor and Sridevi in a story of revenge and love.",
+     "clueHi": "बदले और प्यार की कहानी। ऋषि कपूर, अनिल कपूर और श्रीदेवी।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 1,
+     "a": "TOHFA",
+     "clue": "A comedy of marriage and misunderstandings. Jeetendra and Sridevi star.",
+     "clueHi": "शादी और गलतफ़हमियों की कॉमेडी। जितेंद्र और श्रीदेवी।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 4,
+     "c": 3,
+     "a": "GUMRAH",
+     "clue": "Sridevi plays a woman fighting a drug case in this thriller. Sanjay Dutt co-stars.",
+     "clueHi": "श्रीदेवी ड्रग्स के मामले में फँसी औरत बनी हैं इस थ्रिलर में। संजय दत्त साथ हैं।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 3,
+     "a": "MRINDIA",
+     "clue": "Sridevi plays a reporter who falls for an invisible hero and dances in a blue sari.",
+     "clueHi": "श्रीदेवी एक पत्रकार हैं जिन्हें अदृश्य नायक से प्यार हो जाता है।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "MAWALI",
+     "clue": "A strong village man and his fights. Jeetendra and Sridevi.",
+     "clueHi": "गाँव के एक ताक़तवर आदमी की लड़ाइयाँ। जितेंद्र और श्रीदेवी।"
+    }
+   ]
+  },
+  {
+   "en": "Sanjay Dutt",
+   "hi": "संजय दत्त",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "a": "HATHYAR",
+     "clue": "A man pulled into crime in Mumbai. Sanjay Dutt stars.",
+     "clueHi": "मुंबई में अपराध की दुनिया में खिंचा एक आदमी। संजय दत्त।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "a": "ROCKY",
+     "clue": "Sanjay Dutt's first film, directed by his father Sunil Dutt.",
+     "clueHi": "संजय दत्त की पहली फ़िल्म, जिसे उनके पिता सुनील दत्त ने बनाया।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "KAANTE",
+     "clue": "Six men plan to rob a bank in Los Angeles. Amitabh Bachchan, Sanjay Dutt, Sunil Shetty and Kumar Gaurav.",
+     "clueHi": "छह आदमी लॉस एंजिल्स में बैंक लूटने की योजना बनाते हैं। अमिताभ बच्चन, संजय दत्त, सुनील शेट्टी और कुमार गौरव।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "a": "TORBAAZ",
+     "clue": "A former army doctor helps refugee children play cricket. Sanjay Dutt stars.",
+     "clueHi": "एक पूर्व सेना डॉक्टर शरणार्थी बच्चों को क्रिकेट सिखाता है। संजय दत्त।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 8,
+     "a": "VAASTAV",
+     "clue": "A man's rise in Mumbai's underworld. Sanjay Dutt and Mahesh Manjrekar.",
+     "clueHi": "मुंबई के अंडरवर्ल्ड में एक आदमी का उठना। संजय दत्त और महेश मांजरेकर।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 4,
+     "c": 3,
+     "a": "ZINDA",
+     "clue": "A man locked up for years comes out for revenge. Sanjay Dutt and John Abraham.",
+     "clueHi": "बरसों कैद रहने के बाद एक आदमी बदले के लिए बाहर आता है। संजय दत्त और जॉन अब्राहम।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "PARINEETA",
+     "clue": "Sanjay plays a rich Bengali businessman in a classic love story. Vidya Balan and Saif Ali Khan.",
+     "clueHi": "संजय एक अमीर बंगाली कारोबारी बने हैं एक क्लासिक प्रेम कहानी में। विद्या बालन और सैफ़ अली ख़ान।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 5,
+     "a": "SADAK",
+     "clue": "A taxi driver rescues a woman from a dangerous trap. Sanjay Dutt and Pooja Bhatt.",
+     "clueHi": "एक टैक्सी ड्राइवर एक औरत को ख़तरनाक जाल से बचाता है। संजय दत्त और पूजा भट्ट।"
+    }
+   ]
+  },
+  {
+   "en": "Dharmendra",
+   "hi": "धर्मेंद्र",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "SHOLAY",
+     "clue": "Dharmendra plays a lovable, loud outlaw in the biggest hit of its time, with a famous water tank scene.",
+     "clueHi": "धर्मेंद्र एक मस्तमौला डाकू बने हैं अपने ज़माने की सबसे बड़ी हिट में।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "HUKUMAT",
+     "clue": "An angry cop against a mighty criminal. Dharmendra stars.",
+     "clueHi": "ताक़तवर अपराधी से भिड़ता एक गुस्से वाला पुलिसवाला। धर्मेंद्र।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "SATYAKAM",
+     "clue": "A man pays a heavy price for refusing to lie. Dharmendra and Sharmila Tagore.",
+     "clueHi": "झूठ बोलने से इनकार करने वाला आदमी भारी क़ीमत चुकाता है। धर्मेंद्र और शर्मिला टैगोर।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "a": "HAQEEQAT",
+     "clue": "A war film set during the 1962 conflict and the brave soldiers in the mountains.",
+     "clueHi": "1962 के युद्ध और पहाड़ों पर बहादुर सैनिकों की कहानी।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 3,
+     "a": "ANUPAMA",
+     "clue": "A quiet, gentle romance. Dharmendra and Sharmila Tagore.",
+     "clueHi": "एक शांत, कोमल प्रेम कहानी। धर्मेंद्र और शर्मिला टैगोर।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 9,
+     "a": "APNE",
+     "clue": "Dharmendra, Sunny Deol and Bobby Deol play a boxing father and his sons.",
+     "clueHi": "धर्मेंद्र, सनी देओल और बॉबी देओल एक मुक्केबाज़ पिता और उसके बेटों के किरदार में।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "DOST",
+     "clue": "A friendship story with Dharmendra and Hema Malini.",
+     "clueHi": "दोस्ती की कहानी। धर्मेंद्र और हेमा मालिनी।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "a": "BLACKMAIL",
+     "clue": "A drama of love, deceit and a secret. Dharmendra and Rakhee.",
+     "clueHi": "प्यार, धोखे और राज़ की कहानी। धर्मेंद्र और राखी।"
+    }
+   ]
+  },
+  {
+   "en": "Rajesh Khanna",
+   "hi": "राजेश खन्ना",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "ANAND",
+     "clue": "Rajesh Khanna as a joyful man with a short life, and Amitabh as the doctor who writes about him.",
+     "clueHi": "राजेश खन्ना एक हँसमुख आदमी जिसकी ज़िंदगी छोटी है, और अमिताभ डॉक्टर जो उसकी कहानी लिखता है।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 5,
+     "a": "SAFAR",
+     "clue": "A dying man's story of love and loss. Rajesh Khanna and Sharmila Tagore.",
+     "clueHi": "एक मरते हुए आदमी की प्यार और जुदाई की कहानी। राजेश खन्ना और शर्मिला टैगोर।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "AARADHANA",
+     "clue": "A romance on a train and a jeep, and songs that made Rajesh Khanna a superstar.",
+     "clueHi": "ट्रेन और जीप की प्रेम कहानी और वे गाने जिन्होंने राजेश खन्ना को सुपरस्टार बनाया।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "AVTAAR",
+     "clue": "A man is hurt by his own sons' neglect. Rajesh Khanna and Shabana Azmi.",
+     "clueHi": "एक आदमी अपने ही बेटों की बेरुख़ी से आहत होता है। राजेश खन्ना और शबाना आज़मी।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "AMARPREM",
+     "clue": "A lonely man and a woman who is rejected by society, a sad poetic love story. Rajesh Khanna and Sharmila Tagore.",
+     "clueHi": "अकेला आदमी और समाज की ठुकराई औरत की उदास और काव्यात्मक कहानी। राजेश खन्ना और शर्मिला टैगोर।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "a": "ROTI",
+     "clue": "A story of bread, honour and a man on the run. Rajesh Khanna and Mumtaz.",
+     "clueHi": "रोटी, इज़्ज़त और भागते आदमी की कहानी। राजेश खन्ना और मुमताज़।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "DORASTE",
+     "clue": "A joint family splits and a woman tries to hold it together. Rajesh Khanna and Mumtaz.",
+     "clueHi": "संयुक्त परिवार टूटता है और एक औरत उसे जोड़ने की कोशिश करती है। राजेश खन्ना और मुमताज़।"
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 6,
+     "a": "DAAG",
+     "clue": "A man's love story with two women. Rajesh Khanna, Sharmila Tagore and Rakhee.",
+     "clueHi": "एक आदमी की दो औरतों के साथ प्रेम कहानी। राजेश खन्ना, शर्मिला टैगोर और राखी।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "a": "PREMNAGAR",
+     "clue": "A romantic musical with Rajesh Khanna and Hema Malini.",
+     "clueHi": "संगीत भरी प्रेम कहानी। राजेश खन्ना और हेमा मालिनी।"
+    }
+   ]
+  },
+  {
+   "en": "Emoji Round",
+   "hi": "इमोजी राउंड",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "KRRISH",
+     "clue": "Hint: a masked hero is born from an alien's gift.",
+     "clueHi": "संकेत: एलियन के तोहफ़े से एक नक़ाबपोश हीरो पैदा होता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "DHOOMTWO",
+     "clue": "Hint: a master thief returns in disguise.",
+     "clueHi": "संकेत: माहिर चोर भेस बदलकर लौटता है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "a": "DRISHYAM",
+     "clue": "Hint: a man hides a crime to save his family.",
+     "clueHi": "संकेत: एक आदमी परिवार को बचाने के लिए अपराध छिपाता है।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 3,
+     "c": 5,
+     "a": "BARFI",
+     "clue": "Hint: a deaf and mute man who spreads joy.",
+     "clueHi": "संकेत: बोलने-सुनने से लाचार आदमी जो ख़ुशियाँ बाँटता है।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "DHOOM",
+     "clue": "Hint: fast bikes, a gang of thieves and a cop.",
+     "clueHi": "संकेत: तेज़ बाइकें, चोरों का गिरोह और एक पुलिसवाला।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 6,
+     "c": 1,
+     "a": "STREE",
+     "clue": "Hint: a ghost haunts a village on festival nights.",
+     "clueHi": "संकेत: त्योहार की रातों में एक भूत गाँव को सताता है।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "a": "ROCKSTAR",
+     "clue": "Hint: a heartbroken singer finds his voice.",
+     "clueHi": "संकेत: टूटे दिल वाला गायक अपनी आवाज़ पाता है।"
+    }
+   ]
+  },
+  {
+   "en": "Dialogues",
+   "hi": "संवाद",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "a": "DABANGG",
+     "clue": "\"Thappad se darr nahin lagta sahab, pyaar se lagta hai.\"",
+     "clueHi": "\"थप्पड़ से डर नहीं लगता साहब, प्यार से लगता है।\""
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "MRINDIA",
+     "clue": "\"Mogambo khush hua.\"",
+     "clueHi": "\"मोगैम्बो ख़ुश हुआ।\""
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "a": "AMARPREM",
+     "clue": "\"Pushpa, I hate tears.\"",
+     "clueHi": "\"पुष्पा, आई हेट टियर्स।\""
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "a": "WANTED",
+     "clue": "\"Ek baar maine commitment kar di, uske baad toh main apne aap ki bhi nahin sunta.\"",
+     "clueHi": "\"एक बार मैंने कमिटमेंट कर दी, उसके बाद तो मैं अपने आप की भी नहीं सुनता।\""
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 1,
+     "a": "DAMINI",
+     "clue": "\"Tareekh pe tareekh, tareekh pe tareekh.\"",
+     "clueHi": "\"तारीख़ पे तारीख़, तारीख़ पे तारीख़।\""
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 4,
+     "c": 7,
+     "a": "KAALIA",
+     "clue": "\"Hum jahan khade hote hain, line wahin se shuru hoti hai.\"",
+     "clueHi": "\"हम जहाँ खड़े होते हैं, लाइन वहीं से शुरू होती है।\""
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 5,
+     "a": "ANAND",
+     "clue": "\"Babumoshai, zindagi badi honi chahiye, lambi nahi.\"",
+     "clueHi": "\"बाबूमोशाय, ज़िंदगी बड़ी होनी चाहिए, लंबी नहीं।\""
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 3,
+     "a": "SHOLAY",
+     "clue": "\"Kitne aadmi the?\"",
+     "clueHi": "\"कितने आदमी थे?\""
+    }
+   ]
+  },
+  {
+   "en": "Directors",
+   "hi": "निर्देशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "DEVDAS",
+     "clue": "A film by Sanjay Leela Bhansali with Shah Rukh Khan, Aishwarya Rai and Madhuri Dixit.",
+     "clueHi": "संजय लीला भंसाली की फ़िल्म, जिसमें शाहरुख़ ख़ान, ऐश्वर्या राय और माधुरी दीक्षित हैं।"
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "DANGAL",
+     "clue": "A film by Nitesh Tiwari about a father who trains his daughters as wrestlers.",
+     "clueHi": "नितेश तिवारी की फ़िल्म, पिता जो बेटियों को पहलवान बनाता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "SHOLAY",
+     "clue": "A film by Ramesh Sippy about two crooks, a thakur and a famous dacoit.",
+     "clueHi": "रमेश सिप्पी की फ़िल्म, जिसमें दो ठग, एक ठाकुर और एक मशहूर डाकू हैं।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 3,
+     "c": 2,
+     "a": "LAGAAN",
+     "clue": "A film by Ashutosh Gowariker. Villagers play cricket against the British.",
+     "clueHi": "आशुतोष गोवारिकर की फ़िल्म। गाँव वाले अंग्रेज़ों के ख़िलाफ़ क्रिकेट खेलते हैं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 4,
+     "c": 0,
+     "a": "BOMBAY",
+     "clue": "A film by Mani Ratnam about a couple and the riots in 1993.",
+     "clueHi": "मणिरत्नम की फ़िल्म, एक जोड़े और 1993 के दंगों पर।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 6,
+     "a": "PYAASA",
+     "clue": "A film by Guru Dutt. A poet is loved only after he is thought to be dead.",
+     "clueHi": "गुरु दत्त की फ़िल्म। एक कवि को मरा समझे जाने पर ही सराहा जाता है।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 2,
+     "a": "GULLYBOY",
+     "clue": "A film by Zoya Akhtar about a rapper from the Mumbai slums.",
+     "clueHi": "ज़ोया अख़्तर की फ़िल्म, मुंबई की झुग्गी के एक रैपर पर।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "a": "BLACK",
+     "clue": "A film by Sanjay Leela Bhansali about a teacher and a deaf and blind girl.",
+     "clueHi": "संजय लीला भंसाली की फ़िल्म, एक टीचर और बहरी-अंधी लड़की की कहानी।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 5,
+     "a": "SATYA",
+     "clue": "A film by Ram Gopal Varma about a man who joins the Mumbai underworld.",
+     "clueHi": "रामगोपाल वर्मा की फ़िल्म, एक आदमी जो मुंबई के अंडरवर्ल्ड में शामिल होता है।"
+    }
+   ]
+  },
+  {
+   "en": "Guess from the Song",
+   "hi": "गाने से फ़िल्म",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "a": "KHALNAYAK",
+     "clue": "\"Choli Ke Peeche Kya Hai\", a hit song that sparked a big debate.",
+     "clueHi": "\"चोली के पीछे क्या है\", एक हिट गीत जिस पर बड़ी बहस हुई।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "JABWEMET",
+     "clue": "\"Ye Ishq Haaye\", a love song from a journey.",
+     "clueHi": "\"ये इश्क़ हाए\", एक सफ़र का प्रेम गीत।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "ANAND",
+     "clue": "\"Zindagi Kaisi Hai Paheli\", sung by Manna Dey.",
+     "clueHi": "\"ज़िंदगी कैसी है पहेली\", जिसे मन्ना डे ने गाया।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 4,
+     "a": "LAGAAN",
+     "clue": "\"Radha Kaise Na Jale\", a song of jealousy in a village.",
+     "clueHi": "\"राधा कैसे न जले\", गाँव में जलन का गीत।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 0,
+     "a": "MRINDIA",
+     "clue": "\"Hawa Hawai\", sung by Sridevi.",
+     "clueHi": "\"हवा हवाई\", जिसे श्रीदेवी पर फ़िल्माया गया।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 7,
+     "a": "DABANGG",
+     "clue": "\"Munni Badnaam Hui\", a famous item number.",
+     "clueHi": "\"मुन्नी बदनाम हुई\", एक मशहूर आइटम नंबर।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "RANGEELA",
+     "clue": "\"Tanha Tanha\", a song for a girl with big dreams.",
+     "clueHi": "\"तन्हा तन्हा\", बड़े सपनों वाली लड़की का गीत।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 4,
+     "a": "TEZAAB",
+     "clue": "\"Ek Do Teen\", the song that made Madhuri Dixit a star.",
+     "clueHi": "\"एक दो तीन\", वो गीत जिसने माधुरी दीक्षित को स्टार बनाया।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 9,
+     "c": 4,
+     "a": "DANGAL",
+     "clue": "\"Haanikaarak Bapu\", a daughter's complaint against her father.",
+     "clueHi": "\"हानिकारक बापू\", एक बेटी की अपने पिता से शिकायत।"
+    }
+   ]
+  },
+  {
+   "en": "Villains & Characters",
+   "hi": "खलनायक और किरदार",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "a": "KHALNAYAK",
+     "clue": "Ballu is known as the villain. Sanjay Dutt plays this role.",
+     "clueHi": "बल्लू को खलनायक कहा जाता है। संजय दत्त ने ये किरदार निभाया।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "HERAPHERI",
+     "clue": "Baburao Ganpatrao Apte, a landlord who loses his glasses and his mind. Paresh Rawal plays him.",
+     "clueHi": "बाबूराव गणपतराव आप्टे, एक मकान मालिक जो चश्मा और होश दोनों खो देता है। परेश रावल ने उसे निभाया।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "a": "SHOLAY",
+     "clue": "He is the most feared dacoit of Ramgarh, and his name is Gabbar Singh.",
+     "clueHi": "रामगढ़ का सबसे ख़ूँख़ार डाकू, जिसका नाम गब्बर सिंह है।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "a": "KARMA",
+     "clue": "Dr. Dang leads a gang of terrorists. Anupam Kher plays him.",
+     "clueHi": "डॉ. डैंग आतंकवादियों के गिरोह का सरदार है। अनुपम खेर ने उसे निभाया।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 4,
+     "a": "DARR",
+     "clue": "Rahul stalks Kiran and stammers her name. Shah Rukh Khan plays him.",
+     "clueHi": "राहुल किरण का पीछा करता है और उसका नाम हकलाकर बोलता है। शाहरुख़ ख़ान ने उसे निभाया।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 4,
+     "a": "DEEWAAR",
+     "clue": "Vijay and Ravi, two brothers on opposite sides of the law.",
+     "clueHi": "विजय और रवि, क़ानून के दो अलग पलड़ों पर खड़े दो भाई।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "a": "AGNEEPATH",
+     "clue": "Kancha Cheena rules an island. Danny Denzongpa plays this villain.",
+     "clueHi": "कांचा चीना एक टापू पर राज करता है। डैनी डेंज़ोंगपा ने ये विलेन निभाया।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "a": "BADLAPUR",
+     "clue": "Raghu waits fifteen years for revenge. Varun Dhawan plays him.",
+     "clueHi": "रघु पंद्रह साल बदले का इंतज़ार करता है। वरुण धवन ने उसे निभाया।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 3,
+     "a": "KRRISH",
+     "clue": "A young man called Krishna becomes a masked hero.",
+     "clueHi": "कृष्णा नाम का नौजवान नक़ाबपोश हीरो बन जाता है।"
+    }
+   ]
+  },
+  {
+   "en": "Black & White Classics",
+   "hi": "ब्लैक एंड व्हाइट क्लासिक्स",
+   "rows": 10,
+   "cols": 9,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "UPKAR",
+     "clue": "A farmer turned soldier. Manoj Kumar plays a patriotic hero in this Jai Jawan Jai Kisan film.",
+     "clueHi": "एक किसान से फ़ौजी बना आदमी। मनोज कुमार देशभक्त हीरो हैं, जय जवान जय किसान वाली फ़िल्म।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "HUMDONO",
+     "clue": "Dev Anand plays an army captain and his lookalike. Abhi Na Jao Chhod Kar is the song.",
+     "clueHi": "देव आनंद ने एक फ़ौजी कप्तान और उसके हमशक्ल का रोल किया। 'अभी न जाओ छोड़कर' इसका गीत है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "ANDAZ",
+     "clue": "A love triangle between Dilip Kumar, Raj Kapoor and Nargis.",
+     "clueHi": "दिलीप कुमार, राज कपूर और नरगिस के बीच प्रेम त्रिकोण।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "MAHAL",
+     "clue": "A young man falls for a woman in an old mansion. Ayega Aanewala is the song.",
+     "clueHi": "एक नौजवान पुरानी हवेली में एक औरत पर फ़िदा हो जाता है। 'आएगा आने वाला' गीत इसका है।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "MERASAAYA",
+     "clue": "A woman on trial looks like a dead woman. Sadhana plays two roles with a famous title song.",
+     "clueHi": "कटघरे में खड़ी एक औरत की शक्ल एक मरी हुई औरत जैसी है। साधना के दोहरे किरदार और मशहूर टाइटल गीत।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "a": "AARADHANA",
+     "clue": "Rajesh Khanna became a superstar after this. Mere Sapno Ki Rani plays on a train.",
+     "clueHi": "इसके बाद राजेश खन्ना सुपरस्टार बन गए। ट्रेन में 'मेरे सपनों की रानी' बजता है।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 5,
+     "c": 7,
+     "a": "ANARI",
+     "clue": "A kind-hearted painter is wrongly accused of a crime. Raj Kapoor stars with Nutan.",
+     "clueHi": "एक नेकदिल चित्रकार पर झूठा इल्ज़ाम लगता है। राज कपूर और नूतन।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 1,
+     "a": "PADOSAN",
+     "clue": "A simple man is helped by his friends to woo the girl next door. Kishore Kumar plays a singing teacher.",
+     "clueHi": "एक भोला आदमी दोस्तों की मदद से पड़ोस की लड़की को पटाता है। किशोर कुमार गाना सिखाने वाले मास्टर बने हैं।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "a": "ANARKALI",
+     "clue": "A courtesan loves a prince in Akbar's court and is sentenced to be walled alive.",
+     "clueHi": "अकबर के दरबार में एक नर्तकी शहज़ादे से प्यार करती है और उसे दीवार में चुनवाने की सज़ा मिलती है।"
+    }
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "HERO",
+     "clue": "Jackie Shroff's first starring role. A gangster is changed by love.",
+     "clueHi": "जैकी श्रॉफ़ की पहली मुख्य भूमिका। प्यार एक गुंडे को बदल देता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "PARINDA",
+     "clue": "Two brothers and a gangster in Bombay. Nana Patekar plays a villain.",
+     "clueHi": "बॉम्बे में दो भाई और एक गुंडा। नाना पाटेकर विलेन बने हैं।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 4,
+     "a": "BETAAB",
+     "clue": "Sunny Deol and Amrita Singh debuted in this romance set in the hills.",
+     "clueHi": "सनी देओल और अमृता सिंह की पहली फ़िल्म। पहाड़ों में रची प्रेम कहानी।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "TEZAAB",
+     "clue": "Madhuri Dixit dances to a number song that made her a star. Anil Kapoor plays Munna.",
+     "clueHi": "माधुरी दीक्षित के नंबर वाले गीत ने उन्हें स्टार बना दिया। अनिल कपूर मुन्ना बने हैं।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "KARZ",
+     "clue": "A rock star remembers his past life. Rishi Kapoor sings on stage.",
+     "clueHi": "एक रॉक स्टार को अपना पिछला जन्म याद आता है। ऋषि कपूर मंच पर गाते हैं।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "a": "UMRAOJAAN",
+     "clue": "A courtesan in Lucknow looks back on her life. Rekha's eyes and Asha Bhosle's songs.",
+     "clueHi": "लखनऊ की एक तवायफ़ अपनी ज़िंदगी को याद करती है। रेखा की आँखें और आशा भोंसले के गीत।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 6,
+     "c": 8,
+     "a": "NAAM",
+     "clue": "Sanjay Dutt plays a man who is pulled into the underworld.",
+     "clueHi": "संजय दत्त एक ऐसे आदमी के रोल में हैं जो अंडरवर्ल्ड में खिंच जाता है।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 5,
+     "a": "SHAAN",
+     "clue": "Three men hunt a villain with a bald head in a lair. Made by the makers of Sholay.",
+     "clueHi": "तीन आदमी गंजे विलेन को उसके अड्डे में ढूँढते हैं। शोले बनाने वालों की फ़िल्म।"
+    }
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "rows": 9,
+   "cols": 9,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "JUDAAI",
+     "clue": "A woman is paid to leave her husband. Sridevi, Anil Kapoor and Urmila Matondkar.",
+     "clueHi": "एक औरत को पैसे देकर पति से दूर किया जाता है। श्रीदेवी, अनिल कपूर और उर्मिला मातोंडकर।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 5,
+     "a": "GUPT",
+     "clue": "Bobby Deol is accused of murder. Who is the real killer? Kajol plays the woman he loves.",
+     "clueHi": "बॉबी देओल पर क़त्ल का इल्ज़ाम है। असली क़ातिल कौन? काजोल उसकी चाहने वाली बनी हैं।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "GHATAK",
+     "clue": "Sunny Deol plays a butcher's son who fights the villain Katya.",
+     "clueHi": "सनी देओल एक कसाई के बेटे बने हैं जो विलेन कात्या से भिड़ता है।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "DUSHMAN",
+     "clue": "Kajol plays twin sisters. One is murdered and the other seeks revenge. Sanjay Dutt hunts the killer.",
+     "clueHi": "काजोल जुड़वाँ बहनें बनी हैं। एक का क़त्ल होता है और दूसरी बदला लेती है। संजय दत्त क़ातिल को ढूँढता है।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 2,
+     "a": "SOLDIER",
+     "clue": "Bobby Deol plays a man who looks for revenge in this thriller.",
+     "clueHi": "बॉबी देओल इस थ्रिलर में बदला लेने वाले आदमी बने हैं।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 8,
+     "a": "ZAKHM",
+     "clue": "A son tries to find the truth about his mother's past. Ajay Devgn and Pooja Bhatt.",
+     "clueHi": "एक बेटा अपनी माँ के अतीत का सच जानना चाहता है। अजय देवगन और पूजा भट्ट।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 4,
+     "a": "SATYA",
+     "clue": "A man arrives in Mumbai and joins the underworld. Ram Gopal Varma's gangster film.",
+     "clueHi": "एक आदमी मुंबई आकर अंडरवर्ल्ड में शामिल हो जाता है। रामगोपाल वर्मा की गैंगस्टर फ़िल्म।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "BORDER",
+     "clue": "Soldiers hold a desert post at Longewala through one night. Sandese Aate Hain is the song.",
+     "clueHi": "सैनिक एक रात लोंगेवाला की रेगिस्तानी चौकी संभालते हैं। 'संदेसे आते हैं' इसका गीत है।"
+    }
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "rows": 10,
+   "cols": 9,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "GADAR",
+     "clue": "A truck driver goes to Pakistan to bring back his wife. Sunny Deol lifts a hand pump.",
+     "clueHi": "एक ट्रक ड्राइवर पत्नी को वापस लाने पाकिस्तान जाता है। सनी देओल हैंडपंप उखाड़ देते हैं।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "a": "MURDER",
+     "clue": "Emraan Hashmi and Mallika Sherawat in a bold thriller.",
+     "clueHi": "इमरान हाशमी और मल्लिका शेरावत की बोल्ड थ्रिलर।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "RAAZ",
+     "clue": "Bipasha Basu and Dino Morea in a haunted house in Ooty.",
+     "clueHi": "बिपाशा बसु और डीनो मोरिया ऊटी की एक भूतिया हवेली में।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "GANGSTER",
+     "clue": "Kangana Ranaut's debut. Emraan Hashmi and Shiney Ahuja in a dark love story.",
+     "clueHi": "कंगना रनौत की पहली फ़िल्म। इमरान हाशमी और शाइनी आहूजा की स्याह प्रेम कहानी।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "DHADKAN",
+     "clue": "Akshay Kumar, Sunil Shetty and Shilpa Shetty in a love triangle.",
+     "clueHi": "अक्षय कुमार, सुनील शेट्टी और शिल्पा शेट्टी का प्रेम त्रिकोण।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 8,
+     "a": "REFUGEE",
+     "clue": "Abhishek Bachchan and Kareena Kapoor debut. A man guides people across the border.",
+     "clueHi": "अभिषेक बच्चन और करीना कपूर की पहली फ़िल्म। एक आदमी लोगों को सरहद पार कराता है।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 4,
+     "c": 6,
+     "a": "JANNAT",
+     "clue": "Emraan Hashmi plays a cricket bookie who falls in love.",
+     "clueHi": "इमरान हाशमी एक क्रिकेट सट्टेबाज़ बना है जिसे प्यार हो जाता है।"
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 4,
+     "a": "BHOOT",
+     "clue": "Urmila Matondkar is haunted in a Mumbai flat.",
+     "clueHi": "उर्मिला मातोंडकर मुंबई के एक फ़्लैट में भूत से परेशान है।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "CORPORATE",
+     "clue": "Bipasha Basu and Kay Kay Menon in a thriller about big business and politics.",
+     "clueHi": "बिपाशा बसु और के के मेनन की बड़े कारोबार और राजनीति पर थ्रिलर।"
+    }
+   ]
+  },
+  {
+   "en": "2010s",
+   "hi": "2010 का दशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "a": "MULK",
+     "clue": "A Muslim family in Varanasi is accused of terror. Rishi Kapoor stars.",
+     "clueHi": "वाराणसी का एक मुस्लिम परिवार आतंक के इल्ज़ाम में फँसता है। ऋषि कपूर।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "FUKREY",
+     "clue": "Four friends in Delhi try to get into college using a boy's dreams.",
+     "clueHi": "दिल्ली के चार दोस्त एक लड़के के सपनों के सहारे कॉलेज में दाख़िला पाने की कोशिश करते हैं।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "a": "BANGBANG",
+     "clue": "Hrithik Roshan and Katrina Kaif in a spy action comedy.",
+     "clueHi": "ऋतिक रोशन और कैटरीना कैफ़ की जासूसी एक्शन कॉमेडी।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 3,
+     "c": 1,
+     "a": "RRAJKUMAR",
+     "clue": "Shahid Kapoor plays a rough hero in a village. Gandi Baat is the song.",
+     "clueHi": "शाहिद कपूर गाँव में खुरदरे हीरो बने हैं। 'गंदी बात' इसका गीत है।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "a": "SINGHAM",
+     "clue": "Ajay Devgn plays a strong, honest cop in Goa who fights a local crime lord.",
+     "clueHi": "अजय देवगन गोवा में एक सख़्त ईमानदार पुलिसवाला है जो स्थानीय गुंडे से टकराता है।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 7,
+     "c": 3,
+     "a": "AIYYAA",
+     "clue": "A girl from Pune falls for a man from Tamil Nadu because of his smell. Rani Mukerji stars.",
+     "clueHi": "पुणे की लड़की को तमिलनाडु के लड़के की ख़ुशबू से प्यार हो जाता है। रानी मुखर्जी।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "a": "BAAGHI",
+     "clue": "Tiger Shroff plays a martial arts student who fights for his girl.",
+     "clueHi": "टाइगर श्रॉफ़ मार्शल आर्ट का छात्र है जो अपनी लड़की के लिए लड़ता है।"
+    }
+   ]
+  },
+  {
+   "en": "Shah Rukh Khan",
+   "hi": "शाहरुख़ ख़ान",
+   "rows": 10,
+   "cols": 9,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "a": "ASOKA",
+     "clue": "Shah Rukh Khan plays a young prince who becomes the great emperor.",
+     "clueHi": "शाहरुख़ ख़ान एक जवान राजकुमार हैं जो आगे चलकर महान सम्राट बनता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "a": "SWADES",
+     "clue": "A NASA engineer returns to a small village and ends up building a power plant for it.",
+     "clueHi": "नासा का इंजीनियर छोटे गाँव लौटता है और वहाँ बिजलीघर बनवा देता है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "DEVDAS",
+     "clue": "A man loses the woman he loves and drinks himself to ruin. Dola Re Dola is a famous dance.",
+     "clueHi": "एक आदमी अपनी मोहब्बत खो देता है और शराब में बर्बाद हो जाता है। 'डोला रे डोला' मशहूर नाच है।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "DILWALE",
+     "clue": "Shah Rukh Khan and Kajol reunite as two former lovers' enemies in a Rohit Shetty film.",
+     "clueHi": "रोहित शेट्टी की फ़िल्म में शाहरुख़ ख़ान और काजोल पुराने प्रेमी बनकर दुश्मनों के बीच फिर मिलते हैं।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "a": "JAWAN",
+     "clue": "Shah Rukh Khan in a double role, a jail warden and a vigilante with a masked army of women.",
+     "clueHi": "शाहरुख़ ख़ान दोहरी भूमिका में, एक जेलर और एक नक़ाबपोश औरतों की सेना वाला रक्षक।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "VEERZAARA",
+     "clue": "An Indian pilot and a Pakistani woman and a love story 22 years long.",
+     "clueHi": "एक भारतीय पायलट और पाकिस्तानी लड़की की 22 साल लंबी प्रेम कहानी।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 4,
+     "c": 3,
+     "a": "RAONE",
+     "clue": "A game developer's villain comes into the real world.",
+     "clueHi": "गेम डेवलपर का वीडियो गेम वाला विलेन असल दुनिया में आ जाता है।"
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "a": "ZERO",
+     "clue": "Shah Rukh Khan plays a short man who loves an actress and goes to space.",
+     "clueHi": "शाहरुख़ ख़ान एक नाटे क़द का आदमी बने हैं जो अभिनेत्री से प्यार करता है और अंतरिक्ष जाता है।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "RAEES",
+     "clue": "A liquor smuggler in Gujarat. \"Baniye ka dimaag, miyabhai ki daring.\"",
+     "clueHi": "गुजरात का शराब तस्कर। \"बनिये का दिमाग़, मियाँभाई की डेरिंग।\""
+    }
+   ]
+  },
+  {
+   "en": "Amitabh Bachchan",
+   "hi": "अमिताभ बच्चन",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "PINK",
+     "clue": "A lawyer defends three women who say no. \"No means no.\"",
+     "clueHi": "एक वकील तीन औरतों का बचाव करता है जो ना कहती हैं। \"ना का मतलब ना।\""
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "CHEENIKUM",
+     "clue": "A 64-year-old chef falls for a young woman. Amitabh Bachchan and Tabu.",
+     "clueHi": "64 साल का बावर्ची एक जवान औरत पर फ़िदा हो जाता है। अमिताभ बच्चन और तब्बू।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "a": "SHAMITABH",
+     "clue": "A mute man gets a voice from a trained actor. Dhanush, Amitabh Bachchan and Akshara Haasan.",
+     "clueHi": "एक गूँगे आदमी को प्रशिक्षित अभिनेता की आवाज़ मिलती है। धनुष, अमिताभ बच्चन और अक्षरा हासन।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "a": "SARKAR",
+     "clue": "A powerful Mumbai man who runs a parallel system. Amitabh Bachchan plays Subhash Nagre.",
+     "clueHi": "मुंबई का ताक़तवर आदमी जो समानांतर व्यवस्था चलाता है। अमिताभ बच्चन सुभाष नागरे बने हैं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "AGNEEPATH",
+     "clue": "Vijay Deenanath Chauhan goes after the man who killed his father.",
+     "clueHi": "विजय दीनानाथ चौहान अपने पिता के क़ातिल के पीछे जाता है।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 4,
+     "a": "KHAKEE",
+     "clue": "Cops escort a prisoner across Maharashtra. Amitabh Bachchan and Akshay Kumar.",
+     "clueHi": "पुलिसवाले एक क़ैदी को महाराष्ट्र के पार ले जाते हैं। अमिताभ बच्चन और अक्षय कुमार।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 4,
+     "a": "COOLIE",
+     "clue": "Amitabh Bachchan was badly hurt in an accident while filming this fight scene.",
+     "clueHi": "इस फ़ाइट सीन की शूटिंग में अमिताभ बच्चन को बुरी चोट लगी थी।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "a": "BADLA",
+     "clue": "A lawyer helps a woman accused of murder. Amitabh Bachchan and Taapsee Pannu.",
+     "clueHi": "एक वकील हत्या की आरोपी औरत की मदद करता है। अमिताभ बच्चन और तापसी पन्नू।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "a": "MAHAAN",
+     "clue": "Amitabh Bachchan plays three roles. A father and two sons.",
+     "clueHi": "अमिताभ बच्चन ने तीन किरदार निभाए। एक पिता और दो बेटे।"
+    }
+   ]
+  },
+  {
+   "en": "Emoji Round",
+   "hi": "इमोजी राउंड",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "ROCKON",
+     "clue": "Hint: old college band members reunite.",
+     "clueHi": "संकेत: कॉलेज बैंड के पुराने साथी फिर साथ आते हैं।"
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "RAMLEELA",
+     "clue": "Hint: Romeo and Juliet in Gujarat.",
+     "clueHi": "संकेत: गुजरात में रोमियो और जूलियट।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 2,
+     "c": 0,
+     "a": "LUNCHBOX",
+     "clue": "Hint: a wrong delivery and letters in a tiffin.",
+     "clueHi": "संकेत: ग़लत डिलीवरी और टिफ़िन में चिट्ठियाँ।"
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 2,
+     "c": 2,
+     "a": "TAMASHA",
+     "clue": "Hint: a man stuck in a role he never chose.",
+     "clueHi": "संकेत: एक आदमी उस किरदार में फँसा है जो उसने कभी चुना ही नहीं।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "a": "HAIDER",
+     "clue": "Hint: a student returns to Kashmir to find the truth.",
+     "clueHi": "संकेत: एक छात्र सच जानने के लिए कश्मीर लौटता है।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 2,
+     "a": "DEVD",
+     "clue": "Hint: a modern take of a famous tragic lover.",
+     "clueHi": "संकेत: एक मशहूर ट्रैजिक आशिक़ की आधुनिक कहानी।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "a": "BADLAPUR",
+     "clue": "Hint: a man waits 15 years for revenge.",
+     "clueHi": "संकेत: एक आदमी 15 साल बदले का इंतज़ार करता है।"
+    }
+   ]
+  },
+  {
+   "en": "Dialogues",
+   "hi": "संवाद",
+   "rows": 10,
+   "cols": 9,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "a": "BADLA",
+     "clue": "\"Nobody is perfect, but we need to do our best.\"",
+     "clueHi": "\"नोबडी इज़ परफ़ेक्ट, बट वी नीड टु डू अवर बेस्ट।\""
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "WELCOME",
+     "clue": "\"Control Uday, control.\"",
+     "clueHi": "\"कंट्रोल उदय, कंट्रोल।\""
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 1,
+     "a": "PAKEEZAH",
+     "clue": "\"Aapke paon dekhe, bahut haseen hain. Inhe zameen par mat utariyega, maile ho jayenge.\"",
+     "clueHi": "\"आपके पाँव देखे, बहुत हसीन हैं। इन्हें ज़मीन पर मत उतारिएगा, मैले हो जाएँगे।\""
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 8,
+     "a": "HERAPHERI",
+     "clue": "\"Utha le re baba, mereko nahin, in dono ko utha.\"",
+     "clueHi": "\"उठा ले रे बाबा, मेरेको नहीं, इन दोनों को उठा।\""
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 5,
+     "c": 0,
+     "a": "WAQT",
+     "clue": "\"Chinoy seth, jinke apne ghar sheeshe ke hon, woh dusron par patthar nahin phenka karte.\"",
+     "clueHi": "\"चिनॉय सेठ, जिनके अपने घर शीशे के हों, वो दूसरों पर पत्थर नहीं फेंका करते।\""
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 5,
+     "c": 6,
+     "a": "RAEES",
+     "clue": "\"Baniye ka dimaag, miyabhai ki daring.\"",
+     "clueHi": "\"बनिये का दिमाग़, मियाँभाई की डेरिंग।\""
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "a": "AGNEEPATH",
+     "clue": "\"Vijay Deenanath Chauhan, poora naam.\"",
+     "clueHi": "\"विजय दीनानाथ चौहान, पूरा नाम।\""
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 2,
+     "a": "ZANJEER",
+     "clue": "\"Jab tak baithne ko na kaha jaye, sharif log khade rehte hain.\"",
+     "clueHi": "\"जब तक बैठने को न कहा जाए, शरीफ़ लोग खड़े रहते हैं।\""
+    }
+   ]
+  },
+  {
+   "en": "Directors",
+   "hi": "निर्देशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "a": "DRISHYAM",
+     "clue": "A film by Nishikant Kamat about a man who hides a crime to save his family.",
+     "clueHi": "निशिकांत कामत की फ़िल्म, एक आदमी जो परिवार को बचाने के लिए जुर्म छिपाता है।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "a": "QUEEN",
+     "clue": "A film by Vikas Bahl about a woman on her honeymoon alone.",
+     "clueHi": "विकास बहल की फ़िल्म, अकेले हनीमून पर गई औरत की कहानी।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "a": "HAIDER",
+     "clue": "A film by Vishal Bhardwaj. Hamlet set in Kashmir.",
+     "clueHi": "विशाल भारद्वाज की फ़िल्म। कश्मीर में रचा गया हैमलेट।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 4,
+     "a": "HERAPHERI",
+     "clue": "A film by Priyadarshan about three tenants and a call for ransom.",
+     "clueHi": "प्रियदर्शन की फ़िल्म, तीन किरायेदारों और फिरौती के फ़ोन पर।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "ANDHADHUN",
+     "clue": "A film by Sriram Raghavan about a blind pianist, or is he?",
+     "clueHi": "श्रीराम राघवन की फ़िल्म, एक अंधे पियानो वादक पर, या शायद नहीं?"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 5,
+     "c": 9,
+     "a": "BARFI",
+     "clue": "A film by Anurag Basu about a deaf and mute man who spreads joy.",
+     "clueHi": "अनुराग बसु की फ़िल्म, एक मूक-बधिर आदमी जो ख़ुशियाँ बाँटता है।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 1,
+     "a": "ARDHSATYA",
+     "clue": "A film by Govind Nihalani about an angry cop in a corrupt system.",
+     "clueHi": "गोविंद निहलानी की फ़िल्म, भ्रष्ट व्यवस्था में ग़ुस्सैल पुलिसवाले पर।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "OMKARA",
+     "clue": "A film by Vishal Bhardwaj. Othello set in Uttar Pradesh.",
+     "clueHi": "विशाल भारद्वाज की फ़िल्म। उत्तर प्रदेश में रचा गया ओथेलो।"
+    }
+   ]
+  },
+  {
+   "en": "70s & 80s",
+   "hi": "70 और 80 का दशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "a": "ARTH",
+     "clue": "A wife is left by her husband for another woman and finds her own strength. Shabana Azmi and Smita Patil.",
+     "clueHi": "पत्नी को पति दूसरी औरत के लिए छोड़ देता है और वो अपनी ताक़त पहचानती है। शबाना आज़मी और स्मिता पाटिल।"
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "ANKUR",
+     "clue": "Shabana Azmi's debut. A landlord's affair with a servant in Telangana.",
+     "clueHi": "शबाना आज़मी की पहली फ़िल्म। तेलंगाना में एक ज़मींदार और नौकरानी का रिश्ता।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "a": "NAGINA",
+     "clue": "Sridevi plays a snake woman who can change form. Main Teri Dushman is the song.",
+     "clueHi": "श्रीदेवी एक इच्छाधारी नागिन बनी हैं। 'मैं तेरी दुश्मन' इसका गीत है।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 2,
+     "c": 1,
+     "a": "MANTHAN",
+     "clue": "Villagers in Gujarat each gave two rupees to fund this film about the milk cooperative.",
+     "clueHi": "गुजरात के गाँववालों ने इस फ़िल्म के लिए दो-दो रुपये दिए। दूध सहकारी आंदोलन की कहानी।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "a": "SAARANSH",
+     "clue": "An old couple mourns their dead son. Anupam Kher's first film role.",
+     "clueHi": "एक बुज़ुर्ग जोड़ा अपने मरे हुए बेटे का मातम करता है। अनुपम खेर की पहली फ़िल्म।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 3,
+     "a": "QURBANI",
+     "clue": "Feroz Khan's stylish action film. Zeenat Aman and Vinod Khanna star. Aap Jaisa Koi is the song.",
+     "clueHi": "फ़िरोज़ ख़ान की स्टाइलिश एक्शन फ़िल्म। ज़ीनत अमान और विनोद खन्ना। 'आप जैसा कोई' गीत।"
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 5,
+     "c": 3,
+     "a": "SADMA",
+     "clue": "Sridevi plays a woman who loses her memory and behaves like a child. Kamal Haasan stars.",
+     "clueHi": "श्रीदेवी की याददाश्त चली जाती है और वो बच्ची जैसी हो जाती है। कमल हासन।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "a": "CHAALBAAZ",
+     "clue": "Sridevi plays twins named Anju and Manju. Rajinikanth and Sunny Deol star.",
+     "clueHi": "श्रीदेवी जुड़वाँ अंजू और मंजू बनी हैं। रजनीकांत और सनी देओल भी हैं।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 9,
+     "c": 3,
+     "a": "AANDHI",
+     "clue": "A politician and her estranged husband meet again at a hotel. Suchitra Sen and Sanjeev Kumar.",
+     "clueHi": "एक नेता और उसका अलग रह रहा पति होटल में फिर मिलते हैं। सुचित्रा सेन और संजीव कुमार।"
+    }
+   ]
+  },
+  {
+   "en": "90s Hits",
+   "hi": "90 के हिट्स",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "a": "ISHQ",
+     "clue": "Aamir Khan, Ajay Devgn, Juhi Chawla and Kajol in a college romance comedy.",
+     "clueHi": "आमिर ख़ान, अजय देवगन, जूही चावला और काजोल की कॉलेज रोमांस कॉमेडी।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "a": "KHAMOSHI",
+     "clue": "A hearing-impaired couple's daughter loves music. Sanjay Leela Bhansali's debut with Manisha Koirala.",
+     "clueHi": "मूक-बधिर माता-पिता की बेटी को संगीत से प्यार है। संजय लीला भंसाली की पहली फ़िल्म, मनीषा कोइराला के साथ।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "a": "RAAJABABU",
+     "clue": "Govinda plays a village rascal. Karisma Kapoor and Shakti Kapoor.",
+     "clueHi": "गोविंदा गाँव का शरारती लड़का बना है। करिश्मा कपूर और शक्ति कपूर।"
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "a": "DULHERAJA",
+     "clue": "Govinda plays a poor cook who competes with a rich hotel owner. Raveena Tandon co-stars.",
+     "clueHi": "गोविंदा एक ग़रीब बावर्ची बने हैं जो अमीर होटल मालिक से टक्कर लेता है। रवीना टंडन।"
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 4,
+     "c": 2,
+     "a": "SAPNE",
+     "clue": "Kajol, Arvind Swamy and Prabhu Deva with A. R. Rahman's music.",
+     "clueHi": "काजोल, अरविंद स्वामी और प्रभु देवा के साथ ए. आर. रहमान का संगीत।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "a": "MAACHIS",
+     "clue": "A group of men in Punjab join militants after police torture. Tabu stars in Gulzar's film.",
+     "clueHi": "पंजाब के कुछ जवान पुलिस की यातना के बाद आतंकियों से जुड़ जाते हैं। गुलज़ार की फ़िल्म में तब्बू।"
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "a": "RAJA",
+     "clue": "Madhuri Dixit and Sanjay Kapoor in a rich girl poor boy romance.",
+     "clueHi": "माधुरी दीक्षित और संजय कपूर की अमीर लड़की ग़रीब लड़के की प्रेम कहानी।"
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 7,
+     "c": 5,
+     "a": "AAINA",
+     "clue": "Juhi Chawla, Amrita Singh and Jackie Shroff in a romantic drama.",
+     "clueHi": "जूही चावला, अमृता सिंह और जैकी श्रॉफ़ का रोमांटिक ड्रामा।"
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "a": "JEET",
+     "clue": "Sunny Deol, Salman Khan and Karisma Kapoor in a love triangle with a hitman.",
+     "clueHi": "सनी देओल, सलमान ख़ान और करिश्मा कपूर, एक हत्यारे के साथ प्रेम त्रिकोण।"
+    }
+   ]
+  },
+  {
+   "en": "2000s",
+   "hi": "2000 का दशक",
+   "rows": 10,
+   "cols": 10,
+   "words": [
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "a": "FIRAAQ",
+     "clue": "Ordinary people in Gujarat a month after the 2002 riots. Nandita Das directs.",
+     "clueHi": "2002 के दंगों के एक महीने बाद गुजरात के आम लोग। नंदिता दास निर्देशक हैं।"
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "a": "HUMTUM",
+     "clue": "Saif Ali Khan and Rani Mukerji. A cartoonist and a woman meet again and again.",
+     "clueHi": "सैफ़ अली ख़ान और रानी मुखर्जी। एक कार्टूनिस्ट और एक लड़की बार-बार मिलते हैं।"
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "a": "HUNGAMA",
+     "clue": "A Priyadarshan comedy of a mix up about a marriage and a child. Akshaye Khanna and Paresh Rawal.",
+     "clueHi": "शादी और बच्चे की ग़लतफ़हमी पर प्रियदर्शन की कॉमेडी। अक्षय खन्ना और परेश रावल।"
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 3,
+     "c": 4,
+     "a": "RACE",
+     "clue": "Saif Ali Khan, Anil Kapoor and Akshaye Khanna in a game of betting and deceit.",
+     "clueHi": "सैफ़ अली ख़ान, अनिल कपूर और अक्षय खन्ना का सट्टे और धोखे का खेल।"
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 3,
+     "c": 6,
+     "a": "FASHION",
+     "clue": "A small-town girl becomes a top model and then loses her way. Priyanka Chopra won a National Award for it.",
+     "clueHi": "छोटे शहर की लड़की टॉप मॉडल बनती है और फिर राह भटक जाती है। प्रियंका चोपड़ा को इसके लिए राष्ट्रीय पुरस्कार मिला।"
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "a": "AWARAPAN",
+     "clue": "Emraan Hashmi plays a gangster in Hong Kong who falls for a woman.",
+     "clueHi": "इमरान हाशमी हांगकांग में एक गैंगस्टर है जो एक लड़की पर दिल हार बैठता है।"
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 6,
+     "c": 1,
+     "a": "PAGETHREE",
+     "clue": "A journalist sees the dark side of Mumbai's high society. Konkona Sen Sharma stars.",
+     "clueHi": "एक पत्रकार मुंबई के ऊँचे समाज का स्याह चेहरा देखती है। कोंकणा सेन शर्मा।"
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "a": "AANKHEN",
+     "clue": "Three blind men plan a bank robbery. Amitabh Bachchan leads.",
+     "clueHi": "तीन अंधे आदमी बैंक लूटने की योजना बनाते हैं। अमिताभ बच्चन मुख्य भूमिका में।"
+    }
+   ]
+  }
+ ]
+}

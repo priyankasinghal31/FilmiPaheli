@@ -71,6 +71,14 @@
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
+            android:name=".CrosswordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".CrosswordListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".ChallengeActivity"
             android:exported="false"
             android:screenOrientation="portrait" />

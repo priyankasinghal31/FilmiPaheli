@@ -245,4 +245,9 @@
     <string name="ws_hint_word">Word · %1$d coins</string>
     <string name="ws_no_coins">Not enough coins</string>
     <string name="ws_earned">+%1$d coins</string>
+    <string name="mode_cross">Crossword</string>
+    <string name="cw_title">Crossword</string>
+    <string name="cw_across">%1$d across (%2$d)</string>
+    <string name="cw_down">%1$d down (%2$d)</string>
+    <string name="cw_wrong">Some letters are wrong</string>
 </resources>
