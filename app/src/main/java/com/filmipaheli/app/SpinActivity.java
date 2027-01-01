@@ -26,6 +26,10 @@ public class SpinActivity extends AppCompatActivity {
         prefs = Prefs.get(this);
 
         wheel = findViewById(R.id.wheel);
+        // The wheel is a square centred in a taller area. Keep the pointer touching its top edge.
+        final android.view.View pointer = findViewById(R.id.spinPointer);
+        wheel.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) ->
+                pointer.setTranslationY(t - 14 * getResources().getDisplayMetrics().density));
         coinText = findViewById(R.id.coinText);
         result = findViewById(R.id.spinResult);
         btnFree = findViewById(R.id.btnSpinFree);

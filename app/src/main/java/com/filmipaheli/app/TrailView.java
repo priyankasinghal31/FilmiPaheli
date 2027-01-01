@@ -291,7 +291,7 @@ public class TrailView extends View {
         text.setTextSize(16 * d);
         float tw = text.measureText(name);
         float cx = xs[zone.first - 1];
-        float cy = ys[zone.first - 1] + 62 * d;
+        float cy = ys[zone.first - 1] + 88 * d; // below the star pill of the first level
         RectF r = new RectF(cx - tw / 2 - 18 * d, cy - 20 * d, cx + tw / 2 + 18 * d, cy + 12 * d);
         fill.setColor(0xFF120D0A);
         c.drawRoundRect(r, 14 * d, 14 * d, fill);
