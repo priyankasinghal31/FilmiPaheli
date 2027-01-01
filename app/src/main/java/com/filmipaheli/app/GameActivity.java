@@ -138,6 +138,9 @@ public class GameActivity extends AppCompatActivity {
         livesBox = findViewById(R.id.lives);
         answerBox = findViewById(R.id.answerBox);
         keyboard = findViewById(R.id.keyboard);
+        // Answers are typed in English letters, so the boxes and keys stay left to right even on right-to-left phones.
+        answerBox.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
+        keyboard.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         coinText = findViewById(R.id.coinText);
 
         hindi = "hi".equals(getResources().getConfiguration().getLocales().get(0).getLanguage());

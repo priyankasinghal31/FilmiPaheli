@@ -200,6 +200,7 @@ public class CrosswordActivity extends AppCompatActivity {
         LinearLayout kb = new LinearLayout(this);
         kb.setOrientation(LinearLayout.VERTICAL);
         kb.setPadding(dp(4), dp(6), dp(4), dp(8));
+        kb.setLayoutDirection(View.LAYOUT_DIRECTION_LTR); // letters stay in A-Z order on right-to-left phones
         for (int row = 0; row < KEYS.length; row++) {
             LinearLayout line = new LinearLayout(this);
             line.setGravity(Gravity.CENTER);

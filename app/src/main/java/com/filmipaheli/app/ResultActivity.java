@@ -79,6 +79,8 @@ public class ResultActivity extends AppCompatActivity {
         Button next = findViewById(R.id.btnNext);
         final boolean lastTrail = trailLevel > 0 && trailLevel >= trail.count();
         next.setText(daily || lastTrail ? R.string.back_home : R.string.next_puzzle);
+        // When the main button already says "Back to home", the second one is not needed.
+        if (daily || lastTrail) findViewById(R.id.btnHome).setVisibility(View.GONE);
         next.setOnClickListener(v -> {
             Feedback.get(this).tap();
             proceed(() -> {
